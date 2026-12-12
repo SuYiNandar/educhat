@@ -1,0 +1,13 @@
+{
+  "baseline": "STAGE91_START_BASELINE.json",
+  "filesChecked": 3581,
+  "modified": [
+    "src/app/globals.css",
+    "src/components/chat/AiMarkdown.tsx"
+  ],
+  "missing": [],
+  "unexpected": [],
+  "protectedMigrationChanges": [],
+  "priorEvidenceModified": [],
+  "pass": true
+}

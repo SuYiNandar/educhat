@@ -1,0 +1,286 @@
+{
+  "checkedAt": "2026-12-03T09:42:56.517Z",
+  "target": {
+    "app": "http://localhost:3000",
+    "project": "botfwrnpemrhopjjqcjn"
+  },
+  "results": [
+    {
+      "check": "HARNESS_APPROVED_PROJECT",
+      "status": "PASS"
+    },
+    {
+      "check": "APP_LOGIN_HTTP_200",
+      "status": "PASS"
+    },
+    {
+      "check": "SERVED_BROWSER_BUNDLE_PROJECT_MATCH",
+      "status": "PASS"
+    },
+    {
+      "check": "SERVED_BROWSER_PUBLIC_KEY_MATCH",
+      "status": "PASS"
+    },
+    {
+      "check": "STUDENT_A_STORED_CREDENTIAL_LOGIN",
+      "status": "PASS"
+    },
+    {
+      "check": "STUDENT_A_TRUSTED_ROLE",
+      "status": "PASS"
+    },
+    {
+      "check": "STUDENT_A_DIAGNOSTIC_LOGOUT",
+      "status": "PASS"
+    },
+    {
+      "check": "TEACHER_A_STORED_CREDENTIAL_LOGIN",
+      "status": "PASS"
+    },
+    {
+      "check": "TEACHER_A_TRUSTED_ROLE",
+      "status": "PASS"
+    },
+    {
+      "check": "TEACHER_A_DIAGNOSTIC_LOGOUT",
+      "status": "PASS"
+    },
+    {
+      "check": "TEACHER_B_STORED_CREDENTIAL_LOGIN",
+      "status": "PASS"
+    },
+    {
+      "check": "TEACHER_B_TRUSTED_ROLE",
+      "status": "PASS"
+    },
+    {
+      "check": "TEACHER_B_DIAGNOSTIC_LOGOUT",
+      "status": "PASS"
+    }
+  ],
+  "finalProductionAuth": {
+    "checkedAt": "2026-12-12T00:54:00.473794+00:00",
+    "clientTime": "2026-12-12T07:54:00.473794+07:00",
+    "status": "APPLICATION_IMPLEMENTED_LOCAL_CHECKS_PASS_LIVE_SETTINGS_AND_DELIVERY_PENDING",
+    "target": {
+      "project": "student-support-assistant",
+      "ref": "botfwrnpemrhopjjqcjn"
+    },
+    "implemented": [
+      "Email confirmation through existing callback, including supported token-hash and legacy PKCE flows",
+      "Resend confirmation and password-recovery forms with bounded pending submission, generic eligibility wording, rate/network errors",
+      "Server-verified reset page, account revalidation, password confirmation, sanitized update failures and explicit global sign-out result",
+      "Canonical production SITE_URL, fixed destination allowlist, token-free errors and no-store/no-referrer callback responses",
+      "Secure HTTPS cookies in browser, SSR and proxy; real installed SSR SDK cookie-write/next-request verification tested offline",
+      "Local-only confirmation-enabled configuration and rendered confirmation/recovery templates"
+    ],
+    "routes": [
+      "/register",
+      "/login",
+      "/resend-confirmation",
+      "/forgot-password",
+      "/auth/callback",
+      "/auth/error",
+      "/update-password"
+    ],
+    "baseline": {
+      "capturedAt": "2026-12-12T00:46:13.646Z",
+      "method": "GET public Auth settings only; no settings/user/email mutation",
+      "targetRef": "botfwrnpemrhopjjqcjn",
+      "autoconfirm": true,
+      "signupDisabled": false,
+      "emailProvider": true,
+      "customSmtp": "NOT_EXPOSED_BY_PUBLIC_ENDPOINT",
+      "liveChanges": "NONE"
+    },
+    "proposedLiveSettings": {
+      "status": "DRAFT_NOT_APPROVED_URL_AND_SENDER_UNCONFIRMED",
+      "provider": "Resend",
+      "smtpHost": "smtp.resend.com",
+      "smtpPort": 465,
+      "smtpUsername": "resend",
+      "smtpPassword": "Private Resend API key entered only in approved Supabase SMTP settings; no value in report or app",
+      "senderName": "EduChat",
+      "senderEmail": null,
+      "senderEmailPlaceholder": "noreply@<verified-domain>",
+      "senderDomainVerified": false,
+      "siteUrl": null,
+      "proposedSiteUrl": "https://educhat.vercel.app",
+      "proposedUrlConfirmed": false,
+      "emailConfirmationRequired": true,
+      "mailer_autoconfirm": false,
+      "minimumEmailIntervalSeconds": 60,
+      "disableLinkTracking": true,
+      "redirects": [
+        "<CONFIRMED_SITE_URL>/auth/callback",
+        "<CONFIRMED_SITE_URL>/auth/callback?next=/update-password"
+      ],
+      "confirmationTemplate": {
+        "path": "supabase/templates/confirmation.html",
+        "sha256": "0809195ff6c19274f795ab4eb8308dcc3d2124287a1ab2eecf5516689db863a5"
+      },
+      "recoveryTemplate": {
+        "path": "supabase/templates/recovery.html",
+        "sha256": "67833408f31c7fc0092ead35cac4272100af44476047ff6a9db0e7aea2d6e54f"
+      },
+      "otherLiveSettings": "Unchanged; any further setting needs explicit approval."
+    },
+    "verification": {
+      "targetedUnitChecks": 10,
+      "unitLog": "/private/tmp/educhat-final-auth-unit.log",
+      "realSdkCookieTest": "PASS_OFFLINE_TRANSPORT_AND_EXACT_SERVER_CLIENT_FACTORY",
+      "browser": {
+        "environment": "Sandboxed Chrome; actual React forms/CSS and exact callback route; synthetic Auth transport/identity/navigation. No live Supabase mutations or delivered-mail claim.",
+        "results": [
+          {
+            "name": "Student signup preserves trusted student metadata and shows confirmation/resend path without an auto-confirm session",
+            "status": "PASS"
+          },
+          {
+            "name": "Confirmation resend submits only signup email and own callback; rapid submission makes one request",
+            "status": "PASS"
+          },
+          {
+            "name": "Recovery validates email and requests a fixed own-origin password destination with generic eligibility copy",
+            "status": "PASS"
+          },
+          {
+            "name": "Mail rate-limit and network failures remain actionable and do not claim successful delivery",
+            "status": "PASS"
+          },
+          {
+            "name": "Confirmation callback drops token/external next; reused or invalid links reach explicit error UI",
+            "status": "PASS"
+          },
+          {
+            "name": "Recovery callback enters password form; mismatched/weak values cause no mutation",
+            "status": "PASS"
+          },
+          {
+            "name": "Expired or switched-account recovery session is rejected before changing a password",
+            "status": "PASS"
+          },
+          {
+            "name": "Update failure is sanitized and keeps a retryable password form",
+            "status": "PASS"
+          },
+          {
+            "name": "Successful password update clears fields, signs out globally and supports new-password login",
+            "status": "PASS"
+          },
+          {
+            "name": "Sign-out failure does not conceal successful password change or invite duplicate mutation",
+            "status": "PASS"
+          },
+          {
+            "name": "Authentication forms fit 320px light with named controls",
+            "status": "PASS"
+          },
+          {
+            "name": "Authentication forms fit 320px dark with named controls",
+            "status": "PASS"
+          },
+          {
+            "name": "Authentication forms fit 390px light with named controls",
+            "status": "PASS"
+          },
+          {
+            "name": "Authentication forms fit 390px dark with named controls",
+            "status": "PASS"
+          },
+          {
+            "name": "Authentication forms fit 1440px light with named controls",
+            "status": "PASS"
+          },
+          {
+            "name": "Authentication forms fit 1440px dark with named controls",
+            "status": "PASS"
+          }
+        ],
+        "screenshots": [
+          "/private/tmp/educhat-auth-browser/auth-light-320.png",
+          "/private/tmp/educhat-auth-browser/auth-dark-320.png",
+          "/private/tmp/educhat-auth-browser/auth-light-390.png",
+          "/private/tmp/educhat-auth-browser/auth-dark-390.png",
+          "/private/tmp/educhat-auth-browser/auth-light-1440.png",
+          "/private/tmp/educhat-auth-browser/auth-dark-1440.png"
+        ],
+        "browserErrors": [],
+        "finishedAt": "2026-12-12T00:47:49.666Z"
+      },
+      "productionAnonymousSmoke": {
+        "capturedAt": "2026-12-12T00:52:33.337Z",
+        "method": "Anonymous loopback production checks only; no live login/mail/mutation",
+        "results": [
+          {
+            "path": "/forgot-password",
+            "status": 200
+          },
+          {
+            "path": "/resend-confirmation",
+            "status": 200
+          },
+          {
+            "path": "/update-password",
+            "status": 200
+          },
+          {
+            "path": "/auth/error",
+            "status": 200
+          },
+          {
+            "path": "/auth/callback",
+            "status": 307,
+            "tokenFreeErrorRedirect": true
+          },
+          {
+            "path": "/auth/callback?invalid-fixture",
+            "status": 307,
+            "tokenFreeErrorRedirect": true
+          },
+          {
+            "path": "/auth/callback?invalid-fixture",
+            "status": 307,
+            "tokenFreeErrorRedirect": true
+          },
+          {
+            "path": "/api/campus/chat",
+            "status": 401
+          },
+          {
+            "path": "/api/campus/chat-sessions",
+            "status": 401
+          }
+        ],
+        "clientBoundary": {
+          "pass": true,
+          "files": 28,
+          "privateValues": 6
+        },
+        "campusFlags": {
+          "schemaReady": false,
+          "enabled": false
+        },
+        "productionConfiguration": {
+          "problems": [
+            "Set SITE_URL to the confirmed HTTPS production origin without a path, query or credentials."
+          ],
+          "siteUrlConfirmed": false
+        },
+        "buildId": "Otjufj5VG3WdgACBisvPl"
+      },
+      "limits": "Browser Auth transport/identity/navigation is synthetic; real GoTrue user lifecycle and delivered Resend messages have NOT RUN. Offline real SDK test proves storage/cookie plumbing, not SMTP or hosted acceptance.",
+      "harnessCorrection": "Old .next/static/css assumption failed under final Turbopack output. CSS discovery corrected for webpack/Turbopack;16 browser checks pass afterward. Initial two failed harness starts retained in temporary logs, no product failure hidden."
+    },
+    "requiredLiveAcceptance": [
+      "Delivered signup confirmation on verified sender; no login before confirmation",
+      "Resend confirmation, rate/network outcomes and unknown-address privacy",
+      "Valid, expired and reused one-time links, cookie session and safe redirect",
+      "Delivered recovery, new-password success, old-password failure and global sign-out behavior",
+      "Student/teacher role and protected-route access after real login/logout"
+    ],
+    "liveAuthChangesPerformed": false,
+    "liveEmailsSent": false,
+    "localConfigOnly": true
+  }
+}

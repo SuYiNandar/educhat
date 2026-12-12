@@ -1,0 +1,55 @@
+import type { Language } from './types'
+
+export const MAX_QUERY_LENGTH = 4000
+export function languageCode(value: unknown): Language | null {
+  if (typeof value !== 'string') return null
+  const code = value.toLowerCase().split(/[-_]/)[0]
+  return code === 'my' || code === 'mm' ? 'mm' : code === 'en' || code === 'th' ? code : null
+}
+export function normalize(value: string): string {
+  // NFC preserves canonical marks. Do not transliterate Zawgyi, strip marks,
+  // compatibility-fold, or remove ZWJ/ZWNJ. ZWSP is a word separator only.
+  return value.normalize('NFC').toLocaleLowerCase('en')
+    .replace(/\u200b/gu, ' ').replace(/[\p{P}\p{S}]+/gu, ' ').replace(/\s+/gu, ' ').trim()
+}
+export function inferredLanguage(value: string): Language {
+  const counts: [Language, number][] = [
+    ['mm', (value.match(/\p{Script=Myanmar}/gu) || []).length],
+    ['th', (value.match(/\p{Script=Thai}/gu) || []).length],
+    ['en', (value.match(/\p{Script=Latin}/gu) || []).length],
+  ]
+  return counts.sort((a, b) => b[1] - a[1])[0][1] ? counts[0][0] : 'en'
+}
+const stop = new Set(['a','an','the','i','my','me','is','are','be','to','of','for','in','on','and','or','with','can','could','would','should','do','does','how','where','what','when','please','about'])
+export function words(value: string): string[] {
+  const locales = /\p{Script=Myanmar}/u.test(value) ? ['my', 'th'] : /\p{Script=Thai}/u.test(value) ? ['th', 'my'] : ['en']
+  const tokens = new Set<string>()
+  for (const locale of locales) for (const part of new Intl.Segmenter(locale, { granularity: 'word' }).segment(value)) {
+    if (part.isWordLike && !stop.has(part.segment)) tokens.add(part.segment)
+  }
+  return [...tokens]
+}
+export function containsPhrase(query: string, phrase: string): boolean {
+  if (!phrase) return false
+  let at = query.indexOf(phrase)
+  const nonLatin = /[\p{Script=Thai}\p{Script=Myanmar}]/u.test(phrase)
+  const boundaries = nonLatin ? new Set([...new Intl.Segmenter('my', { granularity: 'grapheme' }).segment(query)].map(x => x.index).concat(query.length)) : null
+  while (at >= 0) {
+    const end = at + phrase.length
+    if (boundaries ? boundaries.has(at) && boundaries.has(end)
+      : (!at || !/[\p{Script=Latin}\p{N}]/u.test([...query.slice(0, at)].reverse().find(c => !/\p{M}/u.test(c)) || '')) && (end === query.length || !/[\p{Script=Latin}\p{M}\p{N}]/u.test(query[end]))) return true
+    at = query.indexOf(phrase, at + 1)
+  }
+  return false
+}
+
+/** Bounded recognized instructions, not a claim to understand every phrasing. */
+export function requestedLanguageFromText(text: string): Language | null {
+  const lower = text.normalize('NFC').toLocaleLowerCase('en')
+  const en = lower.match(/(?:answer|reply|respond|explain)\s+(?:to me\s+)?in\s+(english|thai|myanmar|burmese)\b/u)
+  if (en) return en[1] === 'english' ? 'en' : en[1] === 'thai' ? 'th' : 'mm'
+  const th = lower.match(/ตอบ(?:เป็น)?ภาษา(อังกฤษ|ไทย|พม่า)/u)
+  if (th) return th[1] === 'อังกฤษ' ? 'en' : th[1] === 'ไทย' ? 'th' : 'mm'
+  const mm = lower.match(/(အင်္ဂလိပ်|ထိုင်း|မြန်မာ)လို(?:ပြန်)?(?:ဖြေ|ရှင်းပြ)/u)
+  return mm ? mm[1] === 'အင်္ဂလိပ်' ? 'en' : mm[1] === 'ထိုင်း' ? 'th' : 'mm' : null
+}

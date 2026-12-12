@@ -15,7 +15,7 @@ export default function ChatThreadShell({
   return (
     <div
       className={cn(
-        'flex flex-col flex-1 min-h-0',
+        'chat-thread-shell flex flex-col flex-1 min-h-0 min-w-0',
         '-mx-4 -mt-4 -mb-4 sm:-mx-6 sm:-mt-6 sm:-mb-6',
         className
       )}

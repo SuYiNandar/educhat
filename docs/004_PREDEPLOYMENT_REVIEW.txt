@@ -1,0 +1,74 @@
+SUPERSEDED FOR LIVE ROLLOUT: an earlier 004 is already deployed. Do not rerun 001–004. Follow docs/005_SECURITY_PATCH_ROLLOUT.txt and obtain the new patch preflight before applying the guarded 005 candidate. The following is a historical record.
+
+004 FINAL PRE-DEPLOYMENT REVIEW — 2 December 2026
+Status: locally reviewed and tested; NOT APPLIED TO LIVE SUPABASE.
+This record supersedes the earlier Phase 1 report's migration/retention/test details.
+
+EXACT SQL EXECUTION ORDER
+During a maintenance window with app writers stopped:
+1. docs/phase1-preflight.sql — READ ONLY, as database owner in Supabase SQL Editor.
+   Save every result set and notice. If the editor only displays the last result, select and execute each labelled section separately inside a read-only transaction.
+   Do not proceed on missing baseline tables/signup trigger, existing 004 objects/history, unexpected role inheritance/ownership, FORCE RLS, invalid relationships, or knowledge count differences without reconciling them. Review all existing teacher accounts against an approved roster. Confirm 001–003 were already applied; do not run them again.
+2. supabase/migrations/004_phase1_security.sql — run the entire file ONCE as owner (normally postgres). BEGIN/COMMIT makes ACL, policy and function changes atomic. A 10-second migration lock timeout aborts on unexpected contention. Do not select individual fragments. On an error, ROLLBACK the failed transaction and investigate; do not retry fragments or overwrite existing objects to bypass conflicts.
+3. docs/phase1-postflight.sql — READ ONLY, immediately after 004 commits, before restarting writers.
+   Compare POST02 against saved PRE02: the three counts AND all three content hashes must match. Expected counts are categories=8, knowledge_entries=40, keywords=303 (351 total). The canonical hashes include all original IDs, multilingual fields, and relationship keys.
+   Every PASS/FAIL result must PASS. All orphan and invalid relationship counts must be zero. Review role membership, owner, function, trigger, FK and publication inventories too; matching ACLs alone is not enough to prove RLS behavior.
+4. Deploy the reviewed Phase 1 app with SUPABASE_SERVICE_ROLE_KEY configured ONLY in the server secret store and execute the authenticated staging checklist in PHASE1_IMPLEMENTATION.txt. Never expose that key or prefix it NEXT_PUBLIC_. App and migration must ship together: old client AI inserts are intentionally forbidden.
+5. OPTIONAL DEVELOPMENT/STAGING ONLY: docs/phase1-provision-development-teacher.sql, after 004. This is a separate manual operation, not a live migration step. See procedure below. Rerun postflight afterward; only deliberate test-role changes should differ.
+
+Never apply 001–003 again, execute the MySQL backup, reset, delete records, or run a broad db push against unknown migration history. No migration or provisioning SQL was run against your live database by this review.
+
+FIXES
+1. claim_ai_request rejects NULL auth.uid and current_app_role() IS DISTINCT FROM 'student'. It also locks and rereads the profile after waiting, rejecting missing/revoked roles. Inputs are checked inside SQL, independent of API validation.
+2. Global transaction advisory lock per request ID precedes the per-student budget lock. Existing rows are locked and owner/session/message are checked. The modifying upsert is removed: insertion uses ON CONFLICT DO NOTHING; retries use an explicitly owner/session/message-qualified UPDATE only for failed/expired requests. A conflicting row can never have owner, session, message, attempt, status, timestamps or response overwritten. Rejected collisions do not consume usage quota.
+3. finish_ai_request explicitly rejects NULL, empty, ASCII/Unicode-whitespace-only and >12000-character responses, NULL boolean, NULL/mismatched attempts and expired leases. Output is validated before writes.
+4. Completion locks the request, then takes SHARE on its actual owner profile and UPDATE on its actual session. Trusted role must still be student and the session must still belong to the request owner. These locks serialize role revocation, session reassignment and deletion against completion; service JWT metadata does not confer student authorization. Existing requests are not grandfathered past role revocation. A failed check writes no messages and does not complete the request.
+5. Table AND column ACLs for PUBLIC, anon and authenticated are reset on the seven application tables before explicit minimal regrants. All seven have RLS enabled. Imported knowledge tables are not altered. New ledger tables have no client policies/grants. Server direct ledger access is narrowed to SELECT(request_id,attempt_id,status) and UPDATE(status) for failure cleanup; completion uses a service-only SECURITY DEFINER function.
+   All six relevant SECURITY DEFINER functions pin empty search_path and revoke PUBLIC/anon/authenticated/service_role execution before their exact regrants. Authenticated users can call role/view/claim helpers, service_role alone can call finish, and neither API role can invoke trigger functions directly. Migration aborts on unexpected FORCE RLS or a missing/incompatible signup trigger. Unrecognized inherited privileged roles remain a preflight review blocker.
+6. All profile reads use explicit allowed columns: id/full_name/role/avatar_url/created_at/updated_at. Embedded profiles select only id/full_name. Existing wildcard SELECTs are on other tables. No application query selects profiles.email; useUser gets the current user's own email from Supabase Auth. No application query changes were necessary. A TypeScript-AST regression checks current direct and embedded projections. PostgreSQL tests exercise corresponding joins with restricted column grants. Actual PostgREST/browser execution still needs staging verification.
+7. Teacher subject create/read/update/delete, information create/update/delete, inbox joins, reply insertion and recipient read marking are exercised in the isolated PostgreSQL policy tests. Existing teacher profiles are preserved; their historical legitimacy must be reviewed manually because the old signup flow allowed self-selected teacher roles.
+8. ai_chat_requests.student_id and ai_usage_events.student_id now use ON DELETE CASCADE to avoid blocking authorized account deletion. Requests also cascade with session deletion; usage events deliberately survive session deletion so removing chats cannot reset quotas. These FK definitions delete nothing when 004 is applied.
+   Requests contain message/answer text and retain replay protection for the session's lifetime. No automatic request expiration/purge is installed. Usage events contain only student ID/time, and only the rolling 24-hour window is needed for quotas; establish an approved retention/purge policy (for example, 48 hours) before launch if required. This review runs no purge/deletion commands on existing data. Original subject/session cascade behavior remains: deleting a subject can remove sessions and their request ledgers; preserve history by avoiding those deletions until an archive policy is implemented.
+9. Preflight now labels every result, reports all knowledge counts/hashes, FK orphans, role/relationship mismatches, policy definitions, raw table/column ACLs, effective-role flags, definer configuration/execution, triggers, FK deletion behavior, Realtime publication, owner/RLS flags, optional migration history and object/name conflicts. Read-only scripts create no temporary tables or helper functions.
+10. Separate postflight adds expected policy-set, function-security and effective column/table ACL PASS/FAIL matrices, RLS/ownership checks and private-ledger orphan checks. Tests execute both scripts; SQL checks do not replace authenticated runtime tests.
+
+MANUAL DEVELOPMENT TEACHER PROCEDURE
+- Use a confirmed development/staging Supabase project, never production for this test procedure.
+- Register a normal student using the app (or use Supabase Auth Dashboard invite/create). Complete email verification; do not disable confirmation or bypass the signup trigger.
+- Privately match the intended person's Auth UUID and email in Dashboard and their existing profiles row. Have the project owner authorize the test promotion.
+- Open phase1-provision-development-teacher.sql privately in SQL Editor. Set development_project_confirmed=true after checking project identity; replace target_id and expected_email locally. The untouched template fails closed.
+- Run as owner. It locks/matches the Auth UUID+email, requires email_confirmed_at, requires an existing student/teacher profile, and updates that one profile role/timestamp atomically. No public RPC, service credential, password, or Auth metadata role is created.
+- Sign out/back in; verify trusted role lookup and teacher CRUD/messages. Save a private operator approval record. Do not commit the populated provisioning script or log email/token details.
+- Do not promote pre-existing unreviewed teacher accounts automatically. Admin approval UI remains out of scope.
+
+TEST EVIDENCE
+npm test: 10 tests pass (API/validation/history/Gemini/merge/profile-query and isolated PostgreSQL integration).
+Expanded SQL scenario covers dirty table/column/default function ACLs, missing-profile denial, invalid response variants, NULL attempts, role revocation, reassigned sessions, function privileges, teacher workflows, atomic failed-insert rollback, replay/quotas, latest-20 ordering, and FK deletion behavior using disposable fixture accounts only. Knowledge snapshots remain byte-for-byte identical before/after (351 rows).
+Real PostgreSQL 17 two-backend regression: PASSED. Transaction A claims before the row is committed; transaction B uses another student's session and the same request UUID. Test confirms B actually waits on an advisory lock, commits A, observes B return conflict, and compares every persisted field and usage count. Final postflight also passes on real PostgreSQL 17.
+PGlite serializes calls and is NOT used to claim true concurrent backend coverage.
+Production HTTP smoke suite: all 10 checks passed again (public pages 200, protected pages 307 despite forged role cookie, and chat APIs JSON 401).
+ESLint: passed. TypeScript --noEmit --incremental false: passed. Production build: passed with configured Google Fonts network access. npm audit: zero reported vulnerabilities. No project dependency changes were needed in this review.
+
+REPRODUCE
+npm test
+npm run lint
+npx tsc --noEmit --incremental false
+npm run build
+npm audit
+For real concurrency, install optional binaries OUTSIDE the repo:
+ npm install --prefix /private/tmp/phase1-pg-review --ignore-scripts embedded-postgres@17.12.0-beta.19 pg
+ PHASE1_PG_TEST_ROOT=/private/tmp/phase1-pg-review node tests/concurrency-postgres.mjs
+The script only creates a fresh temporary local cluster on loopback port 55439, checks PostgreSQL major 17, generates an ephemeral credential without printing it, and stops its server afterward. It accepts no live database URL. Existing databases are never used; the isolated cluster is retained for inspection. If the port is occupied, stop only your own test instance or change the test port; never stop a user's existing server blindly.
+
+REMAINING BLOCKERS
+- Live 004 is not applied. Live owner/grant/schema/history review and pre/post hash comparison are still required.
+- SUPABASE_SERVICE_ROLE_KEY must be present server-side; authenticated Supabase/PostgREST/Auth/Realtime/provider/browser acceptance remains unverified live.
+- Existing teacher legitimacy, privacy/retention policy and original subject deletion semantics need the project owner's review.
+- Read-only pre/post scripts report deployment-specific drift; do not ignore failed checks or assume isolated test success proves the live project matches.
+
+FILES CHANGED/CREATED IN THIS REVIEW
+Corrected: supabase/migrations/004_phase1_security.sql; docs/phase1-preflight.sql; tests/security.test.mjs.
+Created: docs/phase1-postflight.sql; docs/phase1-provision-development-teacher.sql; docs/004_PREDEPLOYMENT_REVIEW.txt; tests/profile-queries.test.mjs; tests/concurrency-postgres.mjs.
+Documentation pointers updated in README.md and docs/PHASE1_IMPLEMENTATION.txt. Existing Phase 1 source changes remain preserved. Migrations 001–003 and MySQL backup are unchanged. No live migration, reset, existing-record deletion, commit, push, or Phase 2 work occurred.
+
+Privilege and locking semantics checked against PostgreSQL documentation: https://www.postgresql.org/docs/17/sql-revoke.html and https://www.postgresql.org/docs/17/explicit-locking.html . The local concurrency test verifies the actual request-lock behavior rather than inferring it from documentation.

@@ -1,0 +1,185 @@
+[
+  {
+    "id": "collision-1",
+    "query": "enrollment",
+    "language": "en",
+    "expectedIds": [
+      6,
+      32
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      30,
+      247
+    ]
+  },
+  {
+    "id": "collision-2",
+    "query": "academic documents",
+    "language": "en",
+    "expectedIds": [
+      6,
+      10
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      31,
+      49
+    ]
+  },
+  {
+    "id": "collision-3",
+    "query": "receipt",
+    "language": "en",
+    "expectedIds": [
+      7,
+      33
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      36,
+      255
+    ]
+  },
+  {
+    "id": "collision-4",
+    "query": "assignment clarification",
+    "language": "en",
+    "expectedIds": [
+      19,
+      31
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      93,
+      241
+    ]
+  },
+  {
+    "id": "collision-5",
+    "query": "technical support",
+    "language": "en",
+    "expectedIds": [
+      20,
+      30,
+      34
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      102,
+      233,
+      260
+    ]
+  },
+  {
+    "id": "collision-6",
+    "query": "ลงทะเบียนเรียน",
+    "language": "th",
+    "expectedIds": [
+      6,
+      32
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      160,
+      250
+    ]
+  },
+  {
+    "id": "collision-7",
+    "query": "ค่าเทอม",
+    "language": "th",
+    "expectedIds": [
+      7,
+      33
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      164,
+      257
+    ]
+  },
+  {
+    "id": "collision-8",
+    "query": "IT support",
+    "language": "en",
+    "expectedIds": [
+      30,
+      34
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      234,
+      261
+    ]
+  },
+  {
+    "id": "collision-9",
+    "query": "ฝ่ายสนับสนุนด้านเทคนิค",
+    "language": "th",
+    "expectedIds": [
+      30,
+      34
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      235,
+      263
+    ]
+  },
+  {
+    "id": "collision-10",
+    "query": "IT support",
+    "language": "th",
+    "expectedIds": [
+      30,
+      34
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      236,
+      264
+    ]
+  },
+  {
+    "id": "collision-11",
+    "query": "technical support",
+    "language": "mm",
+    "expectedIds": [
+      20,
+      30,
+      34
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      237,
+      265
+    ]
+  },
+  {
+    "id": "collision-12",
+    "query": "IT support",
+    "language": "mm",
+    "expectedIds": [
+      30,
+      34
+    ],
+    "expectedStatus": "ambiguous",
+    "group": "collision",
+    "sourceKeywordIds": [
+      238,
+      266
+    ]
+  }
+]

@@ -1,0 +1,207 @@
+{
+  "target": {
+    "app": "http://localhost:3000",
+    "project": "botfwrnpemrhopjjqcjn"
+  },
+  "startedAt": "2026-12-03T17:11:44.593Z",
+  "results": [
+    {
+      "name": "READ_ONLY_KEY_AND_PROJECT_IDENTITY",
+      "status": "PASS"
+    },
+    {
+      "name": "KNOWLEDGE_BASELINE_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_AUTHENTICATED_APP_PAGES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_AUTHENTICATED_APP_PAGES",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_AUTHENTICATED_APP_PAGES",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_AUTHENTICATED_APP_PAGES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_PROFILE_ROLE_AND_EMAIL_BOUNDARY",
+      "status": "PASS"
+    },
+    {
+      "name": "USER_METADATA_CANNOT_PROMOTE_STUDENT",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_CANNOT_CREATE_SUBJECT",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_STUDENT_API_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_SUBJECT_CREATE_AND_MANAGE",
+      "status": "PASS"
+    },
+    {
+      "name": "SUBJECT_OWNERSHIP_AND_STUDENT_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_CREATE_CHAT_SESSIONS",
+      "status": "PASS"
+    },
+    {
+      "name": "AI_SESSION_ISOLATION_AND_CLIENT_WRITE_DENIAL",
+      "status": "PASS"
+    },
+    {
+      "name": "LIVE_GEMINI_AND_ATOMIC_MESSAGE_PERSISTENCE",
+      "status": "PASS"
+    },
+    {
+      "name": "AI_REPLAY_DUPLICATE_PREVENTION_AND_MESSAGE_ISOLATION",
+      "status": "PASS"
+    },
+    {
+      "name": "GLOBAL_REQUEST_ID_CROSS_ACCOUNT_CONCURRENCY",
+      "status": "PASS"
+    },
+    {
+      "name": "LIVE_MINUTE_QUOTA_AND_API_429",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_TEACHER_CONVERSATION_AND_DIRECTORY",
+      "status": "PASS"
+    },
+    {
+      "name": "BIDIRECTIONAL_REALTIME_PERSISTENCE_AND_DEDUPLICATION",
+      "status": "PASS"
+    },
+    {
+      "name": "DIRECT_MESSAGE_CROSS_ACCOUNT_AND_IDENTITY_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "KNOWLEDGE_RECORDS_UNCHANGED_DURING_ACCEPTANCE",
+      "status": "PASS"
+    },
+    {
+      "name": "PUBLIC_REGISTRATION_AND_EMAIL_DELIVERY",
+      "status": "SKIPPED",
+      "detail": "FOUR_APPROVED_FIXTURES_WERE_ADMINISTRATIVELY_CREATED_AND_CONFIRMED"
+    },
+    {
+      "name": "VISUAL_BROWSER_FORM_WORKFLOWS",
+      "status": "SKIPPED",
+      "detail": "API_SSR_AND_REALTIME_HARNESS_ONLY"
+    },
+    {
+      "name": "LIVE_DAILY_100_REQUEST_LIMIT",
+      "status": "SKIPPED",
+      "detail": "ISOLATED_REGRESSION_COVERS_LIMIT_LIVE_MINUTE_LIMIT_TESTED"
+    },
+    {
+      "name": "DESTRUCTIVE_SUBJECT_AND_SESSION_DELETION",
+      "status": "SKIPPED",
+      "detail": "RETAIN_SYNTHETIC_FIXTURES_NO_RECORD_DELETION"
+    }
+  ],
+  "fixtures": {
+    "subject": "9e90f409-5671-48b9-b9f8-0df5e04c3937",
+    "subjectInfo": "69ff8326-df85-44cc-a67d-f5f6f08aaa02",
+    "sessionA": "430ef0bf-bc32-4a38-bc3d-4594318fffb7",
+    "sessionB": "4d41bcc3-9711-476b-8dec-5958c2a5f6d8",
+    "geminiRequest": "b0a560c0-1578-466a-970a-c5f215c53d48",
+    "collisionRequest": "594d5d35-2cf5-4c48-ba47-cbc8f5481101",
+    "conversation": "62934670-356e-4d5c-8b0e-2d744a97e7bf",
+    "studentMessage": "0017ccba-ed9c-4f8e-b803-1913ccb55a7b",
+    "teacherMessage": "9b71cd60-3566-41c6-bc9d-9e917dc4ee35",
+    "reconnectMessage": "1e0df6f6-4c4e-4e91-9315-cc0ff32d92cd"
+  },
+  "limitations": [
+    "API/SSR/PostgREST/Realtime acceptance; visual browser forms and email confirmation delivery are not exercised.",
+    "Daily 100-request quota is covered by isolated regression; live minute quota is exercised without 100 synthetic writes."
+  ],
+  "knowledgeBefore": {
+    "categories": {
+      "count": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053"
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a"
+    },
+    "keywords": {
+      "count": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b"
+    }
+  },
+  "knowledgeAfter": {
+    "categories": {
+      "count": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053"
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a"
+    },
+    "keywords": {
+      "count": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b"
+    }
+  },
+  "finishedAt": "2026-12-03T17:12:04.531Z",
+  "counts": {
+    "PASS": 30,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 4
+  },
+  "verdict": "API_ACCEPTANCE_PASSED_BROWSER_ACCEPTANCE_PENDING"
+}

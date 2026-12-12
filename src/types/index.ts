@@ -15,7 +15,7 @@ export interface Subject {
   description: string | null
   created_at: string
   updated_at: string
-  teacher?: Profile
+  teacher?: Pick<Profile, 'id' | 'full_name'>
 }
 
 export interface SubjectInfo {
@@ -29,13 +29,16 @@ export interface SubjectInfo {
 }
 
 export interface AiChatSession {
+  scope?: 'subject' | 'campus'
+  faq_entry_id?: number | null
+  faq_language?: 'en' | 'th' | 'mm' | null
   id: string
   student_id: string
-  subject_id: string
+  subject_id: string | null
   title: string
   created_at: string
   updated_at: string
-  subject?: Subject
+  subject?: Pick<Subject, 'name'>
 }
 
 export interface AiMessage {
@@ -54,10 +57,11 @@ export interface Conversation {
   subject_id: string | null
   created_at: string
   updated_at: string
-  student?: Profile
-  teacher?: Profile
-  subject?: Subject
-  last_message?: DirectMessage
+  student?: Pick<Profile, 'id' | 'full_name'>
+  teacher?: Pick<Profile, 'id' | 'full_name'>
+  subject?: Pick<Subject, 'name'>
+  unread_count?: number
+  last_message?: Pick<DirectMessage, 'content' | 'created_at' | 'sender_id'> | null
 }
 
 export interface DirectMessage {

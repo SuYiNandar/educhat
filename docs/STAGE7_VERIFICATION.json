@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Bangkok",
+  "verdict": "STAGE7_VERIFIED_WITH_DOCUMENTED_LIMITATIONS_STOP_FOR_REVIEW",
+  "buildId": "Pz2GDcWtVIqFGZpyiXKuN",
+  "scope": "Teacher overview, owned subjects and existing subject information only",
+  "entryGate": {
+    "stage61Verified": true,
+    "stage61Evidence": "STAGE61_VERIFICATION.json",
+    "currentAiLayoutRegression": "PASS; no confirmed duplicate live shell/header/composer defect reproduced"
+  },
+  "suites": {
+    "routes": {
+      "evidence": "STAGE7_ROUTES_BROWSER.json",
+      "PASS": 191,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "teacher": {
+      "evidence": "STAGE7_TEACHER_BROWSER.json",
+      "PASS": 38,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "dialogs": {
+      "evidence": "STAGE7_DIALOG_BROWSER.json",
+      "PASS": 4,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "contrastAndQuickActions": {
+      "evidence": "STAGE7_CONTRAST_BROWSER.json",
+      "PASS": 7,
+      "FAIL": 0
+    },
+    "aiLayout": {
+      "evidence": "STAGE7_AI_LAYOUT_AFTER.json",
+      "PASS": 1,
+      "FAIL": 0
+    },
+    "messaging": {
+      "evidence": "STAGE7_MESSAGING_BROWSER.json",
+      "PASS": 10,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "aiReadability": {
+      "evidence": "STAGE7_AI_READABILITY_BROWSER.json",
+      "PASS": 42,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "api": {
+      "evidence": "STAGE7_API_RESULTS.json",
+      "PASS": 30,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 4
+    }
+  },
+  "browserPassAssertions": 293,
+  "assertionsOverlapNotUniqueJourneys": true,
+  "localChecks": "STAGE7_LOCAL_CHECKS.json",
+  "regressions": {
+    "PASS": 64,
+    "FAIL": 0,
+    "newMeaningfulTeacherDataTests": 5
+  },
+  "ownership": {
+    "teacherAOwnManagement": "PASS",
+    "teacherBPermittedReadOnlyView": "PASS",
+    "teacherBDirectInsertUpdateDeleteAndSubjectDeleteDenied": "PASS",
+    "ownerInformationUnchangedAfterUnauthorizedAttempts": "PASS",
+    "liveSuccessfulDestructiveSubmissions": 0,
+    "browserOnlyDestructiveSuccessFixtures": "Explicitly intercepted; no writes forwarded"
+  },
+  "metrics": {
+    "evidence": "STAGE7_TEACHER_BROWSER.json",
+    "actualComparedValues": {
+      "subjects": 18,
+      "information": 26,
+      "unread": 0
+    },
+    "valuesAreSnapshotNotFabricatedAnalytics": true,
+    "subjectAndInformationCounts": "Complete owned collection paged in 500-row reads; relationship count per subject",
+    "unread": "Authorized exact HEAD count; unavailable on failure; active overview refresh 15s/focus/online/messages-changed",
+    "failedQueriesNeverBecomeSuccessfulZeroOrEmpty": true
+  },
+  "forms": {
+    "subjectCreate": "PASS: validation, one POST under double submit, server acknowledgment",
+    "informationCreateAndEdit": "PASS: all 5 categories persisted, existing synthetic owned entry edited",
+    "pendingLockAndEscapeProtection": "PASS: blocked until response; draft/error recovery",
+    "nativeDialogKeyboardTrapEscapeRestore": "PASS",
+    "subjectTitleDisclosure": "PASS: keyboard expanded/closed and complete content at 20 combinations of page, theme and width",
+    "draftScope": "Mounted dialog lifetime only; no new backend/browser-storage draft contract"
+  },
+  "responsive": {
+    "existingRoutes": 13,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "systemAndCollapsedShell": "PASS in all-route sweep",
+    "routeMeasurements": 185,
+    "teacherLongContentMeasurements": 30,
+    "documentHorizontalOverflowPx": 0,
+    "containerHorizontalOverflowPx": 0,
+    "aiLayoutStates": 21,
+    "aiUnintendedVerticalDocumentOverflowPx": 0,
+    "ordinaryPageVerticalScrolling": "Intentional inside accepted shell; not claimed as zero content height"
+  },
+  "accessibility": {
+    "actualRenderedTeacherContrastSamples": 266,
+    "minimumSampledContrastRatio": 5.9723196430639325,
+    "keyboardAndNamedFieldChecks": "PASS",
+    "englishThaiMyanmarLayout": "PASS with existing font fallbacks; native-speaker certification unverified",
+    "plainTextInformationAndMessagesSafe": "PASS; script/img strings never become executable elements",
+    "unexpectedNormalRouteRuntimeErrors": 0,
+    "fullWcagOrHardwareCertification": false
+  },
+  "aiAndMessaging": {
+    "singleVisibleShellHeaderComposer": "PASS after actual persisted AI response and reopen",
+    "realtimeFrames": 42,
+    "unreadPreviewPersistenceRetryAndIsolation": "PASS",
+    "safeMarkdownTablesCodeAndTitles": "42 browser assertions PASS; accepted renderer unchanged",
+    "allStudentAiMessagingSourceBytesUnchanged": true
+  },
+  "knowledge": {
+    "before": "STAGE7_KNOWLEDGE_BEFORE.json",
+    "after": "STAGE7_KNOWLEDGE_AFTER.json",
+    "total": 351,
+    "allOriginalContentHashesMatch": true,
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    }
+  },
+  "initialAndVisualReviewEvidence": [
+    {
+      "evidence": "STAGE7_TEACHER_BROWSER_INITIAL.json",
+      "result": "2PASS/1FAIL: unscoped text locator also matched hidden edit dialog; narrowed to visible information cards; no application defect attributed"
+    },
+    {
+      "evidence": "STAGE7_TEACHER_BROWSER_PRE_POLISH.json",
+      "captures": "screenshots/stage7/pre-polish/",
+      "result": "Passing initial structure tests did not address excessive mobile title height; compact previews and native full-detail disclosure added, all affected suites rerun."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "DESTRUCTIVE_SUBMISSIONS",
+      "status": "SKIPPED",
+      "reason": "NO_DELETIONS_AUTHORIZED"
+    },
+    {
+      "name": "PUBLIC_REGISTRATION_AND_EMAIL_DELIVERY",
+      "status": "SKIPPED",
+      "detail": "FOUR_APPROVED_FIXTURES_WERE_ADMINISTRATIVELY_CREATED_AND_CONFIRMED"
+    },
+    {
+      "name": "VISUAL_BROWSER_FORM_WORKFLOWS",
+      "status": "SKIPPED",
+      "detail": "API_SSR_AND_REALTIME_HARNESS_ONLY"
+    },
+    {
+      "name": "LIVE_DAILY_100_REQUEST_LIMIT",
+      "status": "SKIPPED",
+      "detail": "ISOLATED_REGRESSION_COVERS_LIMIT_LIVE_MINUTE_LIMIT_TESTED"
+    },
+    {
+      "name": "DESTRUCTIVE_SUBJECT_AND_SESSION_DELETION",
+      "status": "SKIPPED",
+      "detail": "RETAIN_SYNTHETIC_FIXTURES_NO_RECORD_DELETION"
+    }
+  ],
+  "unverified": [
+    "Physical mobile keyboard/safe-area hardware",
+    "Screen-reader/assistive hardware",
+    "Firefox/Safari engines",
+    "Broad native-speaker linguistic review",
+    "Production email/SMTP/confirmation/recovery",
+    "Exact historical Stage6 AI screenshot raster trigger (no current live DOM defect reproduced)"
+  ],
+  "screenshots": {
+    "gallery": "screenshots/stage7/index.html",
+    "realBeforeTeacherCaptures": 30,
+    "realAfterTeacherCaptures": 30,
+    "longContentFixtures": 30,
+    "realNonOwnerCapture": 1,
+    "cleanAiThemeWidthViews": 10,
+    "dialogErrorPendingEmptyCaptures": "See named fixture files and raw reports",
+    "nativeResolutionUnedited": true
+  },
+  "restrictions": {
+    "databaseSchemaMigrationsRlsAuthSettingsApiContractsChanged": false,
+    "existingStudentAiMessagingSourceChanged": false,
+    "newDependencies": false,
+    "knowledgeIntegration": false,
+    "adminPortalOrNewBackendFeatures": false,
+    "manualConversationRenaming": false,
+    "approvedSyntheticAcceptanceWrites": true,
+    "liveRecordsDeleted": false,
+    "stage8Started": false,
+    "commitOrPush": false
+  },
+  "rollback": "STAGE7_ROLLBACK_MANIFEST.json"
+}

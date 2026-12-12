@@ -1,0 +1,39 @@
+STAGE 1 — FOUR ORIGINAL BROWSER FAILURE RETESTS
+Approved scope: accessibility and ownership fixes before shared design-system work.
+Target: http://localhost:3000, dedicated Teacher B fixture, 3 December 2026.
+
+C21 PASS — Direct URL to Teacher A's synthetic subject shows a read-only notice.
+Add Info, Edit and Delete controls are absent. UI save/delete/open handlers also
+fail closed using the loaded trusted role and owner ID. RLS/schema/API unchanged.
+C22 PASS (targeted) — Navigation cards expose real named anchors with sibling
+actions. Keyboard Tab reached the Subjects metric link. Modal fields have label
+and error/description associations; chat/DM input and send controls are named.
+SSR semantic regressions cover associations and non-nested link/action structure.
+C23 PASS — Subject dialog focuses its first field. Shift+Tab reaches Close, then
+wraps to Create Subject; Tab wraps back to Close. Escape closes it and restores
+Add Subject focus. At 390x844 CSS viewport, navigation focuses Close navigation,
+wraps between Close and Sign Out, and Escape restores Open menu. Background
+content leaves the AX tree while the native dialog is modal.
+An initial native-dialog-only build allowed Tab to browser chrome. Explicit
+Tab boundary handling was added, then the production build and retests repeated.
+No new subject or destructive action was submitted during this Stage 1 retest.
+C24 PASS (targeted) — See STAGE1_CONTRAST_RESULTS.json. Default primary/white 6.288,
+hover primary/white 7.903, secondary/white 7.09, destructive/white 6.47 and muted
+text/white 7.578. Inputs use a stronger boundary; low-opacity message timestamps
+and placeholders were corrected. Full rendered WCAG certification remains later.
+
+Checks: ESLint PASS; TypeScript PASS; npm test 26/26 PASS; production Webpack build
+PASS. Modal correction additionally passed all four UI regression checks.
+Evidence: screenshots/stage1-2/stage1-01..04 captures. Native responsive captures
+include DevTools; do not infer CSS viewport from JPEG dimensions.
+Stage 2 may now proceed. Full page redesign (Stage 3 onward) is not authorized
+until the requested Stage 1/2 review checkpoint.
+
+4 DECEMBER FINAL PLAYWRIGHT FOLLOW-UP
+The remaining checks now pass on the corrected production build in an isolated
+Chrome session. Teacher A owner and Teacher B read-only views, Add/Edit dialogs,
+focus trap/Escape/restore, mobile drawer and keyboard-visible card focus pass.
+All 13 routes pass numeric overflow checks at 320/390/768/1024/1440px.
+See STAGE1_2_BROWSER_VERIFIED_RESULTS.json: 99 PASS, 0 FAIL, 0 BLOCKED,
+1 intentional destructive-action SKIP and 1 real-device UNVERIFIED group.
+Historical raw failed runs and focused harness corrections are retained.

@@ -1,0 +1,172 @@
+CURRENT STATUS: 30 live checks PASS; 0 FAIL; 0 BLOCKED; 4 SKIPPED.
+See PHASE1B_FINAL_ACCEPTANCE_REPORT.txt and PHASE1B_LIVE_RESULTS.json.
+The earlier blocked results below are retained as historical evidence.
+
+PHASE 1B ACCEPTANCE — 2026-12-03
+
+Recovery outcome (operator-provided live inspection evidence)
+TARGET_SATISFIED_RECEIPT_UNVERIFIED. Failed target checks 0; export data
+changes 0; sequences needing review 0. Knowledge 351/351 with 3 matching
+tables and 3 import-matching sequences. Exact functions 6/6, columns 70/70,
+constraints 37/37, indexes 26/26, policies 20/20, triggers 2/2 PASS.
+Application security 541/541, knowledge security 279/279, dangerous
+privileges 48/48, preexisting comparisons 12/12 PASS. Three function security
+diagnostics YES. Original knowledge hashes remain the supplied baseline:
+categories 8: 703e6715e1a16797c4e697e318824921
+knowledge_entries 40: c9b475c59a09792a2d817252682aa781
+keywords 303: 6afe565a9ea425b195280bde28b4a308
+
+This supersedes earlier HOLD instructions about establishing current target
+state. Keep 005_RECOVERY_INVESTIGATION.txt and original export unchanged.
+The original receipt is still unverified. Do not record 005 as successful,
+rerun it, create 006, or change migration history. Current target conditions
+require no additional migration. Historical executor behavior remains unknown.
+
+Future object privileges
+Current effective object security passed; broad Supabase default ACLs remain
+a future-object review concern, not evidence that existing hardening failed.
+Do not assume newly created objects inherit the present least-privilege state.
+Every future table/view/sequence/function must explicitly revoke unintended
+PUBLIC, anon, authenticated and service_role grants and then grant only the
+required operations/columns/execution. Include TRUNCATE, REFERENCES, TRIGGER
+and PostgreSQL 17 MAINTAIN in privilege reviews. Review creator-specific
+schema default ACLs, function PUBLIC EXECUTE, sequence usage, SECURITY DEFINER
+search_path/ownership and RLS alongside effective grants. Require negative
+role/ownership tests in the same change before deployment. No global default
+ACL modification is part of this acceptance work.
+
+Server-only key configuration
+Configure SUPABASE_SECRET_KEY in .env.local or the server deployment secret
+store. It takes precedence over SUPABASE_SERVICE_ROLE_KEY; blank/unset falls
+back to the legacy variable. A configured but invalid preferred key does not
+silently retry the legacy key. Never configure either with NEXT_PUBLIC_.
+Keep the existing public Supabase URL and anon/publishable client key.
+Restart the server after changes. Do not paste credentials into chat or put
+them in shell arguments, test reports, committed files or browser storage.
+The admin module imports server-only and disables persistence, refresh and
+URL session detection. It never shares an end-user session.
+
+Installed SDK: @supabase/supabase-js 2.120.0. No dependency upgrade required.
+Official guidance supports createClient(projectUrl, secretKey):
+https://supabase.com/docs/guides/getting-started/api-keys
+https://supabase.com/kb/troubleshooting/performing-administration-tasks-on-the-server-side-with-the-servicerole-secret-BYM4Fa
+Offline regression exercises the installed database and RPC transports with
+synthetic secret and legacy keys; this does not prove live credential validity.
+
+Acceptance commands (from repository root)
+1. node tests/phase1-authenticated-acceptance.mjs
+   Configuration, tracked-file and existing browser-bundle checks only.
+   No network, registration, provisioning, database or fixture writes.
+2. Configure the following privately in .env.local for an approved staging
+   target; do not use real personal accounts:
+   ACCEPTANCE_STAGING_CONFIRMED=true
+   ACCEPTANCE_PROJECT_URL=<exact NEXT_PUBLIC_SUPABASE_URL>
+   ACCEPTANCE_BASE_URL=<approved local/staging app URL>
+   ACCEPTANCE_STUDENT_A_EMAIL / ACCEPTANCE_STUDENT_A_PASSWORD
+   ACCEPTANCE_STUDENT_B_EMAIL / ACCEPTANCE_STUDENT_B_PASSWORD
+   ACCEPTANCE_TEACHER_A_EMAIL / ACCEPTANCE_TEACHER_A_PASSWORD
+   ACCEPTANCE_TEACHER_B_EMAIL / ACCEPTANCE_TEACHER_B_PASSWORD
+3. node tests/phase1-authenticated-acceptance.mjs --authenticate --verify-server-key
+   Only after step 2: performs login/refresh/local logout, explicit profile
+   projections, app role-route checks and a restricted server ledger read.
+   It never promotes accounts, creates fixtures or invokes paid Gemini calls.
+   Both modes deliberately exit 2 while full acceptance remains incomplete;
+   exit 1 means a failed check. No keys/tokens/emails/raw SDK errors are output.
+
+Teacher accounts must first follow phase1-provision-development-teacher.sql:
+privately match the approved staging project, confirmed Auth UUID and email;
+run its guarded owner procedure for dedicated accounts only. Public signup
+must remain student-only. No automated role promotion is in this harness.
+
+Outstanding full acceptance scenarios
+- Real form registration/email confirmation, login/logout and session expiry.
+- Controlled teacher provisioning with verified account/project identity.
+- Student/teacher negative authorization and cross-account data isolation.
+- Teacher subject and subject-info creation/update and ownership restrictions.
+- Gemini response with persisted paired messages, replay without duplicate
+  messages/provider call, and rate-limit behavior.
+- Student/teacher direct messages, recipient-only read marking, duplicate
+  reconciliation, Realtime delivery and reconnect catch-up.
+Retain synthetic fixture identifiers; do not delete records as cleanup.
+API/SQL unit tests do not establish browser or live provider acceptance.
+
+Current local result
+SUPABASE_SECRET_KEY selected with expected prefix; no private public-env
+exposure, configured secret in existing browser bundles or tracked files;
+.env.local ignored. Approved acceptance target and all four dedicated account
+credential pairs are missing. Authenticated execution and live key validity
+are therefore BLOCKED. Phase 2 remains blocked pending full acceptance.
+
+Local verification evidence
+- npm test: 19/19 PASS (includes secret precedence, legacy fallback,
+  missing-key 503, session options, installed SDK database/RPC transports).
+- npm run lint and npx tsc --noEmit: PASS.
+- npm run build -- --webpack: PASS, including production type checking.
+  Default Turbopack build was blocked by environment port-binding permissions;
+  no application build configuration was changed to work around it.
+- npm run test:acceptance after that production build: exposure checks PASS;
+  approved target and four account pairs BLOCKED; expected exit 2.
+- npm run test:http against own production server: 3 public pages 200,
+  4 protected pages 307 to login despite forged role cookie, 3 APIs JSON 401.
+  No authenticated writes or Gemini calls occurred.
+- Migration 001-005 file SHA256 values unchanged from recovery baseline.
+- No migrations, history edits, live database changes, commits or pushes.
+
+Approved target and synthetic setup — subsequent operator authorization
+The operator approved localhost:3000 and project student-support-assistant at
+https://botfwrnpemrhopjjqcjn.supabase.co. Read-only public Auth settings,
+restricted ledger SELECT and Auth Admin listUsers succeeded there, validating
+the secret and public keys against the exact approved project URL. Project
+name is operator-provided; the API URL independently identifies its ref.
+
+All four requested addresses were absent in complete Auth Admin pagination.
+They were created with unique cryptographic random passwords, confirmed email,
+student metadata, and a server-managed ownership marker. Credentials are only
+in .env.acceptance.local (ignored, mode 0600); no existing accounts were reset.
+Admin confirmation is for these operator-approved synthetic fixtures only;
+this does not establish public email delivery or browser registration success.
+
+.env.acceptance-teachers.local.sql contains the existing owner procedure with
+the two synthetic teacher UUID/email pairs, without passwords or API keys.
+Open that local file and run it in this project's SQL Editor as postgres;
+verify both notices and COMMITs. It is not a migration. The Secret API Key
+cannot execute the SQL owner procedure; no privileged RPC is being installed.
+
+The operator initially reported provisioning complete, but subsequent fresh
+authenticated reads still returned student for both intended teacher accounts.
+The first completed API run is retained in
+PHASE1B_TEACHER_PROVISIONING_BLOCKER.json. Its teacher route/API checks reflect
+missing teacher roles, not proof of a teacher authorization implementation bug.
+No teacher-dependent subject/chat/message fixture writes occurred in that run.
+
+After teacher roles are verified, run:
+node tests/phase1b-live-acceptance.mjs
+This checks project and key validity again before any fixture write, verifies
+local ownership receipts, and tests only the four dedicated accounts. It
+retains synthetic fixture IDs in PHASE1B_LIVE_RESULTS.json. It includes one
+Gemini request, request replay, minute quota claims without further provider
+calls, cross-user request collision, persisted DMs, Realtime and reconnect
+snapshot checks. No DELETE or knowledge writes are performed. Original
+knowledge MD5 hashes are reproduced from live REST records using a local-only
+PostgreSQL jsonb serializer before/after; no live SQL executor is installed.
+
+Latest final acceptance status: BLOCKED
+Two fresh acceptance runs verified both intended teacher profiles still have
+student role, despite the reported manual completion. Latest evidence:
+PHASE1B_LIVE_RESULTS.json. The teacher readiness assertions failed; remaining
+teacher-dependent scenarios were explicitly blocked rather than bypassed.
+Student A/B login, refresh, role route enforcement, four-account logout/session
+clearing, student role/email protections, cross-student profile isolation,
+metadata anti-escalation and student subject-write denial passed. All three
+original knowledge MD5 values independently matched both before and after.
+No subjects, sessions, Gemini generations or direct messages were created.
+No claim quota events were issued because teacher prerequisites were unmet.
+
+Remaining action: execute/verify both owner transactions in the exact approved
+project, then rerun the live harness. Capture notices/errors if roles remain
+student. Do not use a migration or grant broader privileges to resolve this.
+Public browser registration/email delivery and full visual form workflows
+remain outside the API harness; do not describe full Phase 1 acceptance as
+passed on the strength of isolated tests or administrative account creation.
+Latest regression: 19/19 PASS. ESLint, TypeScript and diff whitespace checks PASS.
+Migrations 001-005 remain byte-identical to the recorded recovery baseline.

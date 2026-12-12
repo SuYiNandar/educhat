@@ -1,0 +1,217 @@
+{
+  "target": {
+    "app": "http://localhost:3000",
+    "project": "botfwrnpemrhopjjqcjn"
+  },
+  "startedAt": "2026-12-06T06:05:24.804Z",
+  "results": [
+    {
+      "name": "READ_ONLY_KEY_AND_PROJECT_IDENTITY",
+      "status": "PASS"
+    },
+    {
+      "name": "KNOWLEDGE_BASELINE_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_AUTHENTICATED_APP_PAGES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_AUTHENTICATED_APP_PAGES",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_AUTHENTICATED_APP_PAGES",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_AUTHENTICATED_APP_PAGES",
+      "status": "PASS"
+    },
+    {
+      "name": "LIVE_RETAINED_PROFILE_ROLE_WRITE",
+      "status": "SKIPPED",
+      "detail": "RETAINED_RECORDS_IMMUTABLE_LOCAL_REGRESSION_COVERS_DENIAL"
+    },
+    {
+      "name": "STUDENT_PROFILE_ROLE_AND_EMAIL_BOUNDARY",
+      "status": "PASS"
+    },
+    {
+      "name": "USER_METADATA_CANNOT_PROMOTE_STUDENT",
+      "status": "SKIPPED",
+      "detail": "NO_RETAINED_AUTH_METADATA_MUTATIONS_LOCAL_REGRESSION_COVERS_BOUNDARY"
+    },
+    {
+      "name": "STUDENT_CANNOT_CREATE_SUBJECT",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_STUDENT_API_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_SUBJECT_CREATE_AND_MANAGE",
+      "status": "PASS"
+    },
+    {
+      "name": "SUBJECT_OWNERSHIP_AND_STUDENT_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_CREATE_CHAT_SESSIONS",
+      "status": "PASS"
+    },
+    {
+      "name": "AI_SESSION_ISOLATION_AND_CLIENT_WRITE_DENIAL",
+      "status": "PASS"
+    },
+    {
+      "name": "LIVE_GEMINI_AND_ATOMIC_MESSAGE_PERSISTENCE",
+      "status": "PASS"
+    },
+    {
+      "name": "AI_REPLAY_DUPLICATE_PREVENTION_AND_MESSAGE_ISOLATION",
+      "status": "PASS"
+    },
+    {
+      "name": "GLOBAL_REQUEST_ID_CROSS_ACCOUNT_CONCURRENCY",
+      "status": "PASS"
+    },
+    {
+      "name": "LIVE_MINUTE_QUOTA_AND_API_429",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_TEACHER_CONVERSATION_AND_DIRECTORY",
+      "status": "PASS"
+    },
+    {
+      "name": "BIDIRECTIONAL_REALTIME_PERSISTENCE_AND_DEDUPLICATION",
+      "status": "PASS"
+    },
+    {
+      "name": "DIRECT_MESSAGE_CROSS_ACCOUNT_AND_IDENTITY_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "KNOWLEDGE_RECORDS_UNCHANGED_DURING_ACCEPTANCE",
+      "status": "PASS"
+    },
+    {
+      "name": "PUBLIC_REGISTRATION_AND_EMAIL_DELIVERY",
+      "status": "SKIPPED",
+      "detail": "FOUR_APPROVED_FIXTURES_WERE_ADMINISTRATIVELY_CREATED_AND_CONFIRMED"
+    },
+    {
+      "name": "VISUAL_BROWSER_FORM_WORKFLOWS",
+      "status": "SKIPPED",
+      "detail": "API_SSR_AND_REALTIME_HARNESS_ONLY"
+    },
+    {
+      "name": "LIVE_DAILY_100_REQUEST_LIMIT",
+      "status": "SKIPPED",
+      "detail": "ISOLATED_REGRESSION_COVERS_LIMIT_LIVE_MINUTE_LIMIT_TESTED"
+    },
+    {
+      "name": "DESTRUCTIVE_SUBJECT_AND_SESSION_DELETION",
+      "status": "SKIPPED",
+      "detail": "RETAIN_SYNTHETIC_FIXTURES_NO_RECORD_DELETION"
+    }
+  ],
+  "fixtures": {
+    "subject": "2ed0f699-7515-4580-8392-e213be0c1a45",
+    "subjectInfo": "a76efe4d-7864-4320-86df-b658ebf389d1",
+    "sessionA": "60d140c3-dd69-40e9-bd48-bd6a1c40429f",
+    "sessionB": "37b3def0-34e9-4268-a127-c6778b00cbc4",
+    "geminiRequest": "7a0a882f-c0fe-4c4e-b0cd-388fa3ac1d93",
+    "collisionRequest": "b1e56b9e-d19a-4342-a3bc-b7b3932382fc",
+    "conversation": "c38a8231-6cc2-42bc-9ed9-69b9d3eab9bb",
+    "studentMessage": "ae7aaf87-e61c-47dd-a933-2ff7f08717d4",
+    "teacherMessage": "2d558d30-b1e1-4714-9746-1b9e67aa72fa",
+    "reconnectMessage": "4da5d104-9816-4447-9261-899c732a5465"
+  },
+  "limitations": [
+    "API/SSR/PostgREST/Realtime acceptance; visual browser forms and email confirmation delivery are not exercised.",
+    "Daily 100-request quota is covered by isolated regression; live minute quota is exercised without 100 synthetic writes."
+  ],
+  "knowledgeBefore": {
+    "categories": {
+      "count": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053"
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a"
+    },
+    "keywords": {
+      "count": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b"
+    }
+  },
+  "sessionCreateStatuses": {
+    "studentA": 201,
+    "studentB": 201
+  },
+  "knowledgeAfter": {
+    "categories": {
+      "count": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053"
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a"
+    },
+    "keywords": {
+      "count": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b"
+    }
+  },
+  "finishedAt": "2026-12-06T06:05:44.421Z",
+  "counts": {
+    "PASS": 29,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 6
+  },
+  "verdict": "API_ACCEPTANCE_PASSED_BROWSER_ACCEPTANCE_PENDING"
+}

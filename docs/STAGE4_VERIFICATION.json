@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-04",
+  "verdict": "PASS_WITH_EXPLICIT_UNVERIFIED_ITEMS",
+  "scope": "Stage 4 approved student experience only; Knowledge Base integration and Stage 5 not started",
+  "buildId": "YSmxkhjs42-uDOK-bUY0F",
+  "localChecks": {
+    "eslint": "PASS, zero warnings",
+    "typescript": "PASS",
+    "regressions": {
+      "passed": 42,
+      "failed": 0
+    },
+    "productionBuild": "PASS, next build --webpack"
+  },
+  "browser": {
+    "integration": {
+      "PASS": 191,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "studentWorkflows": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "longHistoryFixtures": {
+      "PASS": 11,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    }
+  },
+  "api": {
+    "PASS": 30,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 4
+  },
+  "evidence": {
+    "integration": "STAGE4_BROWSER_RESULTS.json",
+    "student": "STAGE4_STUDENT_RESULTS.json",
+    "longHistory": "STAGE4_HISTORY_LONG_RESULTS.json",
+    "api": "STAGE4_API_RESULTS.json",
+    "cursor": "STAGE4_CURSOR_LIVE_RESULTS.json",
+    "performanceBefore": "STAGE4_PERFORMANCE_BEFORE.json",
+    "performanceAfter": "STAGE4_PERFORMANCE_AFTER.json",
+    "knowledgeBefore": "STAGE4_KNOWLEDGE_BEFORE.json",
+    "knowledgeAfter": "STAGE4_KNOWLEDGE_AFTER.json",
+    "clientBoundary": "STAGE4_CLIENT_BOUNDARY.json"
+  },
+  "screenshots": {
+    "latest": 84,
+    "before": 6,
+    "hashesVerified": true
+  },
+  "preservation": {
+    "originalKnowledgeRecords": 351,
+    "originalHashesUnchanged": true,
+    "missingBaselineFiles": [],
+    "changedBaselineFiles": [
+      "src/hooks/useShellData.ts",
+      "src/app/(dashboard)/student/page.tsx",
+      "src/app/(dashboard)/student/ai-chats/page.tsx",
+      "src/app/(dashboard)/student/chat/[sessionId]/page.tsx"
+    ],
+    "protectedSourceAndMigrationsUnchanged": true
+  },
+  "limitations": [
+    "Physical mobile keyboard, safe-area behavior on hardware and screen-reader hardware unverified",
+    "Live destructive submissions intentionally skipped; browser DELETE requests intercepted; no live deletion",
+    "Four preexisting API skips retained; see API result reasons",
+    "Session-create API has no idempotency token: pending clicks prevented, uncertain acknowledgments require checking history before explicit retry",
+    "History remains bounded N+1 (20 sessions, four concurrent single-row previews); not a joined preview query",
+    "Cursor pagination is a live view; concurrent updates can reorder rows; refresh from top",
+    "Contrast and semantic checks are targeted, not a complete WCAG certification"
+  ],
+  "knowledgeTables": {
+    "categories": {
+      "count": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "expectedCount": 8,
+      "expectedMd5": "703e6715e1a16797c4e697e318824921",
+      "pass": true
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "expectedCount": 40,
+      "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+      "pass": true
+    },
+    "keywords": {
+      "count": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "expectedCount": 303,
+      "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+      "pass": true
+    }
+  },
+  "targetedTitleSync": {
+    "verdict": "PASS",
+    "buildId": "VvhF4SaCxWv5fx7qP3F3J",
+    "before": "STAGE4_TITLE_SYNC_BEFORE.json",
+    "after": "STAGE4_TITLE_SYNC_RESULTS.json",
+    "browserCounts": {
+      "PASS": 5,
+      "FAIL": 0
+    },
+    "regressions": {
+      "PASS": 42,
+      "FAIL": 0
+    },
+    "eslint": "PASS zero warnings",
+    "typescript": "PASS",
+    "productionBuild": "PASS webpack",
+    "broadStage4BrowserEvidence": "Earlier build retained; broad route sweep not repeated for this event-only fix",
+    "knowledgeBeforeAfter": "351 original records and all three original hashes match",
+    "remainingManualFindings": [
+      "Unnecessary teacher handoff",
+      "Repetitive AI responses",
+      "Registration rate-limit behavior",
+      "AI chat presentation improvements"
+    ],
+    "limits": "Same-document event; no cross-tab realtime synchronization promise; no policy/API change"
+  }
+}

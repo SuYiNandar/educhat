@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-03T10:09:15.954Z",
+  "project": "botfwrnpemrhopjjqcjn",
+  "method": "Read-only live REST records; original PostgreSQL jsonb MD5 calculated locally",
+  "results": [
+    {
+      "table": "categories",
+      "count": 8,
+      "expectedCount": 8,
+      "originalHash": "703e6715e1a16797c4e697e318824921",
+      "observedHash": "703e6715e1a16797c4e697e318824921",
+      "status": "PASS"
+    },
+    {
+      "table": "knowledge_entries",
+      "count": 40,
+      "expectedCount": 40,
+      "originalHash": "c9b475c59a09792a2d817252682aa781",
+      "observedHash": "c9b475c59a09792a2d817252682aa781",
+      "status": "PASS"
+    },
+    {
+      "table": "keywords",
+      "count": 303,
+      "expectedCount": 303,
+      "originalHash": "6afe565a9ea425b195280bde28b4a308",
+      "observedHash": "6afe565a9ea425b195280bde28b4a308",
+      "status": "PASS"
+    }
+  ],
+  "syntheticFixtureChecks": {
+    "ownEditPersisted": true,
+    "forbiddenInsertionAbsent": true,
+    "subjectId": "d51b7776-7b48-41f5-8476-3d233367cf52"
+  }
+}

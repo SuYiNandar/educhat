@@ -1,247 +1,40 @@
 'use client'
-
-import { useEffect, useState } from 'react'
-import { useParams, useRouter } from 'next/navigation'
-import { createClient } from '@/lib/supabase/client'
-import { useUser } from '@/hooks/useUser'
-import Card from '@/components/ui/Card'
+import {useEffect,useRef,useState} from 'react'
+import {useParams} from 'next/navigation'
+import Link from 'next/link'
+import {createClient} from '@/lib/supabase/client'
+import {useUser} from '@/hooks/useUser'
+import {canManageSubject} from '@/lib/ui/ownership'
+import {categories,loadTeacherSubject} from '@/lib/teacher/data'
+import {useToast} from '@/components/ui/Toast'
 import Button from '@/components/ui/Button'
-import Input from '@/components/ui/Input'
-import Textarea from '@/components/ui/Textarea'
-import Modal from '@/components/ui/Modal'
 import Badge from '@/components/ui/Badge'
 import Spinner from '@/components/ui/Spinner'
-import type { Subject, SubjectInfo } from '@/types'
-
-const CATEGORIES = [
-  { value: 'exam', label: 'Exam', variant: 'danger' as const },
-  { value: 'room', label: 'Room', variant: 'primary' as const },
-  { value: 'schedule', label: 'Schedule', variant: 'success' as const },
-  { value: 'announcement', label: 'Announcement', variant: 'warning' as const },
-  { value: 'general', label: 'General', variant: 'default' as const },
-]
-
-export default function SubjectDetailPage() {
-  const params = useParams()
-  const router = useRouter()
-  const { profile } = useUser()
-  const subjectId = params.subjectId as string
-
-  const [subject, setSubject] = useState<Subject | null>(null)
-  const [infoList, setInfoList] = useState<SubjectInfo[]>([])
-  const [loading, setLoading] = useState(true)
-  const [showModal, setShowModal] = useState(false)
-  const [editingId, setEditingId] = useState<string | null>(null)
-  const [formTitle, setFormTitle] = useState('')
-  const [formContent, setFormContent] = useState('')
-  const [formCategory, setFormCategory] = useState('general')
-  const [saving, setSaving] = useState(false)
-  const [error, setError] = useState('')
-
-  const fetchData = async () => {
-    const supabase = createClient()
-
-    const { data: subjectData } = await supabase
-      .from('subjects')
-      .select('*')
-      .eq('id', subjectId)
-      .single()
-
-    if (subjectData) setSubject(subjectData as Subject)
-
-    const { data: infoData } = await supabase
-      .from('subject_info')
-      .select('*')
-      .eq('subject_id', subjectId)
-      .order('created_at', { ascending: false })
-
-    if (infoData) setInfoList(infoData as SubjectInfo[])
-    setLoading(false)
-  }
-
-  useEffect(() => {
-    fetchData()
-  }, [subjectId])
-
-  const openCreate = () => {
-    setEditingId(null)
-    setFormTitle('')
-    setFormContent('')
-    setFormCategory('general')
-    setError('')
-    setShowModal(true)
-  }
-
-  const openEdit = (info: SubjectInfo) => {
-    setEditingId(info.id)
-    setFormTitle(info.title)
-    setFormContent(info.content)
-    setFormCategory(info.category)
-    setError('')
-    setShowModal(true)
-  }
-
-  const handleSave = async (e: React.FormEvent) => {
-    e.preventDefault()
-    setError('')
-    setSaving(true)
-    const supabase = createClient()
-
-    if (editingId) {
-      const { error: updateError } = await supabase
-        .from('subject_info')
-        .update({ title: formTitle, content: formContent, category: formCategory, updated_at: new Date().toISOString() })
-        .eq('id', editingId)
-      if (updateError) { setError(updateError.message); setSaving(false); return }
-    } else {
-      const { error: insertError } = await supabase
-        .from('subject_info')
-        .insert({ subject_id: subjectId, title: formTitle, content: formContent, category: formCategory })
-      if (insertError) { setError(insertError.message); setSaving(false); return }
-    }
-
-    setShowModal(false)
-    setSaving(false)
-    fetchData()
-  }
-
-  const handleDelete = async (id: string) => {
-    if (!confirm('Delete this information entry?')) return
-    const supabase = createClient()
-    await supabase.from('subject_info').delete().eq('id', id)
-    fetchData()
-  }
-
-  if (loading) return <Spinner className="mt-12" />
-
-  if (!subject) {
-    return (
-      <div className="text-center py-12">
-        <p className="text-text-light">Subject not found.</p>
-        <Button variant="ghost" className="mt-4" onClick={() => router.push('/teacher/subjects')}>
-          Back to Subjects
-        </Button>
-      </div>
-    )
-  }
-
-  return (
-    <div className="space-y-6">
-      <div className="flex items-center gap-3">
-        <button
-          onClick={() => router.push('/teacher/subjects')}
-          className="p-2 rounded-xl hover:bg-surface-dark transition-colors"
-        >
-          <svg className="w-5 h-5 text-text-light" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-          </svg>
-        </button>
-        <div className="flex-1">
-          <h2 className="text-xl font-bold text-text">{subject.name}</h2>
-          {subject.description && <p className="text-sm text-text-light">{subject.description}</p>}
-        </div>
-        <Button onClick={openCreate}>
-          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
-          </svg>
-          Add Info
-        </Button>
-      </div>
-
-      {infoList.length === 0 ? (
-        <Card className="text-center py-12">
-          <svg className="w-12 h-12 text-text-light/40 mx-auto mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-          </svg>
-          <p className="text-text-light font-medium">No information added yet</p>
-          <p className="text-sm text-text-light/70 mt-1">Add exam dates, room numbers, schedules and more</p>
-        </Card>
-      ) : (
-        <div className="space-y-3">
-          {infoList.map((info) => {
-            const cat = CATEGORIES.find(c => c.value === info.category) || CATEGORIES[4]
-            return (
-              <Card key={info.id}>
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex-1 min-w-0">
-                    <div className="flex items-center gap-2 mb-1">
-                      <Badge variant={cat.variant}>{cat.label}</Badge>
-                      <h4 className="font-medium text-text">{info.title}</h4>
-                    </div>
-                    <p className="text-sm text-text-light whitespace-pre-wrap">{info.content}</p>
-                  </div>
-                  <div className="flex items-center gap-1 flex-shrink-0">
-                    <button
-                      onClick={() => openEdit(info)}
-                      className="p-2 rounded-lg hover:bg-surface-dark text-text-light hover:text-primary transition-colors"
-                    >
-                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
-                      </svg>
-                    </button>
-                    <button
-                      onClick={() => handleDelete(info.id)}
-                      className="p-2 rounded-lg hover:bg-red-50 text-text-light hover:text-danger transition-colors"
-                    >
-                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-              </Card>
-            )
-          })}
-        </div>
-      )}
-
-      <Modal isOpen={showModal} onClose={() => setShowModal(false)} title={editingId ? 'Edit Information' : 'Add Information'}>
-        <form onSubmit={handleSave} className="space-y-4">
-          {error && (
-            <div className="bg-red-50 text-red-700 text-sm p-3 rounded-xl border border-red-100">{error}</div>
-          )}
-          <div className="space-y-1.5">
-            <label className="block text-sm font-medium text-text">Category</label>
-            <div className="flex flex-wrap gap-2">
-              {CATEGORIES.map((cat) => (
-                <button
-                  key={cat.value}
-                  type="button"
-                  onClick={() => setFormCategory(cat.value)}
-                  className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all ${
-                    formCategory === cat.value
-                      ? 'bg-primary text-white'
-                      : 'bg-surface-dark text-text-light hover:bg-border'
-                  }`}
-                >
-                  {cat.label}
-                </button>
-              ))}
-            </div>
-          </div>
-          <Input
-            id="infoTitle"
-            label="Title"
-            placeholder="e.g. Midterm Exam Date"
-            value={formTitle}
-            onChange={(e) => setFormTitle(e.target.value)}
-            required
-          />
-          <Textarea
-            id="infoContent"
-            label="Content"
-            placeholder="e.g. March 15, 2026 at 9:00 AM in Room 105"
-            rows={4}
-            value={formContent}
-            onChange={(e) => setFormContent(e.target.value)}
-            required
-          />
-          <div className="flex gap-3 justify-end">
-            <Button type="button" variant="ghost" onClick={() => setShowModal(false)}>Cancel</Button>
-            <Button type="submit" loading={saving}>{editingId ? 'Save Changes' : 'Add Info'}</Button>
-          </div>
-        </form>
-      </Modal>
-    </div>
-  )
+import {EmptyState,ErrorState} from '@/components/ui/State'
+import ConfirmDialog from '@/components/ui/ConfirmDialog'
+import InformationForm from '@/components/teacher/InformationForm'
+import SubjectDetails from '@/components/teacher/SubjectDetails'
+import type {Subject,SubjectInfo} from '@/types'
+export default function SubjectDetailPage(){
+ const {subjectId}=useParams<{subjectId:string}>(),{profile}=useUser(),owner=profile?.role==='teacher'?profile.id:undefined,key=`${owner}:${subjectId}`,notify=useToast()
+ const [revision,setRevision]=useState(0),[state,setState]=useState<{key:string;subject:Subject|null;info:SubjectInfo[];error:boolean}|null>(null),[filter,setFilter]=useState('all'),[open,setOpen]=useState(false),[editing,setEditing]=useState<SubjectInfo|null>(null),[deleting,setDeleting]=useState<SubjectInfo|null>(null),busy=useRef(false)
+ useEffect(()=>{if(!owner)return;let active=true;loadTeacherSubject(createClient(),subjectId).then(r=>{if(active)setState({key,...r,error:false})}).catch(()=>{if(active)setState({key,subject:null,info:[],error:true})});return()=>{active=false}},[owner,subjectId,key,revision])
+ const current=state?.key===key?state:null,subject=current?.subject??null,isOwner=canManageSubject(profile,subject),info=current?.info??[],visible=filter==='all'?info:info.filter(i=>(i.category||'general')===filter)
+ function add(){if(!isOwner)return;setEditing(null);setOpen(true)}
+ function edit(row:SubjectInfo){if(!isOwner)return;setEditing(row);setOpen(true)}
+ async function remove(){if(busy.current)throw Error('BUSY');if(!isOwner||deleting?.subject_id!==subjectId)throw Error('DENIED');busy.current=true;try{const r=await createClient().from('subject_info').delete().eq('id',deleting.id).eq('subject_id',subjectId).select('id').single();if(r.error||!r.data)throw Error('DELETE_FAILED');setRevision(x=>x+1);notify('Information deleted.');window.dispatchEvent(new Event('educhat:teacher-subjects-changed'))}finally{busy.current=false}}
+ if(!current)return <Spinner className="mt-12"/>
+ if(current.error||!subject)return <div className="space-y-4"><Link href="/teacher/subjects" className="inline-flex min-h-11 items-center rounded-control text-sm text-primary">Back to Subjects</Link><ErrorState title="Subject unavailable" description="We could not load this subject and its information. Retry or choose another subject." onRetry={()=>setRevision(x=>x+1)}/></div>
+ return <div className="space-y-6 [overflow-wrap:anywhere]">
+  <Link href="/teacher/subjects" aria-label="Back to subjects" className="inline-flex min-h-11 items-center rounded-control text-sm text-primary">← My subjects</Link>
+  <header className="rounded-card border border-border bg-panel p-5 sm:p-6"><div className="flex flex-wrap items-center justify-between gap-3"><Badge variant={isOwner?'primary':'default'}>{isOwner?'Editable subject':'Read-only subject'}</Badge>{isOwner&&<Button onClick={add}>Add Info</Button>}</div><h2 dir="auto" className="mt-4 line-clamp-2 text-2xl font-semibold leading-relaxed tracking-tight">{subject.name}</h2><p dir="auto" className="mt-2 line-clamp-3 max-w-prose whitespace-pre-wrap text-sm leading-relaxed text-text-light">{subject.description||'No description provided.'}</p><SubjectDetails subject={subject}/><p className="mt-3 text-xs text-text-light">{info.length} information {info.length===1?'entry':'entries'}</p></header>
+  {!isOwner&&<p role="status" className="rounded-control border border-border bg-panel p-4 text-sm text-text-light">This course information is read-only for your account.</p>}
+  <section aria-label="Subject information" className="space-y-5">
+   <div><h3 className="text-lg font-semibold">Subject information</h3><p className="mt-1 text-sm text-text-light">Exams, rooms, schedules and updates for this subject.</p></div>
+   <div role="group" aria-label="Filter information by category" className="flex flex-wrap gap-2">{[{value:'all',label:'All'},...categories].map(c=><Button key={c.value} variant={filter===c.value?'primary':'outline'} aria-pressed={filter===c.value} onClick={()=>setFilter(c.value)}>{c.label} <span className="tabular-nums">{c.value==='all'?info.length:info.filter(i=>(i.category||'general')===c.value).length}</span></Button>)}</div>
+   {info.length===0?<EmptyState title="No information added yet" description={isOwner?'Use Add Info to share details students can ask about.':'No subject information is available yet.'}/>:visible.length===0?<EmptyState title="No information in this category" description="Choose another category to see existing information." action={<Button variant="outline" onClick={()=>setFilter('all')}>Show all information</Button>}/>:<div className="space-y-4">{visible.map(row=><article key={row.id} data-information-id={row.id} className="rounded-card border border-border bg-panel p-5 sm:p-6"><Badge>{categories.find(c=>c.value===row.category)?.label||'General'}</Badge><h4 dir="auto" className="mt-3 text-lg font-semibold leading-relaxed">{row.title}</h4><p dir="auto" className="mt-3 max-w-prose whitespace-pre-wrap text-base leading-relaxed text-text-light">{row.content}</p>{isOwner&&<div className="mt-5 flex flex-wrap gap-2 border-t border-border pt-3"><Button variant="outline" aria-label={`Edit information ${row.title}`} onClick={()=>edit(row)}>Edit</Button><Button variant="ghost" aria-label={`Delete information ${row.title}`} onClick={()=>setDeleting(row)}>Delete</Button></div>}</article>)}</div>}
+  </section>
+  <InformationForm key={`${key}:${editing?.id??'new'}`} subjectId={subjectId} editing={editing} open={open} canManage={isOwner} onClose={()=>setOpen(false)} onSaved={()=>setRevision(x=>x+1)}/>
+  <ConfirmDialog isOpen={!!deleting&&isOwner} onClose={()=>setDeleting(null)} onConfirm={remove} title="Delete information?" description={`Delete “${deleting?.title??''}” from this subject? This cannot be undone.`} confirmLabel="Delete information" destructive/>
+ </div>
 }

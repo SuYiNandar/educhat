@@ -1,112 +1,12 @@
 import Link from 'next/link'
-
-export default function LandingPage() {
-  return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-cyan-50">
-      {/* Nav */}
-      <nav className="flex items-center justify-between px-6 lg:px-12 py-5">
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center shadow-sm">
-            <svg className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-            </svg>
-          </div>
-          <span className="font-bold text-xl text-text">EduChat</span>
-        </div>
-        <div className="flex items-center gap-3">
-          <Link
-            href="/login"
-            className="px-4 py-2 text-sm font-medium text-text-light hover:text-text transition-colors"
-          >
-            Sign In
-          </Link>
-          <Link
-            href="/register"
-            className="px-5 py-2.5 bg-primary text-white text-sm font-medium rounded-xl hover:bg-primary-dark transition-all shadow-sm hover:shadow-md"
-          >
-            Get Started
-          </Link>
-        </div>
-      </nav>
-
-      {/* Hero */}
-      <main className="max-w-5xl mx-auto px-6 pt-16 pb-24 text-center">
-        <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-border rounded-full px-4 py-1.5 text-sm text-text-light mb-6 shadow-sm">
-          <span className="w-2 h-2 bg-success rounded-full animate-pulse" />
-          Powered by AI
-        </div>
-
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-text leading-tight">
-          Your AI-Powered
-          <br />
-          <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            Educational Assistant
-          </span>
-        </h1>
-
-        <p className="mt-6 text-lg text-text-light max-w-2xl mx-auto leading-relaxed">
-          Teachers share course information. Students ask the AI. Get instant answers about exams, schedules, and more - all powered by your teacher&apos;s knowledge.
-        </p>
-
-        <div className="flex items-center justify-center gap-4 mt-10">
-          <Link
-            href="/register"
-            className="px-8 py-3.5 bg-primary text-white font-medium rounded-xl hover:bg-primary-dark transition-all shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 text-sm"
-          >
-            Start Learning
-          </Link>
-          <Link
-            href="/login"
-            className="px-8 py-3.5 bg-white text-text font-medium rounded-xl border border-border hover:bg-surface-dark transition-all shadow-sm text-sm"
-          >
-            Sign In
-          </Link>
-        </div>
-
-        {/* Features */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-24 text-left">
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl border border-border p-6 shadow-sm">
-            <div className="w-12 h-12 rounded-xl bg-indigo-50 flex items-center justify-center mb-4">
-              <svg className="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-              </svg>
-            </div>
-            <h3 className="font-semibold text-text mb-2">AI-Powered Answers</h3>
-            <p className="text-sm text-text-light leading-relaxed">
-              Ask questions about any subject and get instant, accurate answers based on your teacher&apos;s provided information.
-            </p>
-          </div>
-
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl border border-border p-6 shadow-sm">
-            <div className="w-12 h-12 rounded-xl bg-cyan-50 flex items-center justify-center mb-4">
-              <svg className="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-              </svg>
-            </div>
-            <h3 className="font-semibold text-text mb-2">Direct Teacher Chat</h3>
-            <p className="text-sm text-text-light leading-relaxed">
-              When the AI can&apos;t help, connect directly with your teacher through real-time messaging for personalized answers.
-            </p>
-          </div>
-
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl border border-border p-6 shadow-sm">
-            <div className="w-12 h-12 rounded-xl bg-amber-50 flex items-center justify-center mb-4">
-              <svg className="w-6 h-6 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-              </svg>
-            </div>
-            <h3 className="font-semibold text-text mb-2">Teacher Knowledge Base</h3>
-            <p className="text-sm text-text-light leading-relaxed">
-              Teachers add exam dates, room numbers, and schedules. The AI uses this data to provide accurate, up-to-date answers.
-            </p>
-          </div>
-        </div>
-      </main>
-
-      {/* Footer */}
-      <footer className="border-t border-border bg-white/50 py-6 text-center">
-        <p className="text-sm text-text-light">EduChat - AI-Powered Educational Assistant</p>
-      </footer>
-    </div>
-  )
-}
+import PublicTheme from '@/components/public/PublicTheme'
+import ShellIcon from '@/components/dashboard/ShellIcon'
+const primary='inline-flex min-h-12 items-center justify-center gap-2 rounded-control bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary-dark'
+export default function LandingPage(){return <PublicTheme>
+ <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-12 sm:px-6 sm:py-20 lg:grid-cols-2 lg:py-24">
+  <div><p className="mb-5 text-sm font-medium text-primary">A focused academic workspace</p><h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">A clearer path through your subjects.</h1><p className="mt-6 max-w-prose text-lg leading-relaxed text-text-light">Ask about your subjects, revisit saved conversations, and reach your teacher when you need more context.</p><div className="mt-8 flex flex-wrap gap-3"><Link href="/register" className={primary}>Get Started<ShellIcon name="chevron"/></Link><Link href="/login" className="inline-flex min-h-12 items-center justify-center rounded-control border border-input-border bg-panel px-6 py-3 text-sm font-medium hover:bg-surface-dark">Sign In</Link></div><p className="mt-5 max-w-prose text-sm leading-relaxed text-text-light">The AI uses information provided by the selected subject&apos;s teacher. Information may be incomplete; ask your teacher to clarify when needed.</p></div>
+  <figure aria-label="Illustrative product preview" className="min-w-0 rounded-dialog border border-border bg-panel p-5 sm:p-7"><figcaption className="mb-6 flex flex-wrap items-center justify-between gap-2 border-b border-border pb-4"><span className="inline-flex items-center gap-2 text-sm font-semibold"><span className="text-primary"><ShellIcon name="chat"/></span>Your subject workspace</span><span className="text-xs text-text-light">Illustrative workflow</span></figcaption><div className="rounded-card border border-border bg-surface p-4"><p className="text-xs font-medium uppercase tracking-wider text-text-light">Selected subject</p><p className="mt-2 font-semibold">Teacher-provided information</p><div className="mt-4 flex flex-wrap gap-2">{['Exam','Room','Schedule'].map(label=><span key={label} className="rounded-control border border-border bg-panel px-3 py-1 text-xs text-text-light">{label}</span>)}</div></div><ol className="mt-6 space-y-5 text-sm">{[['Choose a subject','Start with the subject you want to understand.'],['Ask your question','The assistant uses that subject’s available information.'],['Continue with your teacher','Use direct messaging for clarification.']].map(([title,text],i)=><li key={title} className="flex min-w-0 items-start gap-3"><span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-control bg-primary-soft font-medium text-primary">{i+1}</span><div><p className="font-medium">{title}</p><p className="mt-1 leading-relaxed text-text-light">{text}</p></div></li>)}</ol><p className="mt-6 border-t border-border pt-4 text-xs text-text-light">A guide to the experience, not a live conversation.</p></figure>
+ </section>
+ <section aria-labelledby="features-title" className="border-y border-border bg-panel px-4 py-14 sm:px-6"><div className="mx-auto max-w-6xl"><p className="text-sm font-medium text-primary">Stay connected to your learning</p><h2 id="features-title" className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">Subject context. Clear conversations. Direct support.</h2><div className="mt-9 grid gap-6 md:grid-cols-3">{[{icon:'chat' as const,title:'Ask your subject assistant',text:'Ask questions about exams, rooms, schedules and other information your subject teacher has shared. Reopen saved chats and continue the conversation.'},{icon:'inbox' as const,title:'Message your teacher',text:'Contact your subject teacher directly when you need clarification. Your conversation stays in the student–teacher messaging workspace.'},{icon:'subjects' as const,title:'Information from your teacher',text:'Teachers manage their subject information in one place. Answers depend on what has been provided; EduChat does not promise campus-wide knowledge.'}].map(f=><article key={f.title} className="min-w-0 rounded-card border border-border bg-surface p-5"><span className="inline-flex rounded-control bg-primary-soft p-2.5 text-primary"><ShellIcon name={f.icon}/></span><h3 className="mt-5 text-lg font-semibold">{f.title}</h3><p className="mt-3 text-sm leading-relaxed text-text-light">{f.text}</p></article>)}</div></div></section>
+ <section className="mx-auto grid max-w-6xl gap-8 px-4 py-14 sm:px-6 md:grid-cols-2"><div><h2 className="text-2xl font-semibold tracking-tight">Ask in the language you use.</h2><p className="mt-4 max-w-prose text-sm leading-relaxed text-text-light">Conversations support English, Thai and Myanmar text. The same subject context stays with your questions, whatever language you use.</p><div role="group" aria-label="Supported conversation languages" className="mt-5 flex flex-wrap gap-3 text-sm">{['English','ภาษาไทย','မြန်မာစာ'].map(name=><span key={name} className="rounded-control border border-border bg-panel px-4 py-3 leading-relaxed">{name}</span>)}</div></div><div className="rounded-card border border-border bg-panel p-6"><h2 className="text-2xl font-semibold tracking-tight">Begin with a subject.</h2><p className="mt-4 text-sm leading-relaxed text-text-light">Create a student account, explore available subjects and select one before starting an AI conversation. Already have an account? Sign in to return to your workspace.</p><Link href="/register" className={primary+' mt-6'}>Create a student account</Link></div></section>
+ </PublicTheme>}

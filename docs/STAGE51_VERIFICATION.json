@@ -1,0 +1,96 @@
+{
+  "verdict": "STAGE_5_1_TARGETED_PASS_READY_FOR_REVIEW",
+  "buildId": "Ni9_IqBmjlEi7hnKtdWkb",
+  "browser": {
+    "PASS": 42,
+    "FAIL": 0,
+    "BLOCKED": 0
+  },
+  "regressions": {
+    "PASS": 51,
+    "FAIL": 0
+  },
+  "api": {
+    "PASS": 30,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 4
+  },
+  "provider": {
+    "PASS": 8,
+    "FAIL": 0,
+    "BLOCKED": 0
+  },
+  "localChecks": {
+    "eslint": "PASS zero warnings",
+    "typescript": "PASS",
+    "productionBuild": "PASS webpack"
+  },
+  "tableReadability": {
+    "beforeMinWideColumnPx": 33.109375,
+    "afterMinWideColumnPx": 301.890625,
+    "beforeMaxWideCellHeightPx": 717,
+    "afterMaxWideCellHeightPx": 37,
+    "afterMinOrdinaryColumnPx": 160,
+    "afterMaxOrdinaryCellHeightPx": 57,
+    "documentOverflowPx": 0,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "tableMeasurements": 20,
+    "actualKeyboardScrollVerified": true,
+    "zeroOverflowAloneNotUsedAsAcceptance": true
+  },
+  "titleAccess": "Accessible full-title and subject dialog; keyboard Escape/focus restore verified",
+  "placeholder": "Ask about this subject\u2026",
+  "code": "14px preformatted code, contained keyboard scrolling, safe renderer unchanged",
+  "copyCode": "Frontend-feasible; assessment only, no control added",
+  "knowledge": {
+    "total": 351,
+    "originalHashesUnchanged": true,
+    "before": "STAGE51_KNOWLEDGE_BEFORE.json",
+    "after": "STAGE51_KNOWLEDGE_AFTER.json"
+  },
+  "changedSourceFiles": [
+    "src/app/(dashboard)/student/chat/[sessionId]/page.tsx",
+    "src/components/chat/AiMarkdown.tsx",
+    "src/components/chat/AiMessage.tsx",
+    "src/components/chat/AiTranscript.tsx"
+  ],
+  "allOtherSourceAndMigrationsUnchanged": true,
+  "screenshots": {
+    "before": 24,
+    "after": 26,
+    "deviceScaleFactor": 2,
+    "nativeResolutionNotResized": true
+  },
+  "unverified": [
+    "Physical mobile keyboard/safe-area hardware",
+    "Screen-reader hardware",
+    "Production email delivery",
+    "Broad native-speaker language quality"
+  ],
+  "skipped": [
+    "Live destructive submissions",
+    "Daily-100 live quota exhaustion",
+    "Live signup email flow"
+  ],
+  "full13RouteFiveWidthBrowserSweep": "Prior Stage 5 evidence retained, not rerun in targeted 5.1",
+  "stage6Started": false,
+  "knowledgeIntegrationStarted": false,
+  "evidence": [
+    "STAGE51_BROWSER_BEFORE.json",
+    "STAGE51_BROWSER_AFTER.json",
+    "STAGE51_API_RESULTS.json",
+    "STAGE51_PROVIDER_RESULTS.json",
+    "STAGE51_CHECKPOINT.md"
+  ]
+}

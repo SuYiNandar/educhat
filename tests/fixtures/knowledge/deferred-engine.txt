@@ -1,0 +1,85 @@
+import 'server-only'
+import { containsPhrase, inferredLanguage, languageCode, requestedLanguageFromText, MAX_QUERY_LENGTH, normalize, words } from './normalize'
+import type { Candidate, Evidence, GenerationEvidence, KnowledgeDataset, Language, RetrievalOptions, RetrievalResult } from './types'
+
+// Versioned development-calibrated policy, never a confidence probability.
+export const RANKING = Object.freeze({ exact: 300, phrase: 200, partialBase: 100, partialWord: 10, title: 200, distinct: 8, language: 2, collision: 8, minimum: 90, ambiguityGap: 8 })
+export function retrieve(dataset: KnowledgeDataset, input: unknown, options: RetrievalOptions = {}): RetrievalResult {
+  if (typeof input !== 'string') return { status: 'no_match', reason: 'unsupported_input' }
+  if (input.length > MAX_QUERY_LENGTH) return { status: 'no_match', reason: 'input_limit' }
+  const query = normalize(input)
+  if (!query) return { status: 'no_match', reason: 'empty_input' }
+  // Narrow software-library disambiguation, calibrated on development negatives.
+  // Not a general intent model; no institutional facts or answers are encoded.
+  if (/สูตร(?:ทำ)?อาหาร|\b(?:food|cooking) recipe\b/u.test(query)) return { status: 'no_match', reason: 'insufficient_evidence' }
+  if (/\b(?:python|javascript|npm|pip)\b/u.test(query) && /\blibrar(?:y|ies)\b/u.test(query)) return { status: 'no_match', reason: 'insufficient_evidence' }
+  if (!dataset.entries.length) return { status: 'no_match', reason: 'empty_collection' }
+  const explicit = languageCode(options.requestedLanguage) || requestedLanguageFromText(input)
+  const preferred = explicit || languageCode(options.contextLanguage) || inferredLanguage(input)
+  const queryWords = words(query), evidence = new Map<number, Map<string, Evidence>>()
+  const groups = new Map<string, Set<number>>()
+  for (const keyword of dataset.keywords) {
+    const phrase = normalize(keyword.text)
+    if (!phrase) continue
+    if (!groups.has(phrase)) groups.set(phrase, new Set())
+    groups.get(phrase)!.add(keyword.entryId)
+  }
+  for (const keyword of dataset.keywords) {
+    const phrase = normalize(keyword.text), tokens = words(phrase)
+    if (!phrase) continue
+    let kind: Evidence['kind'] | null = query === phrase ? 'exact' : containsPhrase(query, phrase) ? 'phrase' : null
+    const overlap = tokens.filter(x => queryWords.includes(x)).length
+    if (!kind && tokens.length >= 2 && overlap >= 2 && overlap / tokens.length >= 0.5) kind = 'partial'
+    if (!kind) continue
+    if (!evidence.has(keyword.entryId)) evidence.set(keyword.entryId, new Map())
+    const old = evidence.get(keyword.entryId)!.get(phrase)
+    if (!old || keyword.language === preferred && old.language !== preferred || (keyword.language === preferred) === (old.language === preferred) && keyword.keywordId < (old.keywordId ?? Infinity)) evidence.get(keyword.entryId)!.set(phrase, {
+      keywordId: keyword.keywordId, phrase: keyword.text, language: keyword.language, kind,
+      sharedEntryIds: [...groups.get(phrase)!].sort((a, b) => a - b),
+    })
+  }
+  const candidates: Candidate[] = []
+  for (const entry of dataset.entries) {
+    const ev = [...(evidence.get(entry.entryId)?.values() || [])]
+    const title = normalize(entry.title), titleMatch = containsPhrase(query, title)
+    if (titleMatch && !ev.some(x => normalize(x.phrase) === title)) ev.push({ keywordId: null, phrase: entry.title, language: null, kind: 'title', sharedEntryIds: [entry.entryId] })
+    if (!ev.length) continue
+    const factor = (x: Evidence) => {
+      const p = normalize(x.phrase), tokens = words(p)
+      return x.kind === 'exact' ? RANKING.exact + Math.min(40, 2 * [...p].length)
+        : x.kind === 'phrase' ? RANKING.phrase + Math.min(40, 2 * [...p].length)
+        : x.kind === 'title' ? RANKING.title + Math.min(40, 2 * [...p].length)
+        : Math.min(140, RANKING.partialBase + RANKING.partialWord * tokens.filter(t => queryWords.includes(t)).length + Math.floor(10 * tokens.filter(t => queryWords.includes(t)).length / Math.max(1, tokens.length)))
+    }
+    const strongest = [...ev].sort((a, b) => factor(b) - factor(a) || normalize(a.phrase).localeCompare(normalize(b.phrase), 'en'))[0]
+    const covered = words(normalize(strongest.phrase))
+    const titleOverlap = words(title).filter(x => queryWords.includes(x) && !covered.includes(x)).length
+    const score = factor(strongest) + Math.min(24, (ev.length - 1) * RANKING.distinct)
+      + Math.min(12, titleOverlap * 3) + (ev.some(x => x.language === preferred) ? RANKING.language : 0)
+      - (strongest.sharedEntryIds.length > 1 ? RANKING.collision : 0)
+    if (score < RANKING.minimum) continue
+    const available = [preferred, 'en', 'th', 'mm'].find(l => entry.answers[l as Language]?.trim()) as Language | undefined
+    if (!available) continue
+    const announcement = entry.categoryName === 'announcements'
+    candidates.push({ entryId: entry.entryId, title: entry.title, categoryId: entry.categoryId, categoryName: entry.categoryName,
+      answerLanguage: available, answer: entry.answers[available]!, relatedOffice: entry.relatedOffice,
+      requestedLanguage: explicit, translationFallback: available !== preferred, score,
+      explanation: [`strongest:${strongest.kind}:${factor(strongest)}`, `distinct:${Math.min(24, (ev.length - 1) * RANKING.distinct)}`, `title_overlap:${Math.min(12, titleOverlap * 3)}`, `language:${ev.some(x => x.language === preferred) ? RANKING.language : 0}`, `shared_keyword_penalty:${strongest.sharedEntryIds.length > 1 ? RANKING.collision : 0}`],
+      evidence: ev.sort((a, b) => (a.keywordId ?? 0) - (b.keywordId ?? 0)),
+      freshness: { verifiedCurrent: false, contentKind: announcement ? 'announcement_guidance' : 'undated_knowledge', limitations: announcement ? ['No dated notice or validity metadata; this is guidance, not a latest announcement.', 'Stored capability descriptions do not authorize unsupported application features.'] : ['No source publication/verification timestamp; current schedules, deadlines and office hours are not verified.'] },
+    })
+  }
+  candidates.sort((a, b) => b.score - a.score || a.entryId - b.entryId)
+  if (!candidates.length) return { status: 'no_match', reason: 'insufficient_evidence' }
+  const limit = Math.max(1, Math.min(10, Math.trunc(options.limit || 3)))
+  if (candidates.length > 1 && candidates[0].score - candidates[1].score <= RANKING.ambiguityGap) {
+    const plausible = candidates.filter(x => candidates[0].score - x.score <= RANKING.ambiguityGap).slice(0, Math.max(3, limit))
+    return { status: 'ambiguous', candidates: plausible, clarification: plausible.map(({ entryId, title, categoryName }) => ({ entryId, title, categoryName })) }
+  }
+  return { status: 'matched', candidate: candidates[0], alternatives: candidates.slice(1, limit) }
+}
+
+export function generationEvidence(candidate: Candidate): GenerationEvidence {
+  const { entryId, title, categoryId, categoryName, answerLanguage, answer, relatedOffice, translationFallback, freshness } = candidate
+  return { entryId, title, categoryId, categoryName, answerLanguage, answer, relatedOffice, translationFallback, freshness }
+}

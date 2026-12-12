@@ -1,0 +1,144 @@
+LATEST LOGIN INVESTIGATION AND ACCEPTANCE RECHECK
+Verified (UTC): 2026-12-03T09:42:56.517Z
+Private credential file: .env.acceptance.local in the repository root.
+Open it privately in VS Code with Cmd+P; find ACCEPTANCE_STUDENT_A_PASSWORD.
+Copy only the characters inside its quotes. Do not copy the variable name,
+quotes, or whitespace. Use the corresponding ACCEPTANCE_STUDENT_A_EMAIL.
+The file remains gitignored and mode 0600; no password is reproduced here.
+
+Fresh stored-credential login and trusted role checks passed for Student A,
+Teacher A and Teacher B. No password reset, account replacement, duplicate
+account creation, or role changes were needed. The served localhost:3000/login
+JavaScript contains exactly the approved Supabase project URL and the same
+public client key used by the harness. Project ref: botfwrnpemrhopjjqcjn.
+The reported UI credential failure was not reproduced using the stored
+credentials. The user's manually entered value was not inspected, so its
+exact mismatch is unknown; visual browser login remains a manual check.
+Evidence: PHASE1B_LOGIN_VERIFICATION.json.
+
+A complete live rerun finished at 2026-12-03T09:43:26.252Z:
+PASS 30; FAIL 0; BLOCKED 0; SKIPPED 4.
+Gemini, persistence/replay, quotas, role boundaries, cross-account isolation,
+subject management and Realtime tests passed again. The same four documented
+skips remain. All 351 knowledge records and original MD5 hashes matched before
+and after the recheck. Latest evidence: PHASE1B_LIVE_RESULTS.json; previous
+successful evidence: PHASE1B_PRE_LOGIN_RECHECK_RESULTS.json.
+No application source changes were needed in this login investigation.
+ESLint and diff whitespace checks passed. Earlier regression/build evidence
+below remains applicable. Application remains running at localhost:3000.
+No migration/history changes, secret disclosure or Phase 2 work occurred.
+
+--- PREVIOUS ACCEPTANCE REPORT (PRESERVED) ---
+
+PHASE 1B FINAL AUTHENTICATED ACCEPTANCE REPORT
+2026-12-03 — approved development target
+
+Verdict: API_ACCEPTANCE_PASSED_BROWSER_ACCEPTANCE_PENDING
+Executed API/SSR/PostgREST/Realtime acceptance passed. Full visual browser
+and public registration/email acceptance remain pending; Phase 2 is not authorized.
+
+Target: http://localhost:3000
+Supabase: student-support-assistant (operator-confirmed name)
+Verified project ref: botfwrnpemrhopjjqcjn
+Run started (UTC): 2026-12-03T09:33:57.635Z
+Run finished (UTC): 2026-12-03T09:34:17.611Z
+
+Results: PASS=30, FAIL=0, BLOCKED=0, SKIPPED=4
+
+PASS: READ_ONLY_KEY_AND_PROJECT_IDENTITY
+PASS: KNOWLEDGE_BASELINE_COUNTS
+PASS: STUDENT_A_AUTH_ROLE_AND_SESSION
+PASS: STUDENT_A_AUTHENTICATED_APP_PAGES
+PASS: STUDENT_B_AUTH_ROLE_AND_SESSION
+PASS: STUDENT_B_AUTHENTICATED_APP_PAGES
+PASS: TEACHER_A_AUTH_ROLE_AND_SESSION
+PASS: TEACHER_A_AUTHENTICATED_APP_PAGES
+PASS: TEACHER_B_AUTH_ROLE_AND_SESSION
+PASS: TEACHER_B_AUTHENTICATED_APP_PAGES
+PASS: STUDENT_PROFILE_ROLE_AND_EMAIL_BOUNDARY
+PASS: USER_METADATA_CANNOT_PROMOTE_STUDENT
+PASS: STUDENT_CANNOT_CREATE_SUBJECT
+PASS: TEACHER_STUDENT_API_BOUNDARIES
+PASS: TEACHER_SUBJECT_CREATE_AND_MANAGE
+PASS: SUBJECT_OWNERSHIP_AND_STUDENT_BOUNDARIES
+PASS: STUDENT_CREATE_CHAT_SESSIONS
+PASS: AI_SESSION_ISOLATION_AND_CLIENT_WRITE_DENIAL
+PASS: LIVE_GEMINI_AND_ATOMIC_MESSAGE_PERSISTENCE
+PASS: AI_REPLAY_DUPLICATE_PREVENTION_AND_MESSAGE_ISOLATION
+PASS: GLOBAL_REQUEST_ID_CROSS_ACCOUNT_CONCURRENCY
+PASS: LIVE_MINUTE_QUOTA_AND_API_429
+PASS: STUDENT_TEACHER_CONVERSATION_AND_DIRECTORY
+PASS: BIDIRECTIONAL_REALTIME_PERSISTENCE_AND_DEDUPLICATION
+PASS: DIRECT_MESSAGE_CROSS_ACCOUNT_AND_IDENTITY_BOUNDARIES
+PASS: STUDENT_A_LOGOUT_AND_APP_SESSION_CLEARED
+PASS: STUDENT_B_LOGOUT_AND_APP_SESSION_CLEARED
+PASS: TEACHER_A_LOGOUT_AND_APP_SESSION_CLEARED
+PASS: TEACHER_B_LOGOUT_AND_APP_SESSION_CLEARED
+PASS: KNOWLEDGE_RECORDS_UNCHANGED_DURING_ACCEPTANCE
+SKIPPED: PUBLIC_REGISTRATION_AND_EMAIL_DELIVERY — FOUR_APPROVED_FIXTURES_WERE_ADMINISTRATIVELY_CREATED_AND_CONFIRMED
+SKIPPED: VISUAL_BROWSER_FORM_WORKFLOWS — API_SSR_AND_REALTIME_HARNESS_ONLY
+SKIPPED: LIVE_DAILY_100_REQUEST_LIMIT — ISOLATED_REGRESSION_COVERS_LIMIT_LIVE_MINUTE_LIMIT_TESTED
+SKIPPED: DESTRUCTIVE_SUBJECT_AND_SESSION_DELETION — RETAIN_SYNTHETIC_FIXTURES_NO_RECORD_DELETION
+
+Application failure investigated and fixed
+The first complete live run reached Gemini but received HTTP 500. The
+configured/default gemini-2.5-flash generation returned provider HTTP 404
+even though models.get returned metadata. The SDK retry wrapper converted
+that HTTP error into an untyped Error, masking status-based fallback.
+A small generation succeeded with gemini-3.5-flash-lite. The server setting
+and default now use that verified model. No API protocol or architecture
+was changed. SDK internal retries were removed; existing bounded application
+retries retain provider status and limits. Provider failures now map to a
+sanitized AI_UNAVAILABLE HTTP 503 and retain pending-request failure cleanup.
+The application was rebuilt and restarted before the successful live rerun.
+Official model reference: https://aistudio.google.com/docs/models/gemini-3.5-flash-lite
+
+Regression evidence
+npm test: 22/22 PASS (including SDK status retention, single HTTP attempt,
+404 model fallback, sanitized availability error, daily quota boundary/expiry).
+npm run lint: PASS; npx tsc --noEmit: PASS.
+npm run build -- --webpack: PASS; no build configuration changes.
+TEST_BASE_URL=http://localhost:3000 npm run test:http: PASS.
+npm run test:acceptance: configuration/exposure readiness PASS; this command
+does not claim to execute the live suite. Actual live evidence is in
+PHASE1B_LIVE_RESULTS.json. npm audit --omit=dev: 0 vulnerabilities.
+
+Knowledge preservation (independently read before AND after the run)
+categories: 8 records; original MD5 703e6715e1a16797c4e697e318824921; before/after exact match
+knowledge_entries: 40 records; original MD5 c9b475c59a09792a2d817252682aa781; before/after exact match
+keywords: 303 records; original MD5 6afe565a9ea425b195280bde28b4a308; before/after exact match
+Total: 351/351. All IDs, relationships and multilingual row content match
+the original hashes. Live records were read via REST; PostgreSQL jsonb hash
+serialization ran locally only. No knowledge writes occurred.
+
+Scope and remaining acceptance limitations
+All four dedicated fixture accounts passed fresh login, trusted role, refresh
+and logout checks. Teacher roles were provisioned by the operator; this run
+did not grant roles or modify real users. Synthetic subjects, subject info,
+sessions, usage events and messages are retained; identifiers are in the
+redacted JSON evidence. Failed quota/collision requests were marked failed
+with request and attempt guards; no records were deleted.
+
+Public registration/email confirmation delivery and visual browser workflows
+were skipped, not passed. The four approved accounts had been administratively
+created and confirmed. API/SSR page responses do not establish that client
+forms, focus, validation or visual error recovery work. These remain release
+acceptance items before claiming complete end-to-end Phase 1 approval.
+Live daily quota load and destructive CRUD were deliberately skipped; daily
+limit/expiry and deletion/retention behavior are exercised in disposable local
+regression databases. No additional test accounts or destructive cleanup were used.
+
+Evidence preservation
+PHASE1B_GEMINI_FAILURE_RESULTS.json retains the pre-fix live failure.
+PHASE1B_PRE_TEACHER_RESULTS.json and PHASE1B_TEACHER_PROVISIONING_BLOCKER.json
+retain earlier provisioning blockers. 005_RECOVERY_INVESTIGATION.txt and the
+original preflight export remain unchanged. The original migration receipt
+is still unverified; this report does not record migration 005 as successful.
+Migrations 001-005 are byte-identical to the recorded baseline. No live
+migrations, migration history edits, resets, commits, pushes or Phase 2 work.
+
+Repeat command: node tests/phase1b-live-acceptance.mjs
+Only run against the approved local app/project with the ignored local fixture
+configuration. It creates additional retained synthetic fixtures and makes
+one real Gemini generation. Repeating within a minute can encounter the
+expected per-account quota from the preceding run.

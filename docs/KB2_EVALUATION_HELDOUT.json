@@ -1,0 +1,5709 @@
+{
+  "startedAt": "2026-12-06T05:59:02.990Z",
+  "mode": "heldout",
+  "queries": [
+    {
+      "id": "heldout-1-en",
+      "query": "Which building and floor houses the library?",
+      "language": "en",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 1,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 30.071249999999964
+    },
+    {
+      "id": "heldout-1-th",
+      "query": "ห้องสมุดตั้งอยู่บริเวณไหนของมหาวิทยาลัย",
+      "language": "th",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 1,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.548833000000059
+    },
+    {
+      "id": "heldout-1-mm",
+      "query": "စာကြည့်တိုက် ဘယ်နေရာမှာလဲ",
+      "language": "mm",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 1,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.119167000000061
+    },
+    {
+      "id": "heldout-2-en",
+      "query": "Where is a programming lab on campus?",
+      "language": "en",
+      "expectedIds": [
+        2
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 2,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        2
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 5.904457999999977
+    },
+    {
+      "id": "heldout-2-th",
+      "query": "ห้องคอมพิวเตอร์อยู่ส่วนไหนของมหาวิทยาลัย",
+      "language": "th",
+      "expectedIds": [
+        2
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 2,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        2
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 5.344749999999976
+    },
+    {
+      "id": "heldout-2-mm",
+      "query": "ကွန်ပျူတာခန်းကို ဘယ်မှာရှာရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        2
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 2,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        2,
+        18,
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.69033300000001
+    },
+    {
+      "id": "heldout-3-en",
+      "query": "Where can students buy snacks at the canteen?",
+      "language": "en",
+      "expectedIds": [
+        3
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 3,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        3
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.475832999999966
+    },
+    {
+      "id": "heldout-3-th",
+      "query": "โรงอาหารอยู่ตรงไหนบ้าง",
+      "language": "th",
+      "expectedIds": [
+        3
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 3,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        3
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.859040999999934
+    },
+    {
+      "id": "heldout-3-mm",
+      "query": "နေ့လယ်စာစားဖို့ စားသောက်ဆိုင်ဘယ်မှာရှိလဲ",
+      "language": "mm",
+      "expectedIds": [
+        3
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 3,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        3,
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.686332999999877
+    },
+    {
+      "id": "heldout-4-en",
+      "query": "How do I find the classroom for today's lesson?",
+      "language": "en",
+      "expectedIds": [
+        4
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 4,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        4
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.68041600000015
+    },
+    {
+      "id": "heldout-4-th",
+      "query": "จะตรวจสอบห้องเรียนของตัวเองได้อย่างไร",
+      "language": "th",
+      "expectedIds": [
+        4
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 4,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        4
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.550999999999931
+    },
+    {
+      "id": "heldout-4-mm",
+      "query": "အတန်းခန်းရဲ့တည်နေရာကို ဘယ်လိုကြည့်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        4
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 4,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        4,
+        16,
+        23
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.9783330000000205
+    },
+    {
+      "id": "heldout-5-en",
+      "query": "Is there a car park designated for students?",
+      "language": "en",
+      "expectedIds": [
+        5
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 5,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        5
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.294750000000022
+    },
+    {
+      "id": "heldout-5-th",
+      "query": "นักศึกษามีที่จอดรถที่กำหนดไว้หรือไม่",
+      "language": "th",
+      "expectedIds": [
+        5
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 5,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        5
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.432790999999952
+    },
+    {
+      "id": "heldout-5-mm",
+      "query": "ကားရပ်နားရာ နေရာကိုညွှန်ပြပါ",
+      "language": "mm",
+      "expectedIds": [
+        5
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 5,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        5
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.331165999999939
+    },
+    {
+      "id": "heldout-6-en",
+      "query": "Where do I go to the registrar office?",
+      "language": "en",
+      "expectedIds": [
+        6
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 6,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        6
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.5090419999999085
+    },
+    {
+      "id": "heldout-6-th",
+      "query": "สำนักงานทะเบียนตั้งอยู่ที่อาคารไหน",
+      "language": "th",
+      "expectedIds": [
+        6
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 6,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        6
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.391208000000006
+    },
+    {
+      "id": "heldout-6-mm",
+      "query": "မှတ်ပုံတင်ဌာန ဘယ်အဆောက်အအုံမှာရှိလဲ",
+      "language": "mm",
+      "expectedIds": [
+        6
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 6,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        6,
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.435333000000128
+    },
+    {
+      "id": "heldout-7-en",
+      "query": "Which finance office handles tuition fees?",
+      "language": "en",
+      "expectedIds": [
+        7
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 7,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        7
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.550916000000143
+    },
+    {
+      "id": "heldout-7-th",
+      "query": "สำนักงานการเงินตั้งอยู่ตรงไหน",
+      "language": "th",
+      "expectedIds": [
+        7
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 7,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        7,
+        33
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.391499999999951
+    },
+    {
+      "id": "heldout-7-mm",
+      "query": "ငွေကြေးဌာနကို ဘယ်မှာသွားရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        7
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 7,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        7,
+        18,
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.776957999999922
+    },
+    {
+      "id": "heldout-8-en",
+      "query": "Please tell me the office hours and lunch break.",
+      "language": "en",
+      "expectedIds": [
+        8
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 8,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        8
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.560124999999971
+    },
+    {
+      "id": "heldout-8-th",
+      "query": "สำนักงานมีเวลาทำการและพักกลางวันอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        8
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 8,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        8
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.556750000000193
+    },
+    {
+      "id": "heldout-8-mm",
+      "query": "ရုံးချိန်အတွင်း နားချိန်ကဘယ်အချိန်လဲ",
+      "language": "mm",
+      "expectedIds": [
+        8
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 8,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        8,
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.467208000000028
+    },
+    {
+      "id": "heldout-9-en",
+      "query": "How do I contact student affairs?",
+      "language": "en",
+      "expectedIds": [
+        9
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 9,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        9
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.513333999999986
+    },
+    {
+      "id": "heldout-9-th",
+      "query": "ต้องการติดต่อฝ่ายกิจการนักศึกษาต้องทำอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        9
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 9,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        9
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.263459000000239
+    },
+    {
+      "id": "heldout-9-mm",
+      "query": "ကျောင်းသားရေးရာကို ဘယ်လိုဆက်သွယ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        9
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 9,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        9,
+        16,
+        23
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.769041999999899
+    },
+    {
+      "id": "heldout-10-en",
+      "query": "I need to request documents from the university.",
+      "language": "en",
+      "expectedIds": [
+        10
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 10,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        10
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.313874999999825
+    },
+    {
+      "id": "heldout-10-th",
+      "query": "ต้องการขอเอกสารทางการของมหาวิทยาลัย",
+      "language": "th",
+      "expectedIds": [
+        10
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 10,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        10
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.543999999999869
+    },
+    {
+      "id": "heldout-10-mm",
+      "query": "တရားဝင်စာရွက်စာတမ်း ဘယ်လိုတောင်းရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        10
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 10,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        10,
+        16,
+        23
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.910667000000103
+    },
+    {
+      "id": "heldout-11-en",
+      "query": "Explain the attendance percentage requirement for exams.",
+      "language": "en",
+      "expectedIds": [
+        11
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 11,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        11
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.483458000000155
+    },
+    {
+      "id": "heldout-11-th",
+      "query": "กฎการเข้าเรียนมีผลต่อสิทธิ์สอบอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        11
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 11,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        11,
+        35,
+        24
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.618915999999899
+    },
+    {
+      "id": "heldout-11-mm",
+      "query": "အတန်းတက်ရောက်မှု စည်းကမ်းဘာရှိသလဲ",
+      "language": "mm",
+      "expectedIds": [
+        11
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 11,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        11
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.161333000000013
+    },
+    {
+      "id": "heldout-12-en",
+      "query": "What student uniform should I wear?",
+      "language": "en",
+      "expectedIds": [
+        12
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 12,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        12
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.34695899999997
+    },
+    {
+      "id": "heldout-12-th",
+      "query": "ชุดนักศึกษาที่เหมาะสมควรเป็นอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        12
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 12,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        12,
+        5
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.492125000000215
+    },
+    {
+      "id": "heldout-12-mm",
+      "query": "ယူနီဖောင်းနဲ့ပတ်သက်တဲ့ စည်းမျဉ်းကိုသိချင်တယ်",
+      "language": "mm",
+      "expectedIds": [
+        12
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 12,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        12
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.348916999999801
+    },
+    {
+      "id": "heldout-13-en",
+      "query": "Am I required to carry an id card on campus?",
+      "language": "en",
+      "expectedIds": [
+        13
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 13,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        13
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.446332999999868
+    },
+    {
+      "id": "heldout-13-th",
+      "query": "ต้องพกบัตรนักศึกษาตลอดเวลาหรือไม่",
+      "language": "th",
+      "expectedIds": [
+        13
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 13,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        13
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.133584000000155
+    },
+    {
+      "id": "heldout-13-mm",
+      "query": "ကျောင်းသားကတ်ကို အမြဲယူလာရမလား",
+      "language": "mm",
+      "expectedIds": [
+        13
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 13,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        13,
+        27,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.694541999999728
+    },
+    {
+      "id": "heldout-14-en",
+      "query": "What happens if I submit late?",
+      "language": "en",
+      "expectedIds": [
+        14
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 14,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        14
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.3480829999998605
+    },
+    {
+      "id": "heldout-14-th",
+      "query": "การส่งงานล่าช้ามีผลอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        14
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 14,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        14,
+        16,
+        17
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.64620799999966
+    },
+    {
+      "id": "heldout-14-mm",
+      "query": "နောက်ကျတင် လို့ရမရ ဆရာ့သတ်မှတ်ချက်ကဘာလဲ",
+      "language": "mm",
+      "expectedIds": [
+        14
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 14,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        14,
+        16,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.992499999999836
+    },
+    {
+      "id": "heldout-15-en",
+      "query": "I cannot attend class tomorrow; who should I inform?",
+      "language": "en",
+      "expectedIds": [
+        15
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 15,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        15
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.584584000000177
+    },
+    {
+      "id": "heldout-15-th",
+      "query": "ถ้าจำเป็นต้องขาดเรียนควรแจ้งใคร",
+      "language": "th",
+      "expectedIds": [
+        15
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 15,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        15
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.447291999999834
+    },
+    {
+      "id": "heldout-15-mm",
+      "query": "မနက်ဖြန်အတန်းပျက်မယ်ဆိုရင် ဘယ်သူ့ကိုပြောရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        15
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 15,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        15,
+        18,
+        23
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.978415999999925
+    },
+    {
+      "id": "heldout-16-en",
+      "query": "Which LMS submission method does my teacher require?",
+      "language": "en",
+      "expectedIds": [
+        16
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 16,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        16
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.464625000000069
+    },
+    {
+      "id": "heldout-16-th",
+      "query": "อยากทราบวิธีส่งงานที่อาจารย์กำหนด",
+      "language": "th",
+      "expectedIds": [
+        16
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 16,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        16,
+        17,
+        14
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.610290999999961
+    },
+    {
+      "id": "heldout-16-mm",
+      "query": "assignment ဘယ်လိုတင်ရမလဲ ဆိုတာမေးချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        16
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 16,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        16,
+        20,
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.447958999999628
+    },
+    {
+      "id": "heldout-17-en",
+      "query": "Where do I check the due date for my work?",
+      "language": "en",
+      "expectedIds": [
+        17
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 17,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        17
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.429708000000119
+    },
+    {
+      "id": "heldout-17-th",
+      "query": "จะตรวจสอบกำหนดส่งงานได้จากที่ใด",
+      "language": "th",
+      "expectedIds": [
+        17
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 17,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        17,
+        16,
+        14
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.591415999999754
+    },
+    {
+      "id": "heldout-17-mm",
+      "query": "အလုပ်တင်ရမယ့် နောက်ဆုံးရက်ကိုဘယ်လိုသိနိုင်လဲ",
+      "language": "mm",
+      "expectedIds": [
+        17
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 17,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        16,
+        29
+      ],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.448541000000205
+    },
+    {
+      "id": "heldout-18-en",
+      "query": "What submission format is accepted?",
+      "language": "en",
+      "expectedIds": [
+        18
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 18,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        18
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.336249999999836
+    },
+    {
+      "id": "heldout-18-th",
+      "query": "การส่งงานต้องใช้รูปแบบไฟล์ใด",
+      "language": "th",
+      "expectedIds": [
+        18
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 18,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        16,
+        18
+      ],
+      "top1": false,
+      "top3": true,
+      "reciprocalRank": 0.5,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.546332999999777
+    },
+    {
+      "id": "heldout-18-mm",
+      "query": "ဘယ် file format သုံးရမလဲ ဆိုတာရှင်းပြပါ",
+      "language": "mm",
+      "expectedIds": [
+        18
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 18,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        18,
+        29,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 5.098582999999962
+    },
+    {
+      "id": "heldout-19-en",
+      "query": "I want to clarify assignment instructions.",
+      "language": "en",
+      "expectedIds": [
+        19
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 19,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        19
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.403249999999844
+    },
+    {
+      "id": "heldout-19-th",
+      "query": "สามารถถามอาจารย์เมื่อไม่เข้าใจงานได้ไหม",
+      "language": "th",
+      "expectedIds": [
+        19
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 19,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        19,
+        28,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.628416000000016
+    },
+    {
+      "id": "heldout-19-mm",
+      "query": "assignment မရှင်းလို့ ဆရာကိုမေးချင်တယ်",
+      "language": "mm",
+      "expectedIds": [
+        19
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 19,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        19,
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.416291999999885
+    },
+    {
+      "id": "heldout-20-en",
+      "query": "I have an upload problem with my assignment.",
+      "language": "en",
+      "expectedIds": [
+        20
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 20,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.1248749999999745
+    },
+    {
+      "id": "heldout-20-th",
+      "query": "เมื่ออัปโหลดไม่ได้ควรตรวจสอบอะไร",
+      "language": "th",
+      "expectedIds": [
+        20
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 20,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        20,
+        29
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.580792000000201
+    },
+    {
+      "id": "heldout-20-mm",
+      "query": "upload မရဘူး ဆိုရင်ဘာလုပ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        20
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 20,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        20,
+        29,
+        27
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.807666000000154
+    },
+    {
+      "id": "heldout-21-en",
+      "query": "Where can I view the exam timetable?",
+      "language": "en",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 21,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        21
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.3966669999999795
+    },
+    {
+      "id": "heldout-21-th",
+      "query": "ตรวจสอบตารางสอบได้จากที่ไหน",
+      "language": "th",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 21,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        21
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.312415999999757
+    },
+    {
+      "id": "heldout-21-mm",
+      "query": "စာမေးပွဲအချိန်ဇယားကို ဘယ်ကကြည့်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 21,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        21,
+        18,
+        25
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.74716699999999
+    },
+    {
+      "id": "heldout-22-en",
+      "query": "Help me with an exam room check.",
+      "language": "en",
+      "expectedIds": [
+        22
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 22,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        22
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.41070899999977
+    },
+    {
+      "id": "heldout-22-th",
+      "query": "อยากเช็คห้องสอบของตัวเอง",
+      "language": "th",
+      "expectedIds": [
+        22
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 22,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        22
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.350458999999773
+    },
+    {
+      "id": "heldout-22-mm",
+      "query": "စာမေးပွဲခန်း နေရာဘယ်လိုစစ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        22
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 22,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        22,
+        16,
+        25
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.702624999999898
+    },
+    {
+      "id": "heldout-23-en",
+      "query": "What should I bring to exam?",
+      "language": "en",
+      "expectedIds": [
+        23
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 23,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        23
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.329541000000063
+    },
+    {
+      "id": "heldout-23-th",
+      "query": "ต้องเอาอะไรไปสอบบ้าง",
+      "language": "th",
+      "expectedIds": [
+        23
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 23,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        23
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.348750000000109
+    },
+    {
+      "id": "heldout-23-mm",
+      "query": "စာမေးပွဲဖြေဖို့ ဘာယူသွားရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        23
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 23,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        23,
+        25,
+        16
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.69170800000029
+    },
+    {
+      "id": "heldout-24-en",
+      "query": "What if I have a late arrival at an exam?",
+      "language": "en",
+      "expectedIds": [
+        24
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 24,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        24
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.405583999999635
+    },
+    {
+      "id": "heldout-24-th",
+      "query": "ถ้ามาสอบสายจะต้องปฏิบัติอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        24
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 24,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        24
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.401624999999967
+    },
+    {
+      "id": "heldout-24-mm",
+      "query": "စာမေးပွဲနောက်ကျ ရောက်ရင်ဘယ်လိုဖြစ်မလဲ",
+      "language": "mm",
+      "expectedIds": [
+        24
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 24,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        24,
+        16,
+        25
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.537832999999864
+    },
+    {
+      "id": "heldout-25-en",
+      "query": "What should I do if I missed exam?",
+      "language": "en",
+      "expectedIds": [
+        25
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 25,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        25
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.360167000000274
+    },
+    {
+      "id": "heldout-25-th",
+      "query": "ถ้าพลาดสอบควรติดต่อใคร",
+      "language": "th",
+      "expectedIds": [
+        25
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 25,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        25
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.189792000000125
+    },
+    {
+      "id": "heldout-25-mm",
+      "query": "စာမေးပွဲမဖြေရ လိုက်ရင်ဘယ်သူကိုဆက်သွယ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        25
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 25,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        25,
+        18,
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.80620799999997
+    },
+    {
+      "id": "heldout-26-en",
+      "query": "I forgot password for the campus LMS.",
+      "language": "en",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 26,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        26
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.3113750000002256
+    },
+    {
+      "id": "heldout-26-th",
+      "query": "ลืมรหัสผ่านระบบการเรียนต้องทำอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 26,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        26,
+        11,
+        15
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.660750000000007
+    },
+    {
+      "id": "heldout-26-mm",
+      "query": "password မေ့ နေလို့ပြန်ယူဖို့ဘာလုပ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 26,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        26,
+        23,
+        16
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.83358300000009
+    },
+    {
+      "id": "heldout-27-en",
+      "query": "Help: I cannot login to the portal.",
+      "language": "en",
+      "expectedIds": [
+        27
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 27,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        27
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 5.985166999999819
+    },
+    {
+      "id": "heldout-27-th",
+      "query": "ปัญหา login เข้าระบบไม่ได้ควรแก้ยังไง",
+      "language": "th",
+      "expectedIds": [
+        27
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 27,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        27,
+        20,
+        35
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.5615829999997
+    },
+    {
+      "id": "heldout-27-mm",
+      "query": "portal ဝင်မရ ဖြစ်နေပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        27
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 27,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        27,
+        20,
+        25
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.549750000000131
+    },
+    {
+      "id": "heldout-28-en",
+      "query": "The system unavailable message appears on the LMS.",
+      "language": "en",
+      "expectedIds": [
+        28
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 28,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        28
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.318834000000152
+    },
+    {
+      "id": "heldout-28-th",
+      "query": "หาก LMS ใช้งานไม่ได้ต้องตรวจสอบอะไร",
+      "language": "th",
+      "expectedIds": [
+        28
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 28,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        28,
+        23,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.5349999999998545
+    },
+    {
+      "id": "heldout-28-mm",
+      "query": "LMS မရဘူး ဖြစ်နေတဲ့အခါဘာစစ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        28
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 28,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        28,
+        20,
+        27
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.450542000000041
+    },
+    {
+      "id": "heldout-29-en",
+      "query": "I cannot upload file even after checking its format.",
+      "language": "en",
+      "expectedIds": [
+        29
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 29,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        29,
+        20,
+        18
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.434917000000041
+    },
+    {
+      "id": "heldout-29-th",
+      "query": "ปัญหาอัปโหลดไฟล์ต้องติดต่อฝ่ายไหน",
+      "language": "th",
+      "expectedIds": [
+        29
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 29,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        29,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.5009170000003
+    },
+    {
+      "id": "heldout-29-mm",
+      "query": "file upload မရဘူး ဆိုရင်နည်းပညာအကူအညီဘယ်မှာရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        29
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 29,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        29,
+        20,
+        27
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 5.113665999999739
+    },
+    {
+      "id": "heldout-30-en",
+      "query": "Who can I contact for IT support?",
+      "language": "en",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "coveredEntryId": 30,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.38779199999999
+    },
+    {
+      "id": "heldout-30-th",
+      "query": "ต้องการติดต่อ IT support",
+      "language": "th",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "coveredEntryId": 30,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 5.867457999999715
+    },
+    {
+      "id": "heldout-30-mm",
+      "query": "IT support အဖွဲ့ကိုဘယ်လိုဆက်သွယ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "coveredEntryId": 30,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.818457999999737
+    },
+    {
+      "id": "heldout-31-en",
+      "query": "Whom should I contact about assignment questions?",
+      "language": "en",
+      "expectedIds": [
+        31
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 31,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.396040999999968
+    },
+    {
+      "id": "heldout-31-th",
+      "query": "คำถามเรื่องงานควรสอบถามใคร",
+      "language": "th",
+      "expectedIds": [
+        31
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 31,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.396167000000332
+    },
+    {
+      "id": "heldout-31-mm",
+      "query": "assignment အတွက်ဘယ်သူကိုဆက်သွယ် ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        31
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 31,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        31,
+        16,
+        18
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.921875
+    },
+    {
+      "id": "heldout-32-en",
+      "query": "I have registration issues with my academic record.",
+      "language": "en",
+      "expectedIds": [
+        32
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 32,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        32
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.31879200000003
+    },
+    {
+      "id": "heldout-32-th",
+      "query": "ปัญหาการลงทะเบียนควรไปที่ไหน",
+      "language": "th",
+      "expectedIds": [
+        32
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 32,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        32,
+        33,
+        35
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.55054199999995
+    },
+    {
+      "id": "heldout-32-mm",
+      "query": "မှတ်ပုံတင်ကိစ္စ မေးဖို့ဘယ်ကိုသွားရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        32
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 32,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        32,
+        23,
+        16
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.786749999999756
+    },
+    {
+      "id": "heldout-33-en",
+      "query": "Who handles tuition payment issues?",
+      "language": "en",
+      "expectedIds": [
+        33
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 33,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        33,
+        7
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.373083999999835
+    },
+    {
+      "id": "heldout-33-th",
+      "query": "ปัญหาการชำระเงินควรติดต่อใคร",
+      "language": "th",
+      "expectedIds": [
+        33
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 33,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        33,
+        7,
+        32
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.473916999999801
+    },
+    {
+      "id": "heldout-33-mm",
+      "query": "ငွေတောင်းခံလွှာ receipt ဘယ်မှာရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        7,
+        33
+      ],
+      "expectedStatus": "ambiguous",
+      "coveredEntryId": 33,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        7,
+        33
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.5755410000001575
+    },
+    {
+      "id": "heldout-34-en",
+      "query": "There is a system issue; who is the contact?",
+      "language": "en",
+      "expectedIds": [
+        34
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 34,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.419416000000183
+    },
+    {
+      "id": "heldout-34-th",
+      "query": "ฝ่ายสนับสนุนด้านเทคนิคติดต่อได้อย่างไร",
+      "language": "th",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "coveredEntryId": 34,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.536874999999782
+    },
+    {
+      "id": "heldout-34-mm",
+      "query": "system issue ကိုဖြေရှင်းဖို့ဘယ်ဌာနကိုဆက်သွယ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        34
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 34,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        34,
+        18,
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 5.047667000000274
+    },
+    {
+      "id": "heldout-35-en",
+      "query": "I need help with an attendance issue in class.",
+      "language": "en",
+      "expectedIds": [
+        35
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 35,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        35,
+        11
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.41800000000012
+    },
+    {
+      "id": "heldout-35-th",
+      "query": "ปัญหาการเข้าเรียนควรแจ้งใคร",
+      "language": "th",
+      "expectedIds": [
+        35
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 35,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        35,
+        11
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.723250000000007
+    },
+    {
+      "id": "heldout-35-mm",
+      "query": "အတန်းခန်းကိစ္စကို ဘယ်သူ့ဆီမေးရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        35
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 35,
+      "group": "natural",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        35,
+        4,
+        18
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.949874999999793
+    },
+    {
+      "id": "heldout-36-en",
+      "query": "Where can I check latest announcements?",
+      "language": "en",
+      "expectedIds": [
+        36
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 36,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        36
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.070083999999952
+    },
+    {
+      "id": "heldout-36-th",
+      "query": "ควรอ่านประกาศล่าสุดจากที่ใด",
+      "language": "th",
+      "expectedIds": [
+        36
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 36,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        36
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.290457999999944
+    },
+    {
+      "id": "heldout-36-mm",
+      "query": "နောက်ဆုံးကြေညာချက်တွေ ဘယ်ကဖတ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        36
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 36,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        36,
+        18,
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.8123749999999745
+    },
+    {
+      "id": "heldout-37-en",
+      "query": "Has a cancelled class notice been posted?",
+      "language": "en",
+      "expectedIds": [
+        37
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 37,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        37
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.205707999999959
+    },
+    {
+      "id": "heldout-37-th",
+      "query": "มีข้อมูลยกเลิกชั้นเรียนให้ตรวจสอบไหม",
+      "language": "th",
+      "expectedIds": [
+        37
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 37,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        37
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.405416999999943
+    },
+    {
+      "id": "heldout-37-mm",
+      "query": "အတန်းဖျက် ကြေညာချက်တွေကိုဘယ်လိုကြည့်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        37
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 37,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        37,
+        16,
+        23
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.7657500000000255
+    },
+    {
+      "id": "heldout-38-en",
+      "query": "Give me an announcement summary.",
+      "language": "en",
+      "expectedIds": [
+        38
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 38,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        38
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.277874999999767
+    },
+    {
+      "id": "heldout-38-th",
+      "query": "ช่วยสรุปประกาศให้เข้าใจง่าย",
+      "language": "th",
+      "expectedIds": [
+        38
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 38,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        38
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.305084000000079
+    },
+    {
+      "id": "heldout-38-mm",
+      "query": "ကြေညာချက်အကျဉ်းချုပ် ပေးလို့ရလား",
+      "language": "mm",
+      "expectedIds": [
+        38
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 38,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        38
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.26916700000038
+    },
+    {
+      "id": "heldout-39-en",
+      "query": "How do I search announcements by topic?",
+      "language": "en",
+      "expectedIds": [
+        39
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 39,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        39,
+        36
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.3712500000001455
+    },
+    {
+      "id": "heldout-39-th",
+      "query": "อยากค้นหาประกาศตามหัวข้อ",
+      "language": "th",
+      "expectedIds": [
+        39
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 39,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        39
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.33658400000013
+    },
+    {
+      "id": "heldout-39-mm",
+      "query": "topic အလိုက်ကြေညာချက်ရှာ ချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        39
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 39,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        39
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.235375000000204
+    },
+    {
+      "id": "heldout-40-en",
+      "query": "Could you explain announcement wording in simple language?",
+      "language": "en",
+      "expectedIds": [
+        40
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 40,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        40
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.508417000000009
+    },
+    {
+      "id": "heldout-40-th",
+      "query": "ช่วยอธิบายประกาศเป็นภาษาง่าย",
+      "language": "th",
+      "expectedIds": [
+        40
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 40,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        40
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.398459000000003
+    },
+    {
+      "id": "heldout-40-mm",
+      "query": "လွယ်လွယ်ရှင်းပြ ပေးလို့ရတဲ့ကြေညာချက်ရှိလား",
+      "language": "mm",
+      "expectedIds": [
+        40
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 40,
+      "group": "freshness",
+      "authorship": "machine-authored; grounded in actual record IDs; no native-speaker review",
+      "actualStatus": "matched",
+      "actualIds": [
+        40,
+        19
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.385291000000052
+    },
+    {
+      "id": "heldout-mixed-1",
+      "query": "ကျေးဇူးပြုပြီး library location ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 1,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.358083000000079
+    },
+    {
+      "id": "heldout-mixed-2",
+      "query": "ကျေးဇူးပြုပြီး programming lab ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        2
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 2,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        2
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 5.888249999999971
+    },
+    {
+      "id": "heldout-mixed-3",
+      "query": "ကျေးဇူးပြုပြီး building 7 canteen ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        3
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 3,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        3
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.397083999999722
+    },
+    {
+      "id": "heldout-mixed-4",
+      "query": "ကျေးဇူးပြုပြီး class location ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        4
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 4,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        4
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.427291999999852
+    },
+    {
+      "id": "heldout-mixed-5",
+      "query": "ကျေးဇူးပြုပြီး student parking ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        5
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 5,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        5
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.401542000000063
+    },
+    {
+      "id": "heldout-mixed-6",
+      "query": "ကျေးဇူးပြုပြီး registration office ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        6
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 6,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        6
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.384791999999834
+    },
+    {
+      "id": "heldout-mixed-7",
+      "query": "ကျေးဇူးပြုပြီး financial matters ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        7
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 7,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        7
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.029667000000245
+    },
+    {
+      "id": "heldout-mixed-8",
+      "query": "ကျေးဇူးပြုပြီး opening hours ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        8
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 8,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        8
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.330582999999933
+    },
+    {
+      "id": "heldout-mixed-9",
+      "query": "ကျေးဇူးပြုပြီး contact student affairs ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        9
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 9,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        9
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.472125000000233
+    },
+    {
+      "id": "heldout-mixed-10",
+      "query": "ကျေးဇူးပြုပြီး official documents ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        10
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 10,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        10
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.366042000000107
+    },
+    {
+      "id": "heldout-mixed-11",
+      "query": "ကျေးဇူးပြုပြီး attendance percentage ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        11
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 11,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        11
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.404458999999861
+    },
+    {
+      "id": "heldout-mixed-12",
+      "query": "ကျေးဇူးပြုပြီး official activities ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        12
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 12,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        12
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.41354100000035
+    },
+    {
+      "id": "heldout-mixed-13",
+      "query": "ကျေးဇူးပြုပြီး campus identification ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        13
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 13,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        13
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.410374999999931
+    },
+    {
+      "id": "heldout-mixed-14",
+      "query": "ကျေးဇူးပြုပြီး assignment penalty ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        14
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 14,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        14
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.545333000000028
+    },
+    {
+      "id": "heldout-mixed-15",
+      "query": "ကျေးဇူးပြုပြီး cannot attend class ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        15
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 15,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        15
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.6778330000001915
+    },
+    {
+      "id": "heldout-mixed-16",
+      "query": "ကျေးဇူးပြုပြီး assignment submission ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        16
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 16,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        16
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.741250000000036
+    },
+    {
+      "id": "heldout-mixed-17",
+      "query": "ကျေးဇူးပြုပြီး assignment deadline ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        17
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 17,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        17
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.4911669999996775
+    },
+    {
+      "id": "heldout-mixed-18",
+      "query": "ကျေးဇူးပြုပြီး submission format ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        18
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 18,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        18
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.432999999999993
+    },
+    {
+      "id": "heldout-mixed-19",
+      "query": "ကျေးဇူးပြုပြီး clarify assignment ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        19
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 19,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        19
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.770125000000007
+    },
+    {
+      "id": "heldout-mixed-20",
+      "query": "ကျေးဇူးပြုပြီး internet connection ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        20
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 20,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.854749999999967
+    },
+    {
+      "id": "heldout-mixed-21",
+      "query": "ကျေးဇူးပြုပြီး exam timetable ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 21,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        21
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.984124999999949
+    },
+    {
+      "id": "heldout-mixed-22",
+      "query": "ကျေးဇူးပြုပြီး room check ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        22
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 22,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        22
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.307374999999865
+    },
+    {
+      "id": "heldout-mixed-23",
+      "query": "ကျေးဇူးပြုပြီး what to bring ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        23
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 23,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        23
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.346667000000252
+    },
+    {
+      "id": "heldout-mixed-24",
+      "query": "ကျေးဇူးပြုပြီး late for exam ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        24
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 24,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        24
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.343374999999924
+    },
+    {
+      "id": "heldout-mixed-25",
+      "query": "ကျေးဇူးပြုပြီး missed exam ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        25
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 25,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        25
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.366042000000107
+    },
+    {
+      "id": "heldout-mixed-26",
+      "query": "ကျေးဇူးပြုပြီး forgot password ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 26,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        26
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.715541999999914
+    },
+    {
+      "id": "heldout-mixed-27",
+      "query": "ကျေးဇူးပြုပြီး portal login issue ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        27
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 27,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        27
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.427791999999954
+    },
+    {
+      "id": "heldout-mixed-28",
+      "query": "ကျေးဇူးပြုပြီး system unavailable ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        28
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 28,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        28
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.417207999999846
+    },
+    {
+      "id": "heldout-mixed-29",
+      "query": "ကျေးဇူးပြုပြီး cannot upload file ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        29
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 29,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        29,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.401916999999685
+    },
+    {
+      "id": "heldout-mixed-30",
+      "query": "ကျေးဇူးပြုပြီး technical support ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        20,
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "coveredEntryId": 30,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.435665999999856
+    },
+    {
+      "id": "heldout-mixed-31",
+      "query": "ကျေးဇူးပြုပြီး assignment questions ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        31
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 31,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 8.227457999999842
+    },
+    {
+      "id": "heldout-mixed-32",
+      "query": "ကျေးဇူးပြုပြီး registration issues ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        32
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 32,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        32
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.742334000000028
+    },
+    {
+      "id": "heldout-mixed-33",
+      "query": "ကျေးဇူးပြုပြီး tuition payment ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        33
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 33,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        33,
+        7
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.4053750000002765
+    },
+    {
+      "id": "heldout-mixed-34",
+      "query": "ကျေးဇူးပြုပြီး system issue ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        34
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 34,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.3415829999999005
+    },
+    {
+      "id": "heldout-mixed-35",
+      "query": "ကျေးဇူးပြုပြီး attendance issue ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        35
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 35,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        35,
+        11
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.403334000000086
+    },
+    {
+      "id": "heldout-mixed-36",
+      "query": "ကျေးဇူးပြုပြီး latest announcements ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        36
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 36,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        36
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 8.289500000000317
+    },
+    {
+      "id": "heldout-mixed-37",
+      "query": "ကျေးဇူးပြုပြီး class cancellation ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        37
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 37,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        37
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.395083000000341
+    },
+    {
+      "id": "heldout-mixed-38",
+      "query": "ကျေးဇူးပြုပြီး summary of announcements ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        38
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 38,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        38,
+        36
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.441667000000052
+    },
+    {
+      "id": "heldout-mixed-39",
+      "query": "ကျေးဇူးပြုပြီး announcement by topic ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        39
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 39,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        39
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.455249999999978
+    },
+    {
+      "id": "heldout-mixed-40",
+      "query": "ကျေးဇူးပြုပြီး explain announcement ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        40
+      ],
+      "expectedStatus": "matched",
+      "coveredEntryId": 40,
+      "group": "mixed",
+      "authorship": "machine-generated mixed-script formatting probe, not natural-language fluency evidence",
+      "actualStatus": "matched",
+      "actualIds": [
+        40
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.458708999999999
+    },
+    {
+      "id": "heldout-unsupported-0",
+      "query": "What is the doctoral scholarship amount?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.442833999999948
+    },
+    {
+      "id": "heldout-unsupported-1",
+      "query": "How much is the student parking fee?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "matched",
+      "actualIds": [
+        5
+      ],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.65625
+    },
+    {
+      "id": "heldout-unsupported-2",
+      "query": "What scholarship deadline applies to doctoral students?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "matched",
+      "actualIds": [
+        17
+      ],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.747459000000163
+    },
+    {
+      "id": "heldout-unsupported-3",
+      "query": "What are the exact library opening hours tomorrow?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "matched",
+      "actualIds": [
+        8,
+        1
+      ],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.744333000000097
+    },
+    {
+      "id": "heldout-unsupported-4",
+      "query": "Where is the university swimming pool?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 7.509583999999904
+    },
+    {
+      "id": "heldout-unsupported-5",
+      "query": "Does the university provide free bicycle rentals?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.455207999999857
+    },
+    {
+      "id": "heldout-unsupported-6",
+      "query": "What is the dormitory deposit?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.275875000000269
+    },
+    {
+      "id": "heldout-unsupported-7",
+      "query": "How much is a graduation gown rental?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.292915999999877
+    },
+    {
+      "id": "heldout-unsupported-8",
+      "query": "What is the campus gym membership price?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.425000000000182
+    },
+    {
+      "id": "heldout-unsupported-9",
+      "query": "What is the weather in Bangkok today?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.283624999999574
+    },
+    {
+      "id": "heldout-unsupported-10",
+      "query": "Who is the prime minister of Canada?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.279208000000381
+    },
+    {
+      "id": "heldout-unsupported-11",
+      "query": "Recommend a Python library for plotting",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 0.059416999999939435
+    },
+    {
+      "id": "heldout-unsupported-12",
+      "query": "What JavaScript library should I install?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 0.0015419999999721767
+    },
+    {
+      "id": "heldout-unsupported-13",
+      "query": "Solve this quadratic equation",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.237042000000201
+    },
+    {
+      "id": "heldout-unsupported-14",
+      "query": "Write me a fantasy story",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.177416999999878
+    },
+    {
+      "id": "heldout-unsupported-15",
+      "query": "Find a restaurant in Paris",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.29095899999993
+    },
+    {
+      "id": "heldout-unsupported-16",
+      "query": "ขอสูตรทำอาหารเช้า",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 0.002917000000252301
+    },
+    {
+      "id": "heldout-unsupported-17",
+      "query": "ทุนปริญญาเอกเป็นเงินเท่าไร",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 7.892791999999645
+    },
+    {
+      "id": "heldout-unsupported-18",
+      "query": "หอพักต้องจ่ายมัดจำเท่าไร",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.3149999999996
+    },
+    {
+      "id": "heldout-unsupported-19",
+      "query": "ဘတ်စကက်ဘောကွင်း ဘယ်မှာရှိလဲ",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.354832999999871
+    },
+    {
+      "id": "heldout-unsupported-20",
+      "query": "ဂျပန်ကဗျာရေးပေးပါ",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.1927089999999225
+    },
+    {
+      "id": "heldout-unsupported-21",
+      "query": "Recommend a movie for tonight",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.261707999999999
+    },
+    {
+      "id": "heldout-unsupported-22",
+      "query": "Give me a cooking recipe",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 0.0010000000002037268
+    },
+    {
+      "id": "heldout-unsupported-23",
+      "query": "Who won the tennis tournament?",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.641124999999647
+    },
+    {
+      "id": "heldout-unsupported-24",
+      "query": "Explain black holes",
+      "language": "en",
+      "expectedIds": [],
+      "expectedStatus": "no_match",
+      "group": "unsupported",
+      "authorship": "machine-authored unsupported/irrelevant challenge",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 8.264166999999816
+    },
+    {
+      "id": "heldout-typo-0",
+      "query": "libary",
+      "language": "en",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "group": "typo",
+      "authorship": "machine-generated spelling perturbation; no correction assumed",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.05987499999992
+    },
+    {
+      "id": "heldout-typo-1",
+      "query": "registar office",
+      "language": "en",
+      "expectedIds": [
+        6
+      ],
+      "expectedStatus": "matched",
+      "group": "typo",
+      "authorship": "machine-generated spelling perturbation; no correction assumed",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.126624999999876
+    },
+    {
+      "id": "heldout-typo-2",
+      "query": "finace office",
+      "language": "en",
+      "expectedIds": [
+        7
+      ],
+      "expectedStatus": "matched",
+      "group": "typo",
+      "authorship": "machine-generated spelling perturbation; no correction assumed",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.127082999999857
+    },
+    {
+      "id": "heldout-typo-3",
+      "query": "exm timetable",
+      "language": "en",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "group": "typo",
+      "authorship": "machine-generated spelling perturbation; no correction assumed",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.087417000000187
+    },
+    {
+      "id": "heldout-typo-4",
+      "query": "passwrod reset",
+      "language": "en",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "group": "typo",
+      "authorship": "machine-generated spelling perturbation; no correction assumed",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.147291000000223
+    },
+    {
+      "id": "heldout-typo-5",
+      "query": "หองสมุด",
+      "language": "th",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "group": "typo",
+      "authorship": "machine-generated spelling perturbation; no correction assumed",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.333292000000256
+    },
+    {
+      "id": "heldout-typo-6",
+      "query": "စာမေးပွဲအချိန်ဇယာ",
+      "language": "mm",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "group": "typo",
+      "authorship": "machine-generated spelling perturbation; no correction assumed",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 4.389874999999847
+    },
+    {
+      "id": "collision-1",
+      "query": "enrollment",
+      "language": "en",
+      "expectedIds": [
+        6,
+        32
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        30,
+        247
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        6,
+        32
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.237292000000252
+    },
+    {
+      "id": "collision-2",
+      "query": "academic documents",
+      "language": "en",
+      "expectedIds": [
+        6,
+        10
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        31,
+        49
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        6,
+        10
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.248207999999977
+    },
+    {
+      "id": "collision-3",
+      "query": "receipt",
+      "language": "en",
+      "expectedIds": [
+        7,
+        33
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        36,
+        255
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        7,
+        33
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.125833000000057
+    },
+    {
+      "id": "collision-4",
+      "query": "assignment clarification",
+      "language": "en",
+      "expectedIds": [
+        19,
+        31
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        93,
+        241
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        19,
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.245875000000069
+    },
+    {
+      "id": "collision-5",
+      "query": "technical support",
+      "language": "en",
+      "expectedIds": [
+        20,
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        102,
+        233,
+        260
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        20,
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.229542000000038
+    },
+    {
+      "id": "collision-6",
+      "query": "ลงทะเบียนเรียน",
+      "language": "th",
+      "expectedIds": [
+        6,
+        32
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        160,
+        250
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        32,
+        6
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.2872080000001915
+    },
+    {
+      "id": "collision-7",
+      "query": "ค่าเทอม",
+      "language": "th",
+      "expectedIds": [
+        7,
+        33
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        164,
+        257
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        7,
+        33
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.833458999999948
+    },
+    {
+      "id": "collision-8",
+      "query": "IT support",
+      "language": "en",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        234,
+        261
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.224833000000217
+    },
+    {
+      "id": "collision-9",
+      "query": "ฝ่ายสนับสนุนด้านเทคนิค",
+      "language": "th",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        235,
+        263
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.333333000000039
+    },
+    {
+      "id": "collision-10",
+      "query": "IT support",
+      "language": "th",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        236,
+        264
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.239416999999776
+    },
+    {
+      "id": "collision-11",
+      "query": "technical support",
+      "language": "mm",
+      "expectedIds": [
+        20,
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        237,
+        265
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.2792499999995925
+    },
+    {
+      "id": "collision-12",
+      "query": "IT support",
+      "language": "mm",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "sourceKeywordIds": [
+        238,
+        266
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 4.168541000000005
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/auth/v1/user"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/v1/profiles"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/v1/categories"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/v1/knowledge_entries"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/v1/keywords"
+    }
+  ],
+  "sourceFiles": {
+    "engine": "6ee790c89d277f69eae15c45376a3190833cee5256e3cb19759463e680d57381",
+    "normalize": "2968fa063173d465c6c5b4ced2d6591fd2df95676c3b6e0e21a8c3c093ac8cf8",
+    "repository": "93f9c40ce14b4827a4c50b97c3f02a902067c7b1c2231386f94c0d71e946dc81",
+    "types": "41c8d43c5787259f83fc5ed975c12a82347235e875dc714b4a88a2219a1af061"
+  },
+  "repositoryMs": 671.356084,
+  "snapshot": {
+    "entries": 40,
+    "keywords": 303
+  },
+  "fixtureSha256": "192953fa73cb684f7c4f6374bfb0578440a2920cc6316d7dfcca799e5353ffc7",
+  "metrics": {
+    "top1": {
+      "numerator": 149,
+      "denominator": 161,
+      "value": 0.9254658385093167
+    },
+    "top3": {
+      "numerator": 153,
+      "denominator": 161,
+      "value": 0.9503105590062112
+    },
+    "mrr": {
+      "denominator": 161,
+      "value": 0.9472049689440993
+    },
+    "falsePositive": {
+      "numerator": 4,
+      "denominator": 25,
+      "value": 0.16
+    },
+    "unsupportedRejection": {
+      "numerator": 21,
+      "denominator": 25,
+      "value": 0.84
+    },
+    "ambiguity": {
+      "numerator": 18,
+      "denominator": 18,
+      "value": 1
+    },
+    "collision": {
+      "numerator": 12,
+      "denominator": 12,
+      "value": 1
+    },
+    "determinism": {
+      "numerator": 204,
+      "denominator": 204,
+      "value": 1
+    },
+    "languages": {
+      "en": {
+        "numerator": 38,
+        "denominator": 44,
+        "value": 0.8636363636363636
+      },
+      "th": {
+        "numerator": 35,
+        "denominator": 39,
+        "value": 0.8974358974358975
+      },
+      "mm": {
+        "numerator": 37,
+        "denominator": 39,
+        "value": 0.9487179487179487
+      },
+      "mixed": {
+        "numerator": 39,
+        "denominator": 39,
+        "value": 1
+      }
+    }
+  },
+  "latency": {
+    "unit": "ms",
+    "sampleSize": 204,
+    "p50": 4.458708999999999,
+    "p95": 7.509583999999904,
+    "max": 30.071249999999964
+  },
+  "failures": [
+    {
+      "id": "heldout-17-mm",
+      "query": "အလုပ်တင်ရမယ့် နောက်ဆုံးရက်ကိုဘယ်လိုသိနိုင်လဲ",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        17
+      ],
+      "actualStatus": "matched",
+      "actualIds": [
+        16,
+        29
+      ]
+    },
+    {
+      "id": "heldout-18-th",
+      "query": "การส่งงานต้องใช้รูปแบบไฟล์ใด",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        18
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        16,
+        18
+      ]
+    },
+    {
+      "id": "heldout-29-th",
+      "query": "ปัญหาอัปโหลดไฟล์ต้องติดต่อฝ่ายไหน",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        29
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        29,
+        20
+      ]
+    },
+    {
+      "id": "heldout-35-en",
+      "query": "I need help with an attendance issue in class.",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        35
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        35,
+        11
+      ]
+    },
+    {
+      "id": "heldout-35-th",
+      "query": "ปัญหาการเข้าเรียนควรแจ้งใคร",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        35
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        35,
+        11
+      ]
+    },
+    {
+      "id": "heldout-unsupported-1",
+      "query": "How much is the student parking fee?",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "actualStatus": "matched",
+      "actualIds": [
+        5
+      ]
+    },
+    {
+      "id": "heldout-unsupported-2",
+      "query": "What scholarship deadline applies to doctoral students?",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "actualStatus": "matched",
+      "actualIds": [
+        17
+      ]
+    },
+    {
+      "id": "heldout-unsupported-3",
+      "query": "What are the exact library opening hours tomorrow?",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "actualStatus": "matched",
+      "actualIds": [
+        8,
+        1
+      ]
+    },
+    {
+      "id": "heldout-unsupported-19",
+      "query": "ဘတ်စကက်ဘောကွင်း ဘယ်မှာရှိလဲ",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ]
+    },
+    {
+      "id": "heldout-typo-0",
+      "query": "libary",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        1
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-1",
+      "query": "registar office",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        6
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-2",
+      "query": "finace office",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        7
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-3",
+      "query": "exm timetable",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        21
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-4",
+      "query": "passwrod reset",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        26
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-5",
+      "query": "หองสมุด",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        1
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-6",
+      "query": "စာမေးပွဲအချိန်ဇယာ",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        21
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    }
+  ],
+  "status": "EVALUATED",
+  "policy": {
+    "frozenAt": "2026-12-06T05:59:02.792591+00:00",
+    "heldoutEvaluated": false,
+    "heldoutSha256": "192953fa73cb684f7c4f6374bfb0578440a2920cc6316d7dfcca799e5353ffc7",
+    "developmentEvidence": "docs/KB2_EVALUATION_DEVELOPMENT.json",
+    "sourceSha256": {
+      "engine": "6ee790c89d277f69eae15c45376a3190833cee5256e3cb19759463e680d57381",
+      "normalize": "2968fa063173d465c6c5b4ced2d6591fd2df95676c3b6e0e21a8c3c093ac8cf8",
+      "repository": "93f9c40ce14b4827a4c50b97c3f02a902067c7b1c2231386f94c0d71e946dc81",
+      "types": "41c8d43c5787259f83fc5ed975c12a82347235e875dc714b4a88a2219a1af061"
+    },
+    "thresholds": {
+      "top1": 0.8,
+      "top3": 0.9,
+      "perLanguage": 0.75,
+      "unsupported": 0.9,
+      "ambiguity": 0.9,
+      "collision": 0.9,
+      "determinism": 1
+    },
+    "rationale": "Development top1=227/230, top3=230/230, unsupported=20/20, collision=12/12. Lower heldout floors allow independent phrasing but require explicit failure reports. Security/data invariants zero tolerance. No tuning or threshold lowering after heldout evaluation.",
+    "independenceLimit": "Mechanically separated and hashed before first evaluation; same AI authored code/labels. Not an external human blind holdout; all native-language quality remains unverified.",
+    "preEvaluationCorrection": "Two typo-case requested-language labels corrected before any heldout evaluation; questions/expected IDs/status unchanged."
+  },
+  "acceptance": {
+    "overall": false,
+    "perLanguage": {
+      "en": true,
+      "th": true,
+      "mm": true,
+      "mixed": true
+    }
+  },
+  "finishedAt": "2026-12-06T05:59:06.618Z"
+}

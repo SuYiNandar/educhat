@@ -1,126 +1,57 @@
 import { NextResponse } from 'next/server'
-import { createClient } from '@/lib/supabase/server'
+import { getIdentity } from '@/lib/auth/authorization'
+import { createAdminClient } from '@/lib/supabase/admin'
 import { generateAIResponse } from '@/lib/gemini'
+import { ApiError, chronologicalHistory, readBody, validateChat } from '@/lib/api/validation'
+import { apiError } from '@/lib/api/errors'
 
 export async function POST(request: Request) {
-  const supabase = await createClient()
-  const { data: { user } } = await supabase.auth.getUser()
-
-  if (!user) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
-  }
-
-  const { sessionId, message } = await request.json()
-
-  if (!sessionId || typeof message !== 'string' || !message.trim()) {
-    return NextResponse.json({ error: 'sessionId and message are required' }, { status: 400 })
-  }
-
-  const { data: session, error: sessionError } = await supabase
-    .from('ai_chat_sessions')
-    .select('*, subjects(*, subject_info(*))')
-    .eq('id', sessionId)
-    .single()
-
-  if (sessionError || !session) {
-    return NextResponse.json(
-      { error: sessionError?.message || 'Session not found' },
-      { status: 404 }
-    )
-  }
-
-  const rawSubject = (session as { subjects?: Record<string, unknown> | Record<string, unknown>[] | null })
-    .subjects
-  const subject = Array.isArray(rawSubject) ? rawSubject[0] : rawSubject
-  let infoEntries = (subject?.subject_info as Record<string, unknown>[] | undefined) || []
-
-  if (subject?.id && (!Array.isArray(infoEntries) || infoEntries.length === 0)) {
-    const { data: rows } = await supabase
-      .from('subject_info')
-      .select('category, title, content')
-      .eq('subject_id', subject.id as string)
-      .order('created_at', { ascending: true })
-    if (rows?.length) infoEntries = rows
-  }
-  let subjectContext = `Subject: ${subject?.name || 'Unknown'}\n`
-  if (subject?.description) subjectContext += `Description: ${subject.description}\n`
-  subjectContext += '---\n'
-
-  if (infoEntries.length === 0) {
-    subjectContext += 'No information has been provided by the teacher yet.\n'
-  } else {
-    for (const info of infoEntries) {
-      const cat = String((info as { category?: string }).category || 'general').toUpperCase()
-      const title = String((info as { title?: string }).title || '')
-      const content = String((info as { content?: string }).content || '')
-      subjectContext += `[${cat}] ${title}: ${content}\n`
-    }
-  }
-
-  // Fetch conversation history (last 20 messages)
-  const { data: history } = await supabase
-    .from('ai_messages')
-    .select('role, content')
-    .eq('session_id', sessionId)
-    .order('created_at', { ascending: true })
-    .limit(20)
-
-  const conversationHistory = (history || []).map((msg: any) => ({
-    role: msg.role === 'user' ? 'user' as const : 'model' as const,
-    content: msg.content,
-  }))
-
-  const { error: userInsertError } = await supabase.from('ai_messages').insert({
-    session_id: sessionId,
-    role: 'user',
-    content: message,
-  })
-
-  if (userInsertError) {
-    return NextResponse.json(
-      { error: 'Could not save your message: ' + userInsertError.message },
-      { status: 400 }
-    )
-  }
-
-  // Call Gemini
+  let failed: (() => Promise<void>) | undefined
   try {
-    const { text, needsTeacher } = await generateAIResponse(
-      subjectContext,
-      conversationHistory,
-      message
-    )
-
-    // Insert AI response
-    await supabase.from('ai_messages').insert({
-      session_id: sessionId,
-      role: 'assistant',
-      content: text,
-      needs_teacher: needsTeacher,
+    const { supabase, user, role } = await getIdentity()
+    if (!user) throw new ApiError(401, 'UNAUTHORIZED', 'Unauthorized')
+    if (role !== 'student') throw new ApiError(403, 'FORBIDDEN', 'Student access required')
+    const { sessionId, requestId, message } = validateChat(await readBody(request))
+    const admin = createAdminClient()
+    const { data: session, error: sessionError } = await supabase.from('ai_chat_sessions')
+      .select('id, subject_id').eq('id', sessionId).eq('student_id', user.id).single()
+    // Legacy rows are subject-bound; campus rows have NULL subject_id by the scope CHECK.
+    if (sessionError || !session || !session.subject_id) throw new ApiError(404, 'NOT_FOUND', 'Chat not found')
+    const attemptId = crypto.randomUUID()
+    const { data: claim, error: claimError } = await supabase.rpc('claim_ai_request', {
+      p_request: requestId, p_session: sessionId, p_message: message, p_attempt: attemptId,
     })
-
-    // Update session title from first message
-    if (!history || history.length === 0) {
-      const title = message.length > 50 ? message.slice(0, 50) + '...' : message
-      await supabase
-        .from('ai_chat_sessions')
-        .update({ title, updated_at: new Date().toISOString() })
-        .eq('id', sessionId)
-    } else {
-      await supabase
-        .from('ai_chat_sessions')
-        .update({ updated_at: new Date().toISOString() })
-        .eq('id', sessionId)
+    if (claimError || !claim) throw new ApiError(503, 'PERSISTENCE_UNAVAILABLE', 'Chat is temporarily unavailable')
+    if (claim.state === 'complete') return NextResponse.json(claim.response)
+    if (claim.state === 'limited') throw new ApiError(429, 'RATE_LIMITED', 'Usage limit reached. Please try later.')
+    if (claim.state !== 'claimed') throw new ApiError(409, 'REQUEST_CONFLICT', 'A request is in progress or this request ID was already used')
+    failed = async () => {
+      const { error } = await admin.from('ai_chat_requests').update({ status: 'failed' }).eq('request_id', requestId).eq('attempt_id', attemptId).eq('status', 'pending')
+      if (error) console.error('Chat request cleanup failed', { requestId })
     }
-
-    return NextResponse.json({
-      content: text,
-      needsTeacher,
-      teacherId: subject?.teacher_id,
-      subjectId: subject?.id,
+    const { data: subject, error: subjectError } = await supabase.from('subjects').select('id,name,description').eq('id', session.subject_id).single()
+    const { data: info, error: infoError } = await supabase.from('subject_info').select('id,category,title,content').eq('subject_id', session.subject_id).order('id').limit(101)
+    if (subjectError || infoError || !subject) throw new ApiError(503, 'CONTEXT_UNAVAILABLE', 'Subject information is unavailable')
+    if ((info?.length ?? 0) > 100) throw new ApiError(422, 'CONTEXT_TOO_LARGE', 'Too much subject information. Contact your teacher.')
+    const context = `Subject: ${subject.name}\nDescription: ${subject.description ?? ''}\n` + (info ?? []).map(i => `[${i.category}] ${i.title}: ${i.content}`).join('\n')
+    if (context.length > 48000) throw new ApiError(422, 'CONTEXT_TOO_LARGE', 'Subject information exceeds the current assistant limit. Contact your teacher.')
+    const { data: history, error: historyError } = await supabase.from('ai_messages').select('role,content').eq('session_id', sessionId)
+      .order('created_at', { ascending: false }).order('id', { ascending: false }).limit(20)
+    if (historyError) throw new ApiError(503, 'HISTORY_UNAVAILABLE', 'Chat history is unavailable')
+    let answer: { text: string; needsTeacher: boolean }
+    try {
+      answer = await generateAIResponse(context, chronologicalHistory(history ?? []), message)
+    } catch {
+      throw new ApiError(503, 'AI_UNAVAILABLE', 'The assistant is temporarily unavailable. Please retry.')
+    }
+    const { text, needsTeacher } = answer
+    const { data: response, error: saveError } = await admin.rpc('finish_ai_request', {
+      p_request: requestId, p_attempt: attemptId, p_text: text, p_needs_teacher: needsTeacher,
     })
-  } catch (error: unknown) {
-    const msg = error instanceof Error ? error.message : 'Unknown error'
-    return NextResponse.json({ error: 'AI service error: ' + msg }, { status: 500 })
+    if (saveError || !response) throw new ApiError(503, 'SAVE_FAILED', 'Could not save the answer. Retry the same message.')
+    return NextResponse.json(response)
+  } catch (error) {
+    if (failed) await failed().catch(() => console.error('Chat cleanup unavailable'))
+    return apiError(error)
   }
 }

@@ -1,0 +1,245 @@
+{
+  "at": "2026-12-06T06:02:59.516Z",
+  "results": [
+    {
+      "name": "STUDENT_A_REPOSITORY_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_SAME_SHARED_KB",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_READ_ONLY_REQUESTS",
+      "status": "PASS",
+      "requests": [
+        {
+          "path": "/auth/v1/user",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/profiles",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/categories",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/knowledge_entries",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/keywords",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "name": "STUDENT_A_NO_PRIVATE_TABLE_READS",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_THAI_ANSWER_FROM_DB",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_MYANMAR_ALIAS_ANSWER",
+      "status": "PASS"
+    },
+    {
+      "name": "ANNOUNCEMENT_36_NOT_VERIFIED_CURRENT",
+      "status": "PASS"
+    },
+    {
+      "name": "ANNOUNCEMENT_37_NOT_VERIFIED_CURRENT",
+      "status": "PASS"
+    },
+    {
+      "name": "ANNOUNCEMENT_38_NOT_VERIFIED_CURRENT",
+      "status": "PASS"
+    },
+    {
+      "name": "ANNOUNCEMENT_39_NOT_VERIFIED_CURRENT",
+      "status": "PASS"
+    },
+    {
+      "name": "ANNOUNCEMENT_40_NOT_VERIFIED_CURRENT",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_REPOSITORY_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_SAME_SHARED_KB",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_READ_ONLY_REQUESTS",
+      "status": "PASS",
+      "requests": [
+        {
+          "path": "/auth/v1/user",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/profiles",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/categories",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/knowledge_entries",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/keywords",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "name": "STUDENT_B_NO_PRIVATE_TABLE_READS",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_THAI_ANSWER_FROM_DB",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_MYANMAR_ALIAS_ANSWER",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_REPOSITORY_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_SAME_SHARED_KB",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_READ_ONLY_REQUESTS",
+      "status": "PASS",
+      "requests": [
+        {
+          "path": "/auth/v1/user",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/profiles",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/categories",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/knowledge_entries",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/keywords",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "name": "TEACHER_A_NO_PRIVATE_TABLE_READS",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_THAI_ANSWER_FROM_DB",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_MYANMAR_ALIAS_ANSWER",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_REPOSITORY_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_SAME_SHARED_KB",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_READ_ONLY_REQUESTS",
+      "status": "PASS",
+      "requests": [
+        {
+          "path": "/auth/v1/user",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/profiles",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/categories",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/knowledge_entries",
+          "method": "GET"
+        },
+        {
+          "path": "/rest/v1/keywords",
+          "method": "GET"
+        }
+      ]
+    },
+    {
+      "name": "TEACHER_B_NO_PRIVATE_TABLE_READS",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_THAI_ANSWER_FROM_DB",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_MYANMAR_ALIAS_ANSWER",
+      "status": "PASS"
+    },
+    {
+      "name": "ANONYMOUS_ENGINE_DENIED",
+      "status": "PASS"
+    },
+    {
+      "name": "ANONYMOUS_categories_DIRECT_READ_DENIED",
+      "status": "PASS"
+    },
+    {
+      "name": "ANONYMOUS_knowledge_entries_DIRECT_READ_DENIED",
+      "status": "PASS"
+    },
+    {
+      "name": "ANONYMOUS_keywords_DIRECT_READ_DENIED",
+      "status": "PASS"
+    },
+    {
+      "name": "SERVICE_KEY_WITHOUT_USER_NOT_USED_AS_USER_IDENTITY",
+      "status": "PASS"
+    },
+    {
+      "name": "NO_DML_OR_RPC_IN_REPOSITORY",
+      "status": "PASS"
+    },
+    {
+      "name": "SERVER_ONLY_BOUNDARY",
+      "status": "PASS"
+    }
+  ],
+  "requests": [],
+  "sources": [],
+  "counts": {
+    "PASS": 36,
+    "FAIL": 0
+  },
+  "domainWrites": 0,
+  "rawAnswersPersisted": false
+}

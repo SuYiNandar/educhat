@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Bangkok",
+  "verdict": "TARGETED_VERIFICATION_PASSED_WITH_DOCUMENTED_LIMITATIONS_STOP_FOR_REVIEW",
+  "buildId": "6-PN2-r0Gd7RzoeFEve69",
+  "scope": "Stage 6.1 only; no Stage 7 or Knowledge Base integration",
+  "suites": {
+    "routes": {
+      "evidence": "STAGE61_ROUTES_BROWSER.json",
+      "PASS": 191,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "liveMessaging": {
+      "evidence": "STAGE61_LIVE_BROWSER.json",
+      "PASS": 10,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "longContentFixtures": {
+      "evidence": "STAGE61_FIXTURE_BROWSER.json",
+      "PASS": 18,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "contrast": {
+      "evidence": "STAGE61_CONTRAST_BROWSER.json",
+      "PASS": 2,
+      "FAIL": 0
+    },
+    "aiReadability": {
+      "evidence": "STAGE61_AI_READABILITY_BROWSER.json",
+      "PASS": 42,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "aiNewSessionResume": {
+      "evidence": "STAGE61_AI_RESUME_BROWSER.json",
+      "PASS": 7,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "aiPendingRetry": {
+      "evidence": "STAGE61_AI_PENDING_BROWSER.json",
+      "PASS": 5,
+      "FAIL": 0
+    },
+    "headfulAiLayoutAfter": {
+      "evidence": "STAGE61_AI_LAYOUT_AFTER.json",
+      "PASS": 1,
+      "FAIL": 0
+    },
+    "api": {
+      "evidence": "STAGE61_API_RESULTS.json",
+      "PASS": 30,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 4
+    }
+  },
+  "currentBuildBrowserPassAssertions": 276,
+  "assertionsOverlapNotUniqueJourneys": true,
+  "preChangeInvestigations": {
+    "headfulLayout": {
+      "evidence": "STAGE61_AI_LAYOUT_BEFORE.json",
+      "PASS": 1,
+      "FAIL": 0
+    },
+    "warningIsolation": {
+      "evidence": "STAGE61_INBOX_WARNING.json",
+      "PASS": 5,
+      "FAIL": 0
+    }
+  },
+  "findings": [
+    {
+      "finding": "Suspect duplicate AI shell/header in historical captures",
+      "classification": "Historical capture-only anomaly in supplied evidence; no reproducible live DOM defect",
+      "status": "VERIFIED_CURRENT_RENDERING_AND_CAPTURE_HARNESS_CORRECTED",
+      "evidence": [
+        "STAGE61_AI_LAYOUT_BEFORE.json",
+        "STAGE61_AI_LAYOUT_AFTER.json",
+        "STAGE61_AI_RESUME_BROWSER.json"
+      ],
+      "details": "Visible normal Chrome tested before application edits, after real response and reopened session. Exactly one shell/main/thread/conversation header/composer, no nested shell/sidebar, correct containment. Original rapid fullPage path lacked settle; replaced by fonts/layout-settled viewport capture. Exact historical compositor/raster trigger was not reproduced and remains UNVERIFIED. No AppShell or ConversationViewport code changes."
+    },
+    {
+      "finding": "Long participant/sender labels and composer crowding",
+      "classification": "Confirmed presentation defects/enhancements",
+      "status": "FIXED_AND_BROWSER_VERIFIED",
+      "details": "Two-line inbox names; one-line sender labels; accessible full-name/subject native dialog; direct-message max input height112px, AI default160px unchanged. Full plain text, relaxed multilingual message line height, dates/grouping preserved."
+    },
+    {
+      "finding": "Partial inbox warning in ordinary long-content screenshot",
+      "classification": "Confirmed test-fixture header defect",
+      "status": "FIXED_IN_HARNESS_AND_RECOVERY_VERIFIED",
+      "details": "Original ordinary fixture omitted Access-Control-Expose-Headers: content-range. Browser runtime re-creates warning on HTTP200 with omitted exposure and clears it after correct exposure/refresh. Separate intentional HEAD503 fixtures remain truthful and recover to count2. Actual authorized live inbox healthy; actual recipient/global unread clearing verified."
+    }
+  ],
+  "responsive": {
+    "routes": 13,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "routeMeasurements": 185,
+    "maxDocumentHorizontalOverflowPx": 0,
+    "maxContainerHorizontalOverflowPx": 0,
+    "aiLayoutStatesBefore": 21,
+    "aiLayoutStatesAfter": 21,
+    "aiDocumentVerticalOverflowPx": 0,
+    "longContentMeasurements": 21,
+    "shortViewport": {
+      "state": "short-viewport",
+      "field": 112,
+      "transcript": 166,
+      "send": 464,
+      "height": 500,
+      "doc": 500
+    }
+  },
+  "accessibility": {
+    "detailsDialogKeyboardTrapEscapeRestore": "PASS",
+    "inputLimitsAndIme": "PASS",
+    "safeScriptAndImageLiteralText": "PASS",
+    "dateSeparatorsAndGrouping": "PASS",
+    "actualRenderedTextContrastSamples": 200,
+    "minimumActualTextContrastRatio": 6.287528596095884,
+    "unexpectedRouteRuntimeErrors": 0,
+    "certification": false
+  },
+  "realtime": {
+    "actualFrames": 42,
+    "globalUnreadHeadCountVerified": 0,
+    "crossAccountIsolation": "PASS",
+    "lostAcknowledgmentRetryDeduplication": "PASS"
+  },
+  "regressions": {
+    "PASS": 59,
+    "FAIL": 0
+  },
+  "localChecks": "STAGE61_LOCAL_CHECKS.json",
+  "historicalScreenshotIntegrity": "STAGE61_HISTORICAL_SCREENSHOT_INTEGRITY.json",
+  "knowledge": {
+    "before": "STAGE61_KNOWLEDGE_BEFORE.json",
+    "after": "STAGE61_KNOWLEDGE_AFTER.json",
+    "total": 351,
+    "originalHashesUnchanged": true,
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    }
+  },
+  "retainedEarlierFailures": [
+    {
+      "evidence": "STAGE61_FIXTURE_BROWSER_INITIAL.json",
+      "result": {
+        "PASS": 17,
+        "FAIL": 1,
+        "BLOCKED": 0
+      },
+      "reason": "Short-viewport measurement occurred before VisualViewport resize update; retained1000px document immediately after500px resize. Settled retry gives500px document and166px transcript; no app viewport change made."
+    },
+    {
+      "evidence": "STAGE61_API_RESULTS_INITIAL.json",
+      "result": {
+        "PASS": 24,
+        "FAIL": 1,
+        "BLOCKED": 0,
+        "SKIPPED": 4
+      },
+      "reason": "Session creation failed during concurrent same-account global-signout browser workflow. Exact first HTTP statuses were not recorded, so interference attribution remains inferred. Isolated rerun with status instrumentation gives201/201 and30PASS. No API/auth implementation changes."
+    }
+  ],
+  "intentionalSkips": [
+    {
+      "name": "DESTRUCTIVE_SUBMISSIONS",
+      "status": "SKIPPED",
+      "reason": "NO_DELETIONS_AUTHORIZED"
+    },
+    {
+      "name": "PUBLIC_REGISTRATION_AND_EMAIL_DELIVERY",
+      "status": "SKIPPED",
+      "detail": "FOUR_APPROVED_FIXTURES_WERE_ADMINISTRATIVELY_CREATED_AND_CONFIRMED"
+    },
+    {
+      "name": "VISUAL_BROWSER_FORM_WORKFLOWS",
+      "status": "SKIPPED",
+      "detail": "API_SSR_AND_REALTIME_HARNESS_ONLY"
+    },
+    {
+      "name": "LIVE_DAILY_100_REQUEST_LIMIT",
+      "status": "SKIPPED",
+      "detail": "ISOLATED_REGRESSION_COVERS_LIMIT_LIVE_MINUTE_LIMIT_TESTED"
+    },
+    {
+      "name": "DESTRUCTIVE_SUBJECT_AND_SESSION_DELETION",
+      "status": "SKIPPED",
+      "detail": "RETAIN_SYNTHETIC_FIXTURES_NO_RECORD_DELETION"
+    }
+  ],
+  "unverified": [
+    "Exact historical AI screenshot raster/compositor trigger",
+    "Physical mobile keyboard/safe-area behavior",
+    "Screen-reader/assistive hardware",
+    "Firefox/Safari",
+    "Broad native-speaker linguistic review",
+    "Production email/SMTP/confirmation/recovery"
+  ],
+  "sourceChanges": [
+    "src/components/chat/ChatComposer.tsx",
+    "src/components/messaging/MessagingWorkspace.tsx",
+    "src/components/messaging/MessageTranscript.tsx",
+    "src/components/messaging/ConversationInbox.tsx"
+  ],
+  "protectedSourceMigrationsDependenciesUnchanged": true,
+  "screenshots": {
+    "gallery": "screenshots/stage61/index.html",
+    "realMessagingCaptures": 40,
+    "longContentTranscriptAndInboxCaptures": 20,
+    "aiBothThemeFiveWidthCaptures": 10,
+    "replacementFlaggedAiCaptures": 4,
+    "historicalImagesRetained": 8
+  },
+  "restrictions": {
+    "migrationsRun": false,
+    "schemaRlsAuthSettingsOrApiContractsChanged": false,
+    "recordsDeleted": false,
+    "stage7OrKbBegun": false,
+    "commitOrPush": false,
+    "databaseSchemaChanges": false,
+    "approvedSyntheticAcceptanceWrites": true
+  }
+}

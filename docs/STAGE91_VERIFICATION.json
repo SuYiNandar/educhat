@@ -1,0 +1,384 @@
+{
+  "stage": "9.1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Bangkok",
+  "buildId": "2OnZBEz8g7af07FsggK8x",
+  "developmentAcceptance": "PASS_WITH_EXPLICIT_LIMITATIONS",
+  "unrestrictedAcceptance": "BLOCKED",
+  "productionReadiness": "BLOCKED",
+  "issues": [
+    {
+      "id": "WEBKIT_FORCED_NAVIGATION_STRICT_ASSERTION",
+      "status": "FAIL",
+      "expectedPageErrors": 0,
+      "actualPageErrors": 16,
+      "explanation": "Original assertion retained. All14 events occur during forced document replacement with a same-origin RSC prefetch cancellation within 10ms; normal navigation has no page errors. Framework/browser teardown interaction, not established as an application defect. No CORS/security policy change or browser bypass.",
+      "evidence": "STAGE91_WEBKIT_BOUNDARIES.json"
+    },
+    {
+      "id": "WEBKIT_NORMAL_NAVIGATION_AND_CLEANUP",
+      "status": "PASS",
+      "evidence": "STAGE91_WEBKIT_NAVIGATION.json"
+    },
+    {
+      "id": "WEBKIT_SOCKET_CLOSE_CALLBACK_AFTER_CONTEXT_DISPOSAL",
+      "status": "UNVERIFIED",
+      "explanation": "Teacher shell topic legitimately remains until context disposal; this WebKit automation connection does not deliver the final socket-close callback. Explicit inbox/thread leave and overview counts verified."
+    },
+    {
+      "id": "FIREFOX_REPRESENTATIVE_WORKFLOWS",
+      "status": "UNVERIFIED",
+      "explanation": "Default and owned workspace-profile launches exit1: Could not find profile folder. No authenticated page executes.",
+      "evidence": "STAGE91_FIREFOX.json"
+    },
+    {
+      "id": "NATIVE_CHROME_200_AND_400_ZOOM",
+      "status": "PASS",
+      "evidence": [
+        "STAGE91_NATIVE_AFTER.json",
+        "STAGE91_NATIVE_PUBLIC.json"
+      ]
+    },
+    {
+      "id": "ALL_13_ROUTES_FIVE_WIDTH_REFLOW",
+      "status": "PASS",
+      "evidence": "STAGE91_SYSTEM_BROWSER.json"
+    },
+    {
+      "id": "ORIGINAL_154_AXE_INCOMPLETE_FINDINGS",
+      "status": "PASS",
+      "evidence": "STAGE91_ACCESSIBILITY_LEDGER.json"
+    },
+    {
+      "id": "IDLE_REQUEST_OPTIMIZATION",
+      "status": "PASS",
+      "historicalBefore": 158,
+      "historicalAfter": 80,
+      "currentComparable": 80,
+      "unfilteredCurrent": 88,
+      "explanation": "Comparable reference is actual-owned-row shape reconstruction, not original payload replay;18 reference versus20 unfiltered conversations. Retained read acknowledgements intercepted as already-read no-ops."
+    },
+    {
+      "id": "REAL_UNREAD_FRESHNESS_AND_RECONNECT",
+      "status": "PASS",
+      "evidence": "STAGE91_LIVE_BROWSER.json"
+    },
+    {
+      "id": "ISOLATED_NATIVE_UI_LOGIN_TIMEOUT_ROOT_CAUSE",
+      "status": "UNVERIFIED",
+      "explanation": "One earlier setup timed out without an Auth response record. Direct auth and serial browser retries succeed with200; no rate-limit cause or application defect established. Failed attempt preserved.",
+      "evidence": [
+        "STAGE91_NATIVE_LOGIN_ATTEMPT.json",
+        "STAGE91_AUTH_DIAGNOSTIC.json",
+        "STAGE91_NATIVE_AFTER.json"
+      ]
+    },
+    {
+      "id": "PHYSICAL_MOBILE_KEYBOARD_SCREEN_READER_HARDWARE",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "PRODUCTION_AUTH_EMAIL_CONFIRMATION_RECOVERY",
+      "status": "UNVERIFIED",
+      "explanation": "Separately gated production authentication work package; no settings changed or production delivery verified."
+    },
+    {
+      "id": "UNRESTRICTED_CROSS_BROWSER_ACCEPTANCE",
+      "status": "BLOCKED",
+      "explanation": "Firefox coverage and the strict forced-navigation diagnostic are not closed as passes."
+    }
+  ],
+  "suites": [
+    {
+      "name": "Existing broad role/ownership/keyboard/route suite",
+      "evidence": "STAGE91_ROUTES_BROWSER.json",
+      "buildId": "KOcmM_p0S98SpvYcl2xNy",
+      "counts": {
+        "PASS": 191,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 1,
+        "UNVERIFIED": 1
+      },
+      "note": "Predates final short-height label anchor; final native and131-case matrix cover final build."
+    },
+    {
+      "name": "All 13 routes × 5 widths × 2 system appearances",
+      "evidence": "STAGE91_SYSTEM_BROWSER.json",
+      "buildId": "2OnZBEz8g7af07FsggK8x",
+      "counts": {
+        "PASS": 131,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Public light/dark reflow",
+      "evidence": "STAGE91_PUBLIC_REFLOW.json",
+      "buildId": "KOcmM_p0S98SpvYcl2xNy",
+      "counts": {
+        "PASS": 31,
+        "FAIL": 0
+      }
+    },
+    {
+      "name": "Actual native zoom protected workflows",
+      "evidence": "STAGE91_NATIVE_AFTER.json",
+      "buildId": "2OnZBEz8g7af07FsggK8x",
+      "counts": {
+        "PASS": 36,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Actual native zoom public forms",
+      "evidence": "STAGE91_NATIVE_PUBLIC.json",
+      "buildId": "2OnZBEz8g7af07FsggK8x",
+      "counts": {
+        "PASS": 6,
+        "FAIL": 0
+      }
+    },
+    {
+      "name": "Markdown readability, keyboard and sanitization",
+      "evidence": "STAGE91_MARKDOWN_AFTER.json",
+      "buildId": "2OnZBEz8g7af07FsggK8x",
+      "counts": {
+        "PASS": 42,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "WebKit forced-navigation diagnostic",
+      "evidence": "STAGE91_WEBKIT_BOUNDARIES.json",
+      "buildId": "2OnZBEz8g7af07FsggK8x",
+      "counts": {
+        "PASS": 55,
+        "FAIL": 1,
+        "BLOCKED": 0,
+        "UNVERIFIED": 0
+      }
+    },
+    {
+      "name": "WebKit normal links, AI reopening and Back/Forward",
+      "evidence": "STAGE91_WEBKIT_NAVIGATION.json",
+      "buildId": "2OnZBEz8g7af07FsggK8x",
+      "counts": {
+        "PASS": 18,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "UNVERIFIED": 1
+      }
+    },
+    {
+      "name": "Live authenticated API",
+      "evidence": "STAGE91_API_RESULTS.json",
+      "counts": {
+        "PASS": 29,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 6
+      },
+      "note": "Final change only anchors a hidden label in short-height CSS; API implementation unchanged."
+    },
+    {
+      "name": "Fresh-conversation live unread/Realtime/reconnect",
+      "evidence": "STAGE91_LIVE_BROWSER.json",
+      "buildId": "e0EsAKESA7aZj-6nuG5UN",
+      "counts": {
+        "PASS": 10,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0,
+        "UNVERIFIED": 0
+      },
+      "note": "Writes/acknowledgements limited to this run’s newly created conversation."
+    },
+    {
+      "name": "Live synthetic provider cases",
+      "evidence": "STAGE91_PROVIDER_AFTER.json",
+      "counts": {
+        "PASS": 11,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "note": "Provider source unchanged throughout checkpoint."
+    },
+    {
+      "name": "Unfiltered32s idle observer",
+      "evidence": "STAGE91_IDLE_LIVE.json",
+      "buildId": "e0EsAKESA7aZj-6nuG5UN",
+      "counts": {
+        "PASS": 4,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Comparable32s idle observer",
+      "evidence": "STAGE91_IDLE_COMPARABLE.json",
+      "buildId": "e0EsAKESA7aZj-6nuG5UN",
+      "counts": {
+        "PASS": 5,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Rendered contrast follow-up",
+      "evidence": "STAGE91_ACCESSIBILITY_REVIEW.json",
+      "buildId": "2OnZBEz8g7af07FsggK8x",
+      "counts": {
+        "PASS": 2,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    }
+  ],
+  "localChecks": {
+    "buildId": "2OnZBEz8g7af07FsggK8x",
+    "checks": [
+      {
+        "command": "npm run lint",
+        "status": "PASS",
+        "exitCode": 0,
+        "evidence": "docs/evidence/stage91/eslint.txt",
+        "sha256": "9983e222d4d0817b71239abea67f18280bf38f36171c8329631174217e6eaf43"
+      },
+      {
+        "command": "npx tsc --noEmit",
+        "status": "PASS",
+        "exitCode": 0,
+        "evidence": "docs/evidence/stage91/typescript.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "command": "npm test",
+        "status": "PASS",
+        "exitCode": 0,
+        "evidence": "docs/evidence/stage91/regressions.txt",
+        "sha256": "8a7a0002540fef022b0eed76cf9f18dee038e6371d3fb1a03916b1f2d4344707"
+      },
+      {
+        "command": "npm run build -- --webpack",
+        "status": "PASS",
+        "exitCode": 0,
+        "evidence": "docs/evidence/stage91/build.txt",
+        "sha256": "c1b639f258516ed2375569039eaf61b295b1b498dd59343555f5ebe3661fb9d5"
+      },
+      {
+        "command": "npm audit --json",
+        "status": "PASS",
+        "exitCode": 0,
+        "evidence": "docs/evidence/stage91/dependency-audit.json",
+        "sha256": "14c4bd093b6127698d107f1c3bcef76f5e30f611164fb9cf17ec9a865c3d169c"
+      }
+    ],
+    "regressionTestsPassed": 72,
+    "dependencyVulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "sourceSha256": {
+      "src/app/globals.css": "ea28ce5b4617321044f5a0e6e2718f18cff59b272a06b6b37446578171f80605",
+      "src/components/chat/AiMarkdown.tsx": "c216b838d18e2dc64bb8db2af8a3fd53ccf23e34670bdd7b3b65b14d3354ad45"
+    }
+  },
+  "accessibility": {
+    "freshScans": 52,
+    "automatedViolationInstances": 0,
+    "rawIncompleteInstances": 46,
+    "originalFindings": {
+      "PASS": 154,
+      "UNVERIFIED": 0
+    },
+    "fullWcagComplianceClaimed": false
+  },
+  "knowledge": {
+    "checkedAt": "2026-12-05T14:53:38.241Z",
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    },
+    "pass": true,
+    "total": 351
+  },
+  "retainedRecords": {
+    "pass": true,
+    "comparison": {
+      "checked": 544,
+      "changed": [],
+      "missing": [],
+      "newRows": {
+        "profiles": 0,
+        "ai_chat_sessions": 2,
+        "ai_messages": 2,
+        "conversations": 1,
+        "direct_messages": 8,
+        "subjects": 1,
+        "subject_info": 1,
+        "ai_chat_requests": 7
+      }
+    },
+    "limitations": [
+      "Private usage-event rows have no granted SELECT; no privilege expansion. App tests append new counters only.",
+      "Auth session/sign-in bookkeeping changes through normal authentication; no retained profile/metadata writes are permitted."
+    ]
+  },
+  "preservation": {
+    "baseline": "STAGE91_START_BASELINE.json",
+    "filesChecked": 3581,
+    "modified": [
+      "src/app/globals.css",
+      "src/components/chat/AiMarkdown.tsx"
+    ],
+    "missing": [],
+    "unexpected": [],
+    "protectedMigrationChanges": [],
+    "priorEvidenceModified": [],
+    "pass": true
+  },
+  "restrictions": {
+    "sourceFilesModified": [
+      "src/app/globals.css",
+      "src/components/chat/AiMarkdown.tsx"
+    ],
+    "noMigrationsOrPoliciesChanged": true,
+    "noAuthSettingsOrApiContractChanged": true,
+    "noRetainedBusinessRecordMutations": true,
+    "newSyntheticFixturesRetained": true,
+    "noCommitsOrPushes": true,
+    "noStage10OrKnowledgeBaseWork": true
+  },
+  "notes": [
+    "Suite counts overlap and must not be summed as unique user scenarios.",
+    "New failures found during verification were retained in named diagnostic artifacts.",
+    "No secret values, token dumps, HAR files or saved browser storage states are included.",
+    "Existing Stage 10 files already present at stage start are preserved unchanged; no further Stage 10 work was performed."
+  ]
+}

@@ -1,23 +1,30 @@
-import { cn } from '@/lib/utils'
-
-interface BadgeProps {
-  children: React.ReactNode
-  variant?: 'default' | 'primary' | 'success' | 'warning' | 'danger'
-  className?: string
-}
-
+import { cn } from "@/lib/utils";
+import type { ReactNode } from "react";
 const variants = {
-  default: 'bg-slate-100 text-slate-700',
-  primary: 'bg-indigo-50 text-indigo-700',
-  success: 'bg-emerald-50 text-emerald-700',
-  warning: 'bg-amber-50 text-amber-700',
-  danger: 'bg-red-50 text-red-700',
-}
-
-export default function Badge({ children, variant = 'default', className }: BadgeProps) {
+  default: "bg-surface-dark text-text-light",
+  primary: "bg-primary-soft text-primary",
+  success: "bg-success-soft text-success",
+  warning: "bg-warning-soft text-warning",
+  danger: "bg-danger-soft text-danger",
+};
+export default function Badge({
+  children,
+  variant = "default",
+  className,
+}: {
+  children: ReactNode;
+  variant?: keyof typeof variants;
+  className?: string;
+}) {
   return (
-    <span className={cn('inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium', variants[variant], className)}>
+    <span
+      className={cn(
+        "inline-block max-w-full align-middle rounded-md px-2 py-0.5 text-xs font-medium [overflow-wrap:anywhere] whitespace-normal",
+        variants[variant],
+        className,
+      )}
+    >
       {children}
     </span>
-  )
+  );
 }

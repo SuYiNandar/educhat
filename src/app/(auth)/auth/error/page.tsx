@@ -1,0 +1,4 @@
+import Link from 'next/link'
+export default function AuthErrorPage() {
+  return <section className="space-y-5 rounded-dialog border border-border bg-panel p-5 sm:p-8"><h1 className="text-2xl font-semibold">Email link could not be verified</h1><p role="alert" className="text-sm text-text-light">The link may be expired, already used or incomplete. Request a new link. If account access remains unavailable, contact support.</p><div className="flex flex-col gap-2 text-primary underline"><Link className="inline-flex min-h-11 items-center" href="/resend-confirmation">Resend account confirmation</Link><Link className="inline-flex min-h-11 items-center" href="/forgot-password">Request a password reset</Link><Link className="inline-flex min-h-11 items-center" href="/login">Back to sign in</Link></div></section>
+}

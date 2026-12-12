@@ -1,0 +1,193 @@
+EDUCHAT — PHASE 1C BROWSER ACCEPTANCE
+3 December 2026, Asia/Bangkok
+
+Verdict: CORE_FUNCTIONAL_PATHS_PASS_ACCESSIBILITY_SIGNOFF_PENDING
+22 PASS, 4 FAIL, 0 BLOCKED, 4 SKIPPED across 30 explicitly scoped checks.
+These are browser/audit checks, not the prior 30 Phase 1B API tests. Failures
+below are current UI/accessibility findings. No UI fixes were applied because
+this task authorizes inspection and proposal only. Full browser/accessibility
+acceptance is not certified.
+
+Target and method
+- Application: http://localhost:3000, existing production build.
+- Supabase ref: botfwrnpemrhopjjqcjn; operator-confirmed project name:
+  student-support-assistant. Existing API evidence verified key/project identity.
+- Existing dedicated Student A, Teacher A and Teacher B accounts were used.
+  No accounts, passwords or roles were created/reset/provisioned in this audit.
+- Credentials were read privately from .env.acceptance.local into tool memory.
+  No passwords, secret keys, cookies, Authorization headers or HARs were exported.
+- The browser extension interface was unavailable. Native Chrome accessibility
+  controls and visible screenshots were used instead. Browser actions were not
+  replaced with API results. Source-only and previous API evidence are identified.
+- Student A used the dedicated normal Chrome audit tab; teacher sessions also
+  used an isolated Incognito window. All completed audit account sessions were
+  signed out through the UI. No browser password-save prompt was accepted.
+- Native Chrome focus changed once during document work; the unrelated tab was
+  restored and the dedicated EduChat tab reselected. No screenshot of that
+  unrelated content is in the deliverables. Final edit test was completed in
+  the verified EduChat session rather than trusting the stale window state.
+
+Browser check matrix
+C01 PASS — Student A login form submits stored credentials and opens /student.
+C02 PASS — Teacher A fresh browser login opens /teacher with correct identity.
+C03 PASS — Teacher B fresh browser login opens its own empty teacher workspace.
+C04 PASS — One deliberately invalid Teacher B password shows generic credential
+           feedback; the stored correct password then succeeds. No reset needed.
+C05 PASS — Student dashboard, AI history, AI thread, inbox and DM thread open.
+C06 PASS — Teacher dashboard, subjects, subject detail, inbox and DM thread open.
+C07 PASS — Teacher A creates one named synthetic subject through Add Subject.
+C08 PASS — Teacher A adds one General information entry through Add Information.
+C09 PASS — Teacher A edits that entry and the new 09:30 text appears after save.
+C10 PASS — Student search returns an explicit no-results state; Clear search
+           restores the available subject cards.
+C11 PASS — Ask AI on the new synthetic subject creates a new empty AI session.
+C12 PASS — Browser AI question in an existing synthetic course returns ORCHID-739.
+           A generating state appears and the input becomes available afterward.
+C13 PASS — Full page navigation/reload of the AI thread retains the new question
+           and response in the transcript.
+C14 PASS — Student sends a synthetic DM; Teacher A's inbox/thread displays it.
+C15 PASS — Teacher sends a synthetic reply; Student A's still-open thread displays
+           it without manual reload. This proves live UI updating, not which
+           transport delivered it: the app also has a 15-second snapshot fallback.
+           Phase 1B independently verified Postgres Realtime event delivery.
+C16 PASS — Student A and both teacher sessions return to /login on Sign Out.
+C17 PASS — Protected teacher/student routes return to login after logout.
+C18 PASS — Basic sampled reflow at 320x844, 390x844 and 768x844 CSS viewports:
+           chat/composer visible; tablet catalog reflows; mobile menu opens.
+           This is not every route/content combination or real-device keyboard.
+C19 PASS — Sampled student and teacher Console panels show zero visible messages
+           at default levels. Chrome Issues contains form-field improvements.
+           This is not a continuous every-route console certification.
+C20 PASS — Student reload/polling Network sample: exclusion of 200/204/101/304
+           leaves 0 of 37 requests. No unexpected failure seen in that sample.
+           Incorrect-password and forbidden-write negatives are expected errors;
+           no claim is made that all requests in the entire audit were successful.
+C21 FAIL — Wrong-owner UI: Teacher B can open Teacher A's published subject and
+           sees write controls. Its synthetic insert is rejected and a generic
+           save error appears. Database ownership enforcement remains effective;
+           the UI should offer a read-only view instead of unusable controls.
+C22 FAIL — Accessible names/semantics: icon-only send/edit/delete/close controls
+           are incompletely named; navigation cards are div onClick; the teacher
+           reply relies on placeholder labeling. Confirmed in AX and source.
+C23 FAIL — Overlay keyboard behavior: Escape does not close the mobile drawer
+           or Add Subject dialog. Modal lacks focus trap/initial focus/return,
+           role/title association and inert background in source. Trigger focus
+           remained behind the dialog. Do not call keyboard acceptance passed.
+C24 FAIL — Current ordinary-text action token contrast: white on primary 4.47:1,
+           amber secondary 2.15:1, danger 3.76:1. Static solid-pair calculation;
+           not an automated rendered-page WCAG audit. Some variants are source
+           findings rather than buttons visible in the current fixture screens.
+C25 PASS — Public register page opens with labeled fields and no teacher selector;
+           blank submission is blocked by native required-field validation.
+           No registration request/account creation or delivery is claimed.
+C26 PASS — Original knowledge counts/hashes match independently read live rows;
+           see PHASE1C_KNOWLEDGE_PRESERVATION.json for timestamp and hashes.
+C27 SKIPPED — Actual public signup, email delivery and callback confirmation.
+C28 SKIPPED — Live 100-request daily quota load; isolated regression covers the
+              daily threshold and expiry; Phase 1B checked live minute quota.
+C29 SKIPPED — Destructive subject/session/info deletion; fixtures retained.
+C30 SKIPPED — Firefox/Safari, actual mobile keyboard/safe areas, screen reader,
+              200% text/zoom, reduced-motion/forced-color integrated matrix.
+
+Previously skipped Phase 1B tests and safe verification plan
+1. Public registration/email delivery: form/validation inspected, delivery still
+   unverified. Use a separately approved controlled inbox or staging mail sink,
+   verify student profile, confirmation link, callback, sign-in and logout.
+   example.com fixture addresses are not proof of email delivery. Do not reset
+   existing fixtures or administratively confirm a new user and call email passed.
+2. Visual browser workflows: core existing flows were exercised in Chrome in
+   this audit; accessibility/keyboard findings remain. After proposal approval
+   and fixes, repeat route-by-route keyboard, contrast, responsive and assistive
+   technology checks; add controlled offline/provider-failure draft recovery.
+3. Daily quota live load: prefer disposable local regression. If live load is
+   required, approve an isolated fixture, testing window and budget, use claims
+   with guarded failed cleanup without provider calls, and allow natural expiry.
+   Never delete ledger rows or change limits/clocks to reset live quota.
+4. Destructive deletion: test disposable local data first. For an explicit live
+   staging test, identify disposable fixture IDs and expected relationships,
+   record pre/post retention and knowledge hashes, and obtain action-time
+   confirmation before irreversible browser deletion. Do not delete knowledge
+   records or real accounts, and do not perform broad cleanup.
+
+Screenshots and page coverage
+39 unedited images are indexed in screenshots/phase1c/index.html, INDEX.txt and
+manifest.json. Baselines exist for all 13 current page.tsx routes:
+/; /login; /register; /student; /student/ai-chats;
+/student/chat/[sessionId]; /student/messages;
+/student/messages/[conversationId]; /teacher; /teacher/subjects;
+/teacher/subjects/[subjectId]; /teacher/messages;
+/teacher/messages/[conversationId]. Dynamic pages use synthetic fixture IDs.
+/auth/callback and /api/* are handlers, not additional visual page components.
+There is no custom 404 page component to baseline; framework 404 customization
+is a proposed recovery enhancement, not a tested existing page.
+
+Native captures are JPEG 1405x768 image pixels. They show the current page;
+not every long page is full-scroll captured. Clean 390x844 viewport exports are
+PNG 780x1688 image pixels (2x DPR). Other responsive/console diagnostic captures
+include the DevTools chrome and scaled preview. The manifest records actual
+formats, dimensions and SHA256 values. No images were edited into proposed UI.
+The transient empty subject state and populated/empty/error/dialog states are
+separately documented; do not interpret synthetic UUID-heavy copy as final UX.
+
+Synthetic records retained
+- Subject: d51b7776-7b48-41f5-8476-3d233367cf52
+  Name: Phase 1C Browser Lab — Dec 3
+- One General course information record, edited from 09:00 to 09:30.
+- New empty student session: 2ce8d732-e91f-4c81-80fd-65c3ad3fa034.
+- Existing AI session: 570e9cbf-990a-4c5b-a126-935fb5cda7ab; one browser
+  question/assistant pair added about the synthetic acceptance code.
+- Existing conversation: 987d667a-5230-4fa2-87ca-2131fc9e31a9; one synthetic
+  student message and one teacher reply added. Existing UI marks received
+  messages read as part of normal behavior.
+- Teacher B's attempted insertion was intentionally denied; no row is expected.
+These are functional test writes to dedicated synthetic content, not application
+code changes. No existing real account or knowledge content was changed.
+
+Knowledge baseline
+categories: 8 — 703e6715e1a16797c4e697e318824921
+knowledge_entries: 40 — c9b475c59a09792a2d817252682aa781
+keywords: 303 — 6afe565a9ea425b195280bde28b4a308
+Total: 351/351. Live REST rows were read with approved credentials; PostgreSQL
+jsonb serialization/hash aggregation ran locally. No live SQL writes were
+needed. A later ordinary-owner read independently verifies the synthetic edit
+and absence of the rejected insertion where available; it is not a new grant.
+
+Deliverables and next gate
+UI_UX_AUDIT.md records evidence, priorities and all existing pages/components.
+DESIGN_SYSTEM.md specifies brand, semantic light/dark tokens, typography,
+spacing, controls, navigation, transcript states and dependency evaluation.
+UI_REDESIGN_PLAN.md contains the route-by-route proposal, safe skipped-test
+plan and prioritized implementation checklist.
+PHASE2A_CONTRAST_REVIEW.json and PHASE2A_SOURCE_BASELINE.json retain measured
+pairs and the current source/migration baseline for later approved changes.
+
+Review browser findings and approve/adjust the design proposal before any UI
+implementation. No application source/styles, authentication, API contract,
+RLS, database schema or migrations were changed in this audit. No package was
+installed; no commit/push/reset or migration-history edit was performed. The
+original 005 receipt remains unverified and its incident record is preserved.
+Knowledge Base integration has not begun and requires the requested review.
+
+
+STAGE 1/2 FOLLOW-UP — 3 December 2026
+Original audit results above remain historical evidence. Targeted retests for
+C21–C24 are recorded in STAGE1_BROWSER_RETEST.txt. Shared foundations and source
+mobile fixes are implemented. Latest application build/overflow verification
+remains blocked; see STAGE1_2_CHECKPOINT.md. Do not revise the original counts
+or infer full browser acceptance from targeted passing checks.
+
+4 DECEMBER FOLLOW-UP
+Latest-source production build, ESLint, TypeScript and 30/30 regressions PASS.
+Full live API rerun: 30 PASS, 0 FAIL, 0 BLOCKED, 4 SKIPPED; 351/351 knowledge
+records and original hashes match before/after. Fresh Teacher A browser login
+and owner Add/Edit/Delete affordances verified. Native Chrome stopped returning
+page content/screenshots before Teacher B and keyboard/overflow reruns finished.
+Those browser checks remain BLOCKED, not PASS. See STAGE1_2_CHECKPOINT.md.
+
+FINAL REMAINING STAGE 1/2 BROWSER VERIFICATION COMPLETE
+Authorized isolated Playwright/Chrome replaced the unavailable native surface.
+99 checks PASS, no unresolved failures/blockers. All 65 route-width combinations
+pass numeric overflow and accessible naming checks. Long-text and reduced-height
+conversation checks pass. Clean latest screenshots are in screenshots/stage1-2/
+latest/index.html. Destructive submissions remain skipped; physical mobile/AT
+hardware remains unverified. Original baseline counts above remain historical.

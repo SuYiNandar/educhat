@@ -1,31 +1,60 @@
-'use client'
-
-import { cn } from '@/lib/utils'
-
-interface TextareaProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {
-  label?: string
-  error?: string
+"use client";
+import { useId, type ComponentPropsWithRef } from "react";
+import { cn } from "@/lib/utils";
+export interface TextareaProps extends ComponentPropsWithRef<"textarea"> {
+  label?: string;
+  description?: string;
+  error?: string;
 }
-
-export default function Textarea({ label, error, className, id, ...props }: TextareaProps) {
+export default function Textarea({
+  label,
+  description,
+  error,
+  className,
+  id,
+  ...props
+}: TextareaProps) {
+  const generated = useId(),
+    fieldId = id || generated;
+  const described =
+    [
+      props["aria-describedby"],
+      description ? `${fieldId}-description` : "",
+      error ? `${fieldId}-error` : "",
+    ]
+      .filter(Boolean)
+      .join(" ") || undefined;
   return (
     <div className="space-y-1.5">
       {label && (
-        <label htmlFor={id} className="block text-sm font-medium text-text">
+        <label
+          htmlFor={fieldId}
+          className="block text-sm font-medium text-text"
+        >
           {label}
         </label>
       )}
       <textarea
-        id={id}
-        className={cn(
-          'w-full px-4 py-2.5 rounded-xl border border-border bg-white text-text placeholder:text-text-light/60 transition-all duration-200 resize-none',
-          'focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary',
-          error && 'border-danger focus:ring-danger/20 focus:border-danger',
-          className
-        )}
         {...props}
+        id={fieldId}
+        name={props.name || fieldId}
+        aria-invalid={error ? true : props["aria-invalid"]}
+        aria-describedby={described}
+        className={cn(
+          "min-h-24 min-w-0 w-full resize-y rounded-control border border-input-border bg-panel px-3.5 py-2.5 text-base leading-relaxed text-text placeholder:text-text-light disabled:opacity-60 sm:text-sm",
+          className,
+        )}
       />
-      {error && <p className="text-sm text-danger">{error}</p>}
+      {description && (
+        <p id={`${fieldId}-description`} className="text-sm text-text-light">
+          {description}
+        </p>
+      )}
+      {error && (
+        <p id={`${fieldId}-error`} className="text-sm text-danger">
+          {error}
+        </p>
+      )}
     </div>
-  )
+  );
 }

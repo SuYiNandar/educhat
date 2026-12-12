@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Bangkok",
+  "verdict": "STAGE8_VERIFIED_WITH_DOCUMENTED_LIMITATIONS_STOP_FOR_REVIEW",
+  "buildId": "EslN3IxzxPOkIXFZ0KgOE",
+  "scope": "Landing/login/student-registration presentation only; existing Auth methods/contracts/settings preserved",
+  "entryGate": {
+    "stage7AndStage61Passed": true,
+    "evidence": [
+      "STAGE7_VERIFICATION.json",
+      "STAGE61_VERIFICATION.json"
+    ]
+  },
+  "suites": {
+    "publicAuth": {
+      "evidence": "STAGE8_PUBLIC_BROWSER.json",
+      "PASS": 54,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "themeNavigation": {
+      "evidence": "STAGE8_THEME_BROWSER.json",
+      "PASS": 3,
+      "FAIL": 0
+    },
+    "routes": {
+      "evidence": "STAGE8_ROUTES_BROWSER.json",
+      "PASS": 191,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "aiLayout": {
+      "evidence": "STAGE8_AI_LAYOUT_AFTER.json",
+      "PASS": 1,
+      "FAIL": 0
+    },
+    "messaging": {
+      "evidence": "STAGE8_MESSAGING_BROWSER.json",
+      "PASS": 10,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "aiReadability": {
+      "evidence": "STAGE8_AI_READABILITY_BROWSER.json",
+      "PASS": 42,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "api": {
+      "evidence": "STAGE8_API_RESULTS.json",
+      "PASS": 30,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 4
+    }
+  },
+  "browserPassAssertions": 301,
+  "assertionsOverlapNotUniqueJourneys": true,
+  "regressions": {
+    "PASS": 69,
+    "FAIL": 0,
+    "newAuthPresentationTests": 5
+  },
+  "localChecks": "STAGE8_LOCAL_CHECKS.json",
+  "auth": {
+    "actualConfiguredAccountsTested": [
+      "Student A",
+      "Student B",
+      "Teacher A",
+      "Teacher B"
+    ],
+    "actualValidLoginRoleRedirectReloadWrongRoleRedirectLogoutAndThemeTransfer": "PASS",
+    "actualInvalidCredentialFlow": "One deliberate invalid attempt in final suite; generic error PASS",
+    "studentOnlySignupPayload": "PASS in controlled browser fixtures",
+    "existingConfirmationWithoutSessionBranch": "PASS as fixture, not delivered email",
+    "controlledSignupCalls": 6,
+    "controlledLoginErrorCalls": 6,
+    "liveSignupsForwarded": 0,
+    "passwordToggleKeyboardMaskAutocompleteAndPendingLock": "PASS using noncredential fixture text; configured passwords never captured",
+    "inlineRequiredEmailAndExistingSixCharacterRegistrationMinimum": "PASS; no new login password minimum/complexity requirement",
+    "duplicateSubmissionAndNoAutomaticErrorRetry": "PASS in controlled pending and error fixtures",
+    "nativeFormFallback": "POST attribute verified; no new backend/no-JavaScript authentication feature",
+    "genericErrorMapperCallbackProxyAndServerAuthSourceUnchanged": true,
+    "consoleConfiguredCredentialLeak": false,
+    "productionEmailDelivery": "UNVERIFIED; not attempted",
+    "naturalTokenExpiryRotation": "Not newly exercised; reload/logout/unauthenticated boundaries tested"
+  },
+  "themes": {
+    "lightDarkAndSystem": "PASS",
+    "preferenceStorage": "Existing enumerated educhat-theme cookie; no new Auth storage",
+    "confirmedDefect": "Browser Back restored Dark while cookie Light",
+    "fix": "PublicFrame subscribes to enumerated cookie through useSyncExternalStore on appearance/history/pageshow/focus; dashboard code unchanged",
+    "failureEvidence": "STAGE8_THEME_BROWSER_DIAGNOSTIC.json",
+    "currentEvidence": "STAGE8_THEME_BROWSER.json",
+    "hydrationErrors": 0
+  },
+  "responsive": {
+    "routes": 13,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "routeMeasurements": 185,
+    "additionalPublicBothThemeMeasurements": 30,
+    "documentHorizontalOverflowPx": 0,
+    "containerHorizontalOverflowPx": 0,
+    "publicDocumentHorizontalOverflowPx": 0,
+    "ordinaryPublicVerticalScrolling": "Intentional normal flow; full-page captures appropriate",
+    "aiLayoutStates": 15,
+    "aiUnintendedDocumentVerticalOverflowPx": 0
+  },
+  "accessibility": {
+    "oneMainH1AssociatedIdsNamesAndAutocomplete": "PASS",
+    "passwordIconAndKeyboardFocus": "PASS",
+    "appearanceMenuKeyboardEscapeRestoration": "PASS",
+    "renderedPublicTextContrastSamples": 562,
+    "minimumSampledContrastRatio": 5.9723196430639325,
+    "errorAnnouncement": "One app form alert; independent Next route announcer preserved",
+    "alertStructureEvidence": [
+      {
+        "tag": "P",
+        "rootHost": null,
+        "insideForm": true
+      },
+      {
+        "tag": "DIV",
+        "rootHost": "NEXT-ROUTE-ANNOUNCER",
+        "insideForm": false
+      }
+    ],
+    "hardwareOrFullWcagCertification": false
+  },
+  "regressionProtection": {
+    "singleAiShellHeaderComposerAfterActualPersistenceAndReopen": "PASS",
+    "realMessagingRetryUnreadRealtimeIsolation": "10PASS",
+    "markdownTablesCodeTitles": "42PASS",
+    "teacherOwnershipAndManagement": "All-route and API checks PASS; source unchanged",
+    "allDashboardStudentAiTeacherMessagingCodeUnchanged": true
+  },
+  "knowledge": {
+    "before": "STAGE8_KNOWLEDGE_BEFORE.json",
+    "after": "STAGE8_KNOWLEDGE_AFTER.json",
+    "total": 351,
+    "allOriginalHashesMatch": true,
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    }
+  },
+  "retainedEarlierResults": [
+    {
+      "evidence": "STAGE8_THEME_BROWSER_INITIAL.json",
+      "diagnostic": "STAGE8_THEME_BROWSER_DIAGNOSTIC.json",
+      "classification": "Confirmed public presentation defect; fixed and retested"
+    },
+    {
+      "evidence": "STAGE8_ROUTES_BROWSER_INITIAL.json",
+      "diagnostic": "STAGE8_HISTORY_FIXTURE_DIAGNOSTIC.json",
+      "classification": "Historical fixture now21st, beyond first20; harness follows bounded existing Load more. Interrupted partial run including later failures retained; no downstream application attribution asserted."
+    },
+    {
+      "evidence": "STAGE8_PUBLIC_BROWSER_SCOPE_INITIAL.json",
+      "classification": "Ambiguous global alert locator matched app form and Next shadow route announcer; scoped to form. Both announcements preserved."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "DESTRUCTIVE_SUBMISSIONS",
+      "status": "SKIPPED",
+      "reason": "NO_DELETIONS_AUTHORIZED"
+    },
+    {
+      "name": "PUBLIC_REGISTRATION_AND_EMAIL_DELIVERY",
+      "status": "SKIPPED",
+      "detail": "FOUR_APPROVED_FIXTURES_WERE_ADMINISTRATIVELY_CREATED_AND_CONFIRMED"
+    },
+    {
+      "name": "VISUAL_BROWSER_FORM_WORKFLOWS",
+      "status": "SKIPPED",
+      "detail": "API_SSR_AND_REALTIME_HARNESS_ONLY"
+    },
+    {
+      "name": "LIVE_DAILY_100_REQUEST_LIMIT",
+      "status": "SKIPPED",
+      "detail": "ISOLATED_REGRESSION_COVERS_LIMIT_LIVE_MINUTE_LIMIT_TESTED"
+    },
+    {
+      "name": "DESTRUCTIVE_SUBJECT_AND_SESSION_DELETION",
+      "status": "SKIPPED",
+      "detail": "RETAIN_SYNTHETIC_FIXTURES_NO_RECORD_DELETION"
+    }
+  ],
+  "unverified": [
+    "Production SMTP/email delivery/verification/recovery",
+    "Live public signup and automatic-session signup branch",
+    "Natural token expiry/refresh rotation beyond existing coverage",
+    "Physical mobile keyboard/safe-area hardware",
+    "Screen-reader/assistive hardware",
+    "Firefox/Safari",
+    "Broad native-speaker linguistic quality",
+    "Exact historical Stage6 AI raster trigger (no reproduced live duplicate DOM)"
+  ],
+  "screenshots": {
+    "gallery": "screenshots/stage8/index.html",
+    "beforePublic": 30,
+    "afterPublic": 30,
+    "bothThemesAtFiveWidths": true,
+    "normalFormCredentialsEntered": false,
+    "controlledAuthStates": "Masked noncredential fixture text only; real credentials never captured",
+    "currentAiViews": "Ten theme/width views plus real response/reopen captures",
+    "imagesEdited": false
+  },
+  "restrictions": {
+    "schemasMigrationsRlsAuthSettingsOrApiContractsChanged": false,
+    "providerQuotaExhaustionOrLiveRegistration": false,
+    "approvedSyntheticApplicationAcceptanceWrites": true,
+    "recordsDeleted": false,
+    "newDependencies": false,
+    "productionAuthWorkPackageImplemented": false,
+    "campusKnowledgeBaseAdminPortalOrStage9Started": false,
+    "commitOrPush": false
+  },
+  "rollback": "STAGE8_ROLLBACK_MANIFEST.json"
+}

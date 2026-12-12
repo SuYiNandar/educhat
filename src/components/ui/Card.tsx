@@ -1,23 +1,37 @@
-import { cn } from '@/lib/utils'
+import Link from "next/link";
+import { cn } from "@/lib/utils";
+import type { ReactNode } from "react";
 
-interface CardProps {
-  children: React.ReactNode
-  className?: string
-  hover?: boolean
-  onClick?: () => void
-}
+type CardProps = {
+  children: ReactNode;
+  className?: string;
+  hover?: boolean;
+} & ({ href: string; label: string } | { href?: never; label?: never });
 
-export default function Card({ children, className, hover = false, onClick }: CardProps) {
+/** A navigation link is a sibling of any card actions, never their ancestor. */
+export default function Card({
+  children,
+  className,
+  hover = false,
+  href,
+  label,
+}: CardProps) {
   return (
     <div
       className={cn(
-        'bg-white rounded-2xl border border-border p-6 shadow-sm',
-        hover && 'hover:shadow-md hover:border-primary/20 transition-all duration-200 cursor-pointer',
-        className
+        "relative bg-panel min-w-0 rounded-card border border-border p-6",
+        hover && "hover:border-input-border transition-colors",
+        className,
       )}
-      onClick={onClick}
     >
+      {href && (
+        <Link
+          href={href}
+          aria-label={label}
+          className="absolute inset-0 rounded-[inherit] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+        />
+      )}
       {children}
     </div>
-  )
+  );
 }

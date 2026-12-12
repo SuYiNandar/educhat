@@ -1,0 +1,833 @@
+[
+  {
+    "id": "last-1-en",
+    "query": "Could you tell me the location of the university library?",
+    "language": "en",
+    "expectedIds": [
+      1
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-2-en",
+    "query": "Where do I go to use the computer lab?",
+    "language": "en",
+    "expectedIds": [
+      2
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-5-en",
+    "query": "I want information on the student parking area.",
+    "language": "en",
+    "expectedIds": [
+      5
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-6-en",
+    "query": "Where should I find the registrar office on campus?",
+    "language": "en",
+    "expectedIds": [
+      6
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-8-en",
+    "query": "What service hours do the offices have?",
+    "language": "en",
+    "expectedIds": [
+      8
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-10-en",
+    "query": "I need information on official documents.",
+    "language": "en",
+    "expectedIds": [
+      10
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-12-en",
+    "query": "What should I know about the dress code?",
+    "language": "en",
+    "expectedIds": [
+      12
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-16-en",
+    "query": "Can you describe assignment submission?",
+    "language": "en",
+    "expectedIds": [
+      16
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-18-en",
+    "query": "Please explain which submission format to use.",
+    "language": "en",
+    "expectedIds": [
+      18
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-21-en",
+    "query": "I want to check the exam timetable.",
+    "language": "en",
+    "expectedIds": [
+      21
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-26-en",
+    "query": "How should I reset my password if I forgot it?",
+    "language": "en",
+    "expectedIds": [
+      26
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-36-en",
+    "query": "How do I access university announcements?",
+    "language": "en",
+    "expectedIds": [
+      36
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-1-th",
+    "query": "อยากทราบว่าห้องสมุดอยู่ตรงไหน",
+    "language": "th",
+    "expectedIds": [
+      1
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-2-th",
+    "query": "ขอข้อมูลการไปห้องคอมพิวเตอร์",
+    "language": "th",
+    "expectedIds": [
+      2
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-5-th",
+    "query": "จะหาที่จอดรถนักศึกษาได้อย่างไร",
+    "language": "th",
+    "expectedIds": [
+      5
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-6-th",
+    "query": "ขอที่ตั้งสำนักงานทะเบียน",
+    "language": "th",
+    "expectedIds": [
+      6
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-8-th",
+    "query": "อยากทราบเวลาทำการของสำนักงาน",
+    "language": "th",
+    "expectedIds": [
+      8
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-10-th",
+    "query": "สอบถามเรื่องขอเอกสารทางการ",
+    "language": "th",
+    "expectedIds": [
+      10
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-12-th",
+    "query": "อยากทราบข้อกำหนดการแต่งกาย",
+    "language": "th",
+    "expectedIds": [
+      12
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-16-th",
+    "query": "ช่วยอธิบายวิธีส่งงาน",
+    "language": "th",
+    "expectedIds": [
+      16
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-18-th",
+    "query": "ไฟล์ PDF สำหรับส่งงานใช้ได้ไหม",
+    "language": "th",
+    "expectedIds": [
+      18
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-21-th",
+    "query": "จะหาตารางสอบได้จากที่ใด",
+    "language": "th",
+    "expectedIds": [
+      21
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-26-th",
+    "query": "ขอความช่วยเหลือเรื่องลืมรหัสผ่าน",
+    "language": "th",
+    "expectedIds": [
+      26
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-36-th",
+    "query": "ขอทราบช่องทางดูข่าวประกาศ",
+    "language": "th",
+    "expectedIds": [
+      36
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-1-mm",
+    "query": "library တည်နေရာ အကြောင်း သိချင်ပါတယ်",
+    "language": "mm",
+    "expectedIds": [
+      1
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-2-mm",
+    "query": "computer lab ကို သွားချင်ပါတယ်",
+    "language": "mm",
+    "expectedIds": [
+      2
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-5-mm",
+    "query": "student parking နေရာကို ပြောပြပါ",
+    "language": "mm",
+    "expectedIds": [
+      5
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-6-mm",
+    "query": "registrar office ကို ဆက်သွယ်ဖို့ သိချင်ပါတယ်",
+    "language": "mm",
+    "expectedIds": [
+      6
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-8-mm",
+    "query": "office hours အကြောင်း ပြောပြပေးပါ",
+    "language": "mm",
+    "expectedIds": [
+      8
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-10-mm",
+    "query": "official documents ဘယ်လိုရယူရမလဲ",
+    "language": "mm",
+    "expectedIds": [
+      10
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-12-mm",
+    "query": "dress code ကို သိချင်ပါတယ်",
+    "language": "mm",
+    "expectedIds": [
+      12
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-16-mm",
+    "query": "assignment submission ကို ရှင်းပြပေးပါ",
+    "language": "mm",
+    "expectedIds": [
+      16
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-18-mm",
+    "query": "submission format အကြောင်း ရှင်းပြပေးပါ",
+    "language": "mm",
+    "expectedIds": [
+      18
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-21-mm",
+    "query": "exam timetable ဘယ်လိုစစ်ရမလဲ",
+    "language": "mm",
+    "expectedIds": [
+      21
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-26-mm",
+    "query": "forgot password ဖြစ်ရင် ဘာလုပ်ရမလဲ",
+    "language": "mm",
+    "expectedIds": [
+      26
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-36-mm",
+    "query": "announcements ကို ဘယ်မှာကြည့်ရမလဲ",
+    "language": "mm",
+    "expectedIds": [
+      36
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-natural",
+    "authorship": "machine-authored before development evaluation; no native reviewer"
+  },
+  {
+    "id": "last-mixed-3",
+    "query": "อยากทราบเรื่อง canteen အကြောင်း ပြောပြပေးပါ",
+    "language": "en",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      3
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-4",
+    "query": "อยากทราบเรื่อง classroom အကြောင်း ပြောပြပေးပါ",
+    "language": "th",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      4
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-7",
+    "query": "อยากทราบเรื่อง finance office အကြောင်း ပြောပြပေးပါ",
+    "language": "th",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      7
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-9",
+    "query": "อยากทราบเรื่อง student affairs အကြောင်း ပြောပြပေးပါ",
+    "language": "en",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      9
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-11",
+    "query": "อยากทราบเรื่อง attendance အကြောင်း ပြောပြပေးပါ",
+    "language": "mm",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      11
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-13",
+    "query": "อยากทราบเรื่อง student id အကြောင်း ပြောပြပေးပါ",
+    "language": "th",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      13
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-14",
+    "query": "อยากทราบเรื่อง late submission အကြောင်း ပြောပြပေးပါ",
+    "language": "mm",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      14
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-15",
+    "query": "อยากทราบเรื่อง absent အကြောင်း ပြောပြပေးပါ",
+    "language": "en",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      15
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-17",
+    "query": "อยากทราบเรื่อง assignment deadline အကြောင်း ပြောပြပေးပါ",
+    "language": "mm",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      17
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-22",
+    "query": "อยากทราบเรื่อง exam room အကြောင်း ပြောပြပေးပါ",
+    "language": "th",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      22
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-24",
+    "query": "อยากทราบเรื่อง late for exam အကြောင်း ပြောပြပေးပါ",
+    "language": "en",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      24
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-mixed-28",
+    "query": "อยากทราบเรื่อง LMS not working အကြောင်း ပြောပြပေးပါ",
+    "language": "th",
+    "expectedStatus": "matched",
+    "expectedIds": [
+      28
+    ],
+    "group": "mixed",
+    "authorship": "machine-generated code-switch template; not native-reviewed"
+  },
+  {
+    "id": "last-negative-0",
+    "query": "What will the computer lab hours be on 2027-02-12?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-1",
+    "query": "What is the price of a canteen meal plan?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-2",
+    "query": "How much is the official document application charge?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-3",
+    "query": "Can the library provide health insurance?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-4",
+    "query": "What was the dress code policy yesterday?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-5",
+    "query": "Is an exam taking place in my classroom tomorrow?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-6",
+    "query": "Does the student parking include a shuttle service?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-7",
+    "query": "What is the internet connection upgrade price?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-8",
+    "query": "How do I renew a passport?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-9",
+    "query": "Who can help me buy a train season ticket?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-10",
+    "query": "Where is the campus botanical garden?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-11",
+    "query": "Who won the national football tournament?",
+    "language": "en",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-12",
+    "query": "ห้องคอมพิวเตอร์เปิดพรุ่งนี้เวลาใด",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-13",
+    "query": "วันนี้มีประกาศยกเลิกเรียนวิชาอะไร",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-14",
+    "query": "ขอราคาบริการขอเอกสารทางการ",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-15",
+    "query": "ที่จอดรถมีประกันรถยนต์ไหม",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-16",
+    "query": "ขอข้อมูลตั๋วรถเมล์รายเดือน",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-17",
+    "query": "สวนพฤกษศาสตร์อยู่ตรงไหน",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-18",
+    "query": "หอพักรับสัตว์เลี้ยงชนิดใด",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-19",
+    "query": "โรงอาหารมีบริการจัดดอกไม้ไหม",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-20",
+    "query": "พรุ่งนี้สอบห้องใด",
+    "language": "th",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-21",
+    "query": "computer lab မနက်ဖြန် ဘယ်အချိန်ဖွင့်မလဲ",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-22",
+    "query": "official documents စျေးနှုန်း ဘယ်လောက်လဲ",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-23",
+    "query": "student parking အာမခံ ပေးသလား",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-24",
+    "query": "ဒီနေ့ exam room ဘယ်ခန်းလဲ",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-25",
+    "query": "လေယာဉ်လက်မှတ် ပြန်လဲလို့ရသလား",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-26",
+    "query": "ရထားလစဉ်လက်မှတ် ဘယ်မှာရမလဲ",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-27",
+    "query": "တက္ကသိုလ် ရုက္ခဗေဒဥယျာဉ် ဘယ်မှာရှိသလဲ",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-28",
+    "query": "စားသောက်ဆိုင် ပန်းအလှဆင်ဝန်ဆောင်မှု ရှိသလား",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-negative-29",
+    "query": "ဒီနေ့ announcements အသစ် ဘာရှိလဲ",
+    "language": "mm",
+    "expectedIds": [],
+    "expectedStatus": "no_match",
+    "group": "fresh-unsupported",
+    "authorship": "machine-authored unsupported query; no new institution fact asserted"
+  },
+  {
+    "id": "last-typo-0",
+    "query": "librarry",
+    "language": "en",
+    "expectedIds": [
+      1
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-typo",
+    "authorship": "machine-authored typo; no fuzzy matching assumed"
+  },
+  {
+    "id": "last-typo-1",
+    "query": "regstrar office",
+    "language": "en",
+    "expectedIds": [
+      6
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-typo",
+    "authorship": "machine-authored typo; no fuzzy matching assumed"
+  },
+  {
+    "id": "last-typo-2",
+    "query": "offce hours",
+    "language": "en",
+    "expectedIds": [
+      8
+    ],
+    "expectedStatus": "matched",
+    "group": "fresh-typo",
+    "authorship": "machine-authored typo; no fuzzy matching assumed"
+  }
+]

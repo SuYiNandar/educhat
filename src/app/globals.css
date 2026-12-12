@@ -1,66 +1,182 @@
 @import "tailwindcss";
 
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --ui-background: #F8F9FC;
+  --ui-panel: #FFFFFF;
+  --ui-raised: #F1F5F9;
+  --ui-text: #111827;
+  --ui-muted: #475569;
+  --ui-border: #E2E8F0;
+  --ui-input-border: #64748B;
+  --ui-primary: #4F46E5;
+  --ui-primary-hover: #4338CA;
+  --ui-on-primary: #FFFFFF;
+  --ui-primary-soft: #EEF2FF;
+  --ui-secondary: #F1F5F9;
+  --ui-secondary-hover: #E2E8F0;
+  --ui-on-secondary: #111827;
+  --ui-accent: #0F766E;
+  --ui-success: #166534;
+  --ui-success-soft: #F0FDF4;
+  --ui-warning: #92400E;
+  --ui-warning-soft: #FFFBEB;
+  --ui-danger: #B91C1C;
+  --ui-danger-hover: #991B1B;
+  --ui-on-danger: #FFFFFF;
+  --ui-danger-soft: #FEF2F2;
+  --ui-focus: #4F46E5;
+  --ui-overlay: rgb(15 23 42 / 45%);
+}
+
+/* Scoped, opt-in foundations. No app-wide dark switch until all pages migrate. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ui-background: #0B1220;
+  --ui-panel: #111B2E;
+  --ui-raised: #19253B;
+  --ui-text: #E5EDF8;
+  --ui-muted: #A8B6CC;
+  --ui-border: #334155;
+  --ui-input-border: #64748B;
+  --ui-primary: #A5B4FC;
+  --ui-primary-hover: #C7D2FE;
+  --ui-on-primary: #0F172A;
+  --ui-primary-soft: #242B50;
+  --ui-secondary: #19253B;
+  --ui-secondary-hover: #25344E;
+  --ui-on-secondary: #E5EDF8;
+  --ui-accent: #5EEAD4;
+  --ui-success: #86EFAC;
+  --ui-success-soft: #142D25;
+  --ui-warning: #FDE68A;
+  --ui-warning-soft: #342A19;
+  --ui-danger: #FCA5A5;
+  --ui-danger-hover: #FECACA;
+  --ui-on-danger: #111827;
+  --ui-danger-soft: #351F2A;
+  --ui-focus: #A5B4FC;
+  --ui-overlay: rgb(0 0 0 / 65%);
+}
+
 @theme inline {
-  --color-primary: #6366f1;
-  --color-primary-dark: #4f46e5;
-  --color-primary-light: #818cf8;
-  --color-secondary: #f59e0b;
-  --color-accent: #06b6d4;
-  --color-surface: #f8fafc;
-  --color-surface-dark: #f1f5f9;
-  --color-border: #e2e8f0;
-  --color-text: #1e293b;
-  --color-text-light: #64748b;
-  --color-success: #10b981;
-  --color-danger: #ef4444;
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--ui-primary);
+  --color-primary-dark: var(--ui-primary-hover);
+  --color-primary-light: #5B52DF;
+  --color-primary-foreground: var(--ui-on-primary);
+  --color-primary-soft: var(--ui-primary-soft);
+  --color-secondary: var(--ui-secondary);
+  --color-secondary-hover: var(--ui-secondary-hover);
+  --color-secondary-foreground: var(--ui-on-secondary);
+  --color-accent: var(--ui-accent);
+  --color-surface: var(--ui-background);
+  --color-panel: var(--ui-panel);
+  --color-surface-dark: var(--ui-raised);
+  --color-border: var(--ui-border);
+  --color-input-border: var(--ui-input-border);
+  --color-text: var(--ui-text);
+  --color-text-light: var(--ui-muted);
+  --color-success: var(--ui-success);
+  --color-success-soft: var(--ui-success-soft);
+  --color-warning: var(--ui-warning);
+  --color-warning-soft: var(--ui-warning-soft);
+  --color-danger: var(--ui-danger);
+  --color-danger-hover: var(--ui-danger-hover);
+  --color-danger-foreground: var(--ui-on-danger);
+  --color-danger-soft: var(--ui-danger-soft);
+  --radius-control: 0.5rem;
+  --radius-card: 0.75rem;
+  --radius-dialog: 1rem;
+  --font-sans: var(--font-geist-sans, system-ui), "Noto Sans Thai", "Noto Sans Myanmar", "Thonburi", "Myanmar Text", "Myanmar Sangam MN", "Leelawadee UI", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
 }
 
-body {
-  background: #f8fafc;
-  color: #1e293b;
-  font-family: var(--font-sans), system-ui, sans-serif;
-}
+body { background: var(--ui-background); color: var(--ui-text); font-family: var(--font-geist-sans, system-ui), "Noto Sans Thai", "Noto Sans Myanmar", "Thonburi", "Myanmar Text", "Myanmar Sangam MN", "Leelawadee UI", system-ui, sans-serif; }
+:where(a, button, input, textarea, select, summary):focus-visible { outline: 2px solid var(--ui-focus); outline-offset: 3px; }
+:where(input:not([type="checkbox"]):not([type="radio"]), textarea, select) { border-color: var(--ui-input-border); }
+:where(input, textarea, select)[aria-invalid="true"] { border-color: var(--ui-danger); }
+::selection { background: var(--ui-primary-soft); color: var(--ui-text); }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--ui-input-border); border-radius: 3px; }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 3px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
+.ui-dialog:not([open]) { display: none; }
+.ui-dialog { width: min(28rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow-y: auto; overscroll-behavior: contain; }
+.ui-dialog::backdrop { background: var(--ui-overlay, rgb(15 23 42 / 45%)); }
+.ui-dialog.ui-drawer { margin: 0; height: 100dvh; max-height: 100dvh; width: min(85vw, 18rem); max-width: 18rem; padding: 0; border-radius: 0; }
+.ui-drawer aside { width: 100%; }
+.skip-link { position: fixed; top: 0.5rem; left: 0.5rem; z-index: 100; padding: 0.75rem 1rem; background: var(--ui-panel); color: var(--ui-text); border: 2px solid var(--ui-focus); transform: translateY(-200%); }
+.skip-link:focus { transform: translateY(0); }
 
-/* Chat messages animation */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-fade-in-up {
-  animation: fadeInUp 0.3s ease-out;
-}
-
-@keyframes pulse-dot {
-  0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
-  40% { opacity: 1; transform: scale(1); }
-}
-
-.typing-dot {
-  animation: pulse-dot 1.4s infinite ease-in-out;
-}
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+.animate-fade-in-up { animation: fadeInUp 0.15s ease-out; }
+@keyframes pulse-dot { 0%, 80%, 100% { opacity: 0.4; } 40% { opacity: 1; } }
+.typing-dot { animation: pulse-dot 1.4s infinite ease-in-out; }
 .typing-dot:nth-child(2) { animation-delay: 0.2s; }
 .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+[data-theme="dark"] .ui-dialog::backdrop { background: rgb(0 0 0 / 65%); }
+
+/* Fix intrinsic flex sizing and unbroken identifiers at the component boundary;
+   do not hide document overflow to conceal clipped controls. */
+.chat-thread-shell > * { min-inline-size: 0; }
+[data-messaging-layout] > * { min-inline-size: 0; }
+
+/* System preference is resolved in CSS before hydration. Stored preferences
+   are read by the server layout; public/auth routes retain their own theme. */
+@media (prefers-color-scheme: dark) {
+  [data-theme="system"] {
+  color-scheme: dark;
+  --ui-background: #0B1220;
+  --ui-panel: #111B2E;
+  --ui-raised: #19253B;
+  --ui-text: #E5EDF8;
+  --ui-muted: #A8B6CC;
+  --ui-border: #334155;
+  --ui-input-border: #64748B;
+  --ui-primary: #A5B4FC;
+  --ui-primary-hover: #C7D2FE;
+  --ui-on-primary: #0F172A;
+  --ui-primary-soft: #242B50;
+  --ui-secondary: #19253B;
+  --ui-secondary-hover: #25344E;
+  --ui-on-secondary: #E5EDF8;
+  --ui-accent: #5EEAD4;
+  --ui-success: #86EFAC;
+  --ui-success-soft: #142D25;
+  --ui-warning: #FDE68A;
+  --ui-warning-soft: #342A19;
+  --ui-danger: #FCA5A5;
+  --ui-danger-hover: #FECACA;
+  --ui-on-danger: #111827;
+  --ui-danger-soft: #351F2A;
+  --ui-focus: #A5B4FC;
+  --ui-overlay: rgb(0 0 0 / 65%);
+  }
+}
+
+/* Compatibility for existing page colors while only the shell is redesigned.
+   Layout, markup, queries and workflows remain untouched. */
+.workspace-theme .bg-white { background-color: var(--ui-panel); }
+.workspace-theme .bg-primary.text-white,
+.workspace-theme .bg-primary .text-white { color: var(--ui-on-primary); }
+.workspace-theme .bg-gradient-to-br { background-image: none; background-color: var(--ui-primary-soft); color: var(--ui-primary); }
+.workspace-theme .bg-gradient-to-br .text-white { color: var(--ui-primary); }
+.workspace-theme .bg-red-50, .workspace-theme .hover\:bg-red-50:hover { background-color: var(--ui-danger-soft); }
+.workspace-theme :is(.text-red-700,.text-red-600), .workspace-theme .hover\:text-red-600:hover { color: var(--ui-danger); }
+.workspace-theme :is(.border-red-100,.border-red-200) { border-color: var(--ui-danger); }
+.workspace-theme .border-t-red-500 { border-top-color: var(--ui-danger); }
+.workspace-theme .ui-drawer { width: min(90vw, 18rem); }
+
+/* Native zoom and short windows need vertical reflow rather than a collapsed
+   transcript or a zero-height drawer navigation region. The existing main and
+   dialog scroll containers keep every action reachable without page overflow. */
+@media (max-height: 24rem) {
+  .chat-thread-shell { flex: none; block-size: 24rem; min-block-size: 24rem; }
+  /* Anchor the visually hidden label inside the composer scrollport. */
+  .chat-thread-shell form { position: relative; }
+  .ui-drawer aside { min-block-size: 28rem; }
+}

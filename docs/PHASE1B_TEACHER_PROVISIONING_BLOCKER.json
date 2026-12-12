@@ -1,0 +1,108 @@
+{
+  "target": {
+    "app": "http://localhost:3000",
+    "project": "botfwrnpemrhopjjqcjn"
+  },
+  "startedAt": "2026-12-03T09:20:56.787Z",
+  "results": [
+    {
+      "name": "READ_ONLY_KEY_AND_PROJECT_IDENTITY",
+      "status": "PASS"
+    },
+    {
+      "name": "KNOWLEDGE_BASELINE_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_AUTH_ROLE_AND_SESSION",
+      "status": "FAIL",
+      "detail": "EXPECTED_ROLE_NOT_PROVISIONED"
+    },
+    {
+      "name": "TEACHER_B_AUTH_ROLE_AND_SESSION",
+      "status": "FAIL",
+      "detail": "EXPECTED_ROLE_NOT_PROVISIONED"
+    },
+    {
+      "name": "STUDENT_PROFILE_ROLE_AND_EMAIL_BOUNDARY",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_CANNOT_CREATE_SUBJECT",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_STUDENT_API_BOUNDARIES",
+      "status": "FAIL",
+      "detail": "TEACHER_API_ALLOWED"
+    },
+    {
+      "name": "REMAINING_FIXTURE_TESTS",
+      "status": "BLOCKED",
+      "detail": "ACCOUNT_ROLE_OR_APP_SESSION_NOT_READY"
+    },
+    {
+      "name": "STUDENT_A_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "KNOWLEDGE_RECORDS_UNCHANGED_DURING_ACCEPTANCE",
+      "status": "PASS"
+    }
+  ],
+  "fixtures": {},
+  "limitations": [
+    "API/SSR/PostgREST/Realtime acceptance; visual browser forms and email confirmation delivery are not exercised.",
+    "Daily 100-request quota is covered by isolated regression; live minute quota is exercised without 100 synthetic writes."
+  ],
+  "knowledgeBefore": {
+    "categories": {
+      "count": 8,
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053"
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a"
+    },
+    "keywords": {
+      "count": 303,
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b"
+    }
+  },
+  "knowledgeAfter": {
+    "categories": {
+      "count": 8,
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053"
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a"
+    },
+    "keywords": {
+      "count": 303,
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b"
+    }
+  },
+  "finishedAt": "2026-12-03T09:21:01.829Z",
+  "verdict": "BLOCKED"
+}

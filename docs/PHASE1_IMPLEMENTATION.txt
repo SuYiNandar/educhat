@@ -1,0 +1,134 @@
+SUPERSEDED FOR LIVE ROLLOUT: an earlier 004 is already deployed. Do not rerun 001–004. Follow docs/005_SECURITY_PATCH_ROLLOUT.txt and obtain the new patch preflight before applying the guarded 005 candidate. The following is a historical record.
+
+LATEST 004 REVIEW: see docs/004_PREDEPLOYMENT_REVIEW.txt for corrected migration, exact SQL order, current tests and retention decisions. The record below describes the earlier Phase 1 implementation.
+
+PHASE 1 IMPLEMENTATION — 2 December 2026
+Branch: codex/phase-1-security-stability
+Status: implementation and local checks delivered; LIVE ROLLOUT / AUTHENTICATED ACCEPTANCE PENDING.
+Nothing was pushed or committed. No live database migration or data mutation was executed.
+
+IMPLEMENTED
+- Public signup always requests student, and the signup trigger independently forces student.
+- Database roles replace editable role cookies. src/proxy.ts refreshes sessions and returns JSON API errors. Student/teacher server layouts independently authorize access.
+- 004 replaces permissive policies, restricts profile columns (email never in public projections), limits own-profile edits to name/avatar, enforces teacher/student/subject relationships, and makes conversation participant fields immutable.
+- Direct-message content and sender fields cannot be updated by ordinary clients. Only recipients can change is_read to true. A database trigger updates inbox activity atomically.
+- All AI messages, including user turns, are written atomically by a service-only completion function. Authenticated clients cannot forge assistant messages.
+- Latest 20 messages are fetched descending and restored chronologically. Input UUIDs, message limits (4000 characters) and streamed body size (32 KiB) are validated. Context limits fail explicitly rather than silently truncating subject records.
+- AI requests use stable client request IDs, a private request ledger, lease/attempt IDs and transactional completion. Replaying a completed request returns persisted message IDs without another generation/write. One active request per session. Failed attempts count against shared database budgets (6/minute and 100/day per student).
+- Gemini uses configured models (default gemini-2.5-flash; optional GEMINI_MODEL_FALLBACKS), at most three total attempts, SDK retry disabled, per-attempt timeout <=14 seconds, an overall 45-second provider budget, exponential jitter, output length/nonempty validation, normalized fallback tag handling, bounded history/context, and untrusted-reference instructions. This is prompt hardening, not a guarantee against hallucination; advanced grounding/citations remain Phase 2+.
+- Failed sends retain drafts. Persisted DM responses render immediately, independent of Realtime. IDs reconcile lost responses and duplicate events. Reconnect and 15-second polling paginate catch-up. Read/write failures are visible. AI errors appear outside conversation history.
+- All explicit any types and hook lint failures removed without disabling rules. Authentication/logout connection errors no longer leave indefinite loading states.
+
+DATABASE EXECUTION — REQUIRED BEFORE DEPLOYING THIS CODE
+1. Preserve a normal Supabase backup using your established backup procedure.
+2. Run docs/phase1-preflight.sql read-only in Supabase SQL Editor. Save results privately. Verify the existing seven application tables match 001 and knowledge tables match 003. Expected imported counts: 8,40,303; if different, investigate without deleting anything.
+3. Review existing teacher profiles with the project owner. Old public signup allowed teacher self-selection. This migration prevents future elevation but cannot determine which existing teachers are legitimate; it deliberately does not rewrite user data. Approve or demote existing accounts through a trusted administrative procedure before public release.
+4. Execute ONLY supabase/migrations/004_phase1_security.sql once, as the database owner, in SQL Editor. It is wrapped in a transaction. Do not rerun 001–003, execute the MySQL backup, reset, or use a broad CLI db push against unknown migration history.
+5. Run the preflight again. Knowledge counts, IDs/content hashes and orphan counts must be unchanged. Review the replacement application policies and column privileges. Unknown deployment-specific policies/column grants must be reconciled before release; 004 is based on the repository baseline, not a verified live schema.
+6. Configure SUPABASE_SERVICE_ROLE_KEY in the SERVER deployment secret store. Never prefix NEXT_PUBLIC_, send it to the browser, paste it into chat, or commit it. The app returns a sanitized 503 if it is absent. Keep existing NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY and GEMINI_API_KEY (or numbered server keys). Optionally set GEMINI_MODEL and GEMINI_MODEL_FALLBACKS to models available to your project.
+7. Deploy application and migration together in a maintenance window. Old code's AI message writes are intentionally incompatible with the new restrictions. A code-only rollback will not restore old write permissions; use a reviewed forward repair, never reopen broad privileges as a quick rollback.
+8. Complete the authenticated manual matrix below before reopening public access.
+
+004 creates two justified internal tables: ai_chat_requests for idempotency/attempt ownership and ai_usage_events for shared retry budgets. Neither is readable/writable by authenticated users. No knowledge table is altered. Keep request-ledger retention and future account-deletion behavior under review; no data cleanup is executed by this phase.
+
+DEPENDENCIES
+Next and eslint-config-next: 16.2.1 -> 16.4.6 (pinned together).
+Google SDK: 1.46.0 -> 1.52.0; Supabase JS: 2.100.1 -> 2.120.0.
+Supabase SSR remains 0.9.0. React/React DOM remain 19.2.4.
+Compatible transitive updates include protobufjs 7.6.6 and patched tooling/network packages.
+Tailwind/PostCSS and type packages updated within declared ranges. ESLint remains major 9 (9.39.5); no forced major upgrade.
+Added dev-only @electric-sql/pglite 0.6.1 for isolated PostgreSQL policy tests. No external database or Docker is needed for npm test.
+Fresh audit baseline: 23 vulnerabilities (1 low,10 moderate,9 high,3 critical).
+After compatible updates: 0 vulnerabilities reported by npm audit. This is registry advisory status, not a complete security guarantee.
+No npm audit fix --force was used. No dependency install scripts were broadly approved.
+
+CHECKS
+Before: lint 18 errors/6 warnings; TypeScript passed. The current restricted baseline build failed downloading Google Fonts; the earlier audit had verified a successful network-enabled build. No application compilation failure was established by that network error.
+After: lint passed; TypeScript passed; production build passed with font network access; npm audit reports zero vulnerabilities.
+Automated: npm test passes 9 tests and runs focused API/unit tests and a PGlite PostgreSQL security integration scenario. It imports original migrations in a NEW IN-MEMORY DATABASE ONLY, applies 004, checks unauthorized operations, transaction rollback on a simulated assistant insert failure, replay/duplicate behavior, usage quotas, latest-20 query semantics, and byte-for-byte canonical knowledge snapshots before/after. This is not proof of live Supabase deployment state or Realtime behavior.
+Production HTTP smoke checks: /,/login,/register return 200. /student,/teacher,/student/messages,/teacher/subjects return 307 with no session even when user_role=teacher is forged. POST /api/chat, POST /api/chat-sessions and DELETE /api/chat-sessions/{uuid} return JSON 401.
+Live read-only check: anonymous categories HEAD returns 401; authenticated schema inspection unavailable. Service-role credential and direct database URL are not configured locally. No actual Gemini generation was billed/tested.
+
+REPRODUCE
+npm ci
+npm run lint
+npx tsc --noEmit --incremental false
+npm test
+npm run build
+npm audit
+Build requires configured font network access. Tests use Node's built-in runner and TypeScript transpilation; retain the separate type-check command. Use a current Node 22/24 runtime for development/tests.
+
+AUTHENTICATED ACCEPTANCE — NOT YET VERIFIED LIVE
+Use two students and two known approved teachers in staging. Never share their tokens in logs.
+- Sign up with forged role metadata: resulting profile must be student. Direct profile role/email changes must fail; own name/avatar edits must succeed. Unrelated profile/email reads must fail.
+- Student subject inserts and teacher API calls must fail. Teachers manage only their own subject information.
+- Wrong teacher/subject combinations and participant replacement must fail. Outsiders cannot read either message table.
+- Client assistant inserts, sender/content updates and sender read-status updates must fail. Recipient marking true must succeed; resetting false must fail.
+- Exercise actual PostgREST joins after email column restrictions; names and role lookups must remain functional.
+- Generate a subject answer, reload history, send >20 messages, retry after response loss, send concurrent requests, simulate failed persistence: there must be one committed user/assistant pair per completed request and no success before commit.
+- Check 6/minute and 100/day budgets across multiple server instances and retries.
+- Disconnect Realtime, send a DM, verify immediate rendering; reconnect and verify missed messages reconcile once. Test failed sends preserve drafts and retry IDs.
+- Test email confirmation, refresh, logout, role revocation and forged-cookie navigation in a fresh production browser session. Test EN/TH/MM teacher questions manually.
+
+LIMITATIONS / BLOCKERS
+- 004 is supplied but NOT APPLIED live. A1–A7 are locally tested fixes, not claims about current live production security.
+- Live schema/grants/history, existing teacher legitimacy, authenticated flows and provider generation require project-owner access and staging validation.
+- Existing duplicate conversations/old forged messages are preserved; no historical records are deleted or rewritten.
+- Retry IDs survive failed sends in the mounted page. Reloading/closing a page loses an unsent draft/pending ID; completed history is still durable. Cross-reload draft storage is not implemented.
+- Catch-up currently scans paginated thread history every 15 seconds; cursor optimization and inbox N+1 removal remain future performance work.
+- No new password-recovery/Admin UI, knowledge retrieval, vector search, RAG, voice, or redesign was introduced.
+- Subject deletion retains the original cascading behavior. Archive design remains follow-up work; do not delete a subject when its history must be retained.
+
+PHASE 2 NEXT
+After live Phase 1 acceptance, reconcile migration history, generate Supabase types from the actual schema, integrate active knowledge entries/categories/keywords with EN/TH/MM retrieval, and add general university chat plus verified source references. Preserve all imported rows throughout.
+
+PRODUCTION SMOKE REPRODUCTION
+npm run build
+npm run start -- --hostname 127.0.0.1 --port 3101
+# In another terminal:
+npm run test:http
+# Stop only the server you started when finished. Existing development sessions need not be stopped.
+
+EXACT FILE MANIFEST
+M	README.md
+D	middleware.ts
+M	package-lock.json
+M	package.json
+M	src/app/(auth)/auth/callback/route.ts
+M	src/app/(dashboard)/student/chat/[sessionId]/page.tsx
+M	src/app/(dashboard)/student/messages/[conversationId]/page.tsx
+M	src/app/(dashboard)/student/messages/page.tsx
+M	src/app/(dashboard)/student/page.tsx
+M	src/app/(dashboard)/teacher/messages/[conversationId]/page.tsx
+M	src/app/(dashboard)/teacher/messages/page.tsx
+M	src/app/(dashboard)/teacher/subjects/[subjectId]/page.tsx
+M	src/app/(dashboard)/teacher/subjects/page.tsx
+M	src/app/api/chat-sessions/[sessionId]/route.ts
+M	src/app/api/chat-sessions/route.ts
+M	src/app/api/chat/route.ts
+M	src/components/auth/LoginForm.tsx
+M	src/components/auth/RegisterForm.tsx
+M	src/components/dashboard/Sidebar.tsx
+M	src/hooks/useRealtimeMessages.ts
+M	src/hooks/useUser.ts
+M	src/lib/authErrors.ts
+M	src/lib/gemini.ts
+M	src/types/index.ts
+A (new, unstaged)	docs/PHASE1_IMPLEMENTATION.txt
+A (new, unstaged)	docs/phase1-preflight.sql
+A (new, unstaged)	src/app/(dashboard)/student/layout.tsx
+A (new, unstaged)	src/app/(dashboard)/teacher/layout.tsx
+A (new, unstaged)	src/lib/api/errors.ts
+A (new, unstaged)	src/lib/api/validation.ts
+A (new, unstaged)	src/lib/auth/authorization.ts
+A (new, unstaged)	src/lib/messages.ts
+A (new, unstaged)	src/lib/supabase/admin.ts
+A (new, unstaged)	src/proxy.ts
+A (new, unstaged)	supabase/migrations/004_phase1_security.sql
+A (new, unstaged)	tests/api.test.mjs
+A (new, unstaged)	tests/http-smoke.mjs
+A (new, unstaged)	tests/security.test.mjs
+
+Git diff summary (tracked files; new files listed above are additional):
+ 24 files changed, 1654 insertions(+), 1809 deletions(-)
+Original user untracked files preserved: student_support_assistant_backup.sql and supabase/migrations/003_knowledge_base.sql. Migrations 001–003 are unchanged. No commits or pushes were made.

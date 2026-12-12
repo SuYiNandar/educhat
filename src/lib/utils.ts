@@ -10,14 +10,6 @@ export function formatDate(date: string | Date) {
   }).format(new Date(date))
 }
 
-export function formatTime(date: string | Date) {
-  return new Intl.DateTimeFormat('en-US', {
-    hour: 'numeric',
-    minute: '2-digit',
-    hour12: true,
-  }).format(new Date(date))
-}
-
 export function formatRelativeTime(date: string | Date) {
   const now = new Date()
   const d = new Date(date)

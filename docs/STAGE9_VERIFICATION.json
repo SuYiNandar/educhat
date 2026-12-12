@@ -1,0 +1,323 @@
+{
+  "stage": "9",
+  "date": "2026-12-05",
+  "timezone": "Asia/Bangkok",
+  "buildId": "2BdOe11O35-WOzpe311UO",
+  "verdict": "IMPLEMENTED_READY_FOR_REVIEW_WITH_LIMITATIONS",
+  "unconditionalAllBrowserAcceptance": false,
+  "suites": [
+    {
+      "name": "Chromium routes",
+      "evidence": "STAGE9_ROUTES_BROWSER.json",
+      "counts": {
+        "PASS": 191,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 1,
+        "UNVERIFIED": 1
+      }
+    },
+    {
+      "name": "Public themes and reflow",
+      "evidence": "STAGE9_PUBLIC_REFLOW.json",
+      "counts": {
+        "PASS": 31,
+        "FAIL": 0
+      }
+    },
+    {
+      "name": "Reduced height and axe aggregate",
+      "evidence": "STAGE9_AUDIT_AFTER.json",
+      "counts": {
+        "PASS": 1,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Interactions",
+      "evidence": "STAGE9_INTERACTIONS.json",
+      "counts": {
+        "PASS": 6,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Markdown",
+      "evidence": "STAGE9_MARKDOWN_BROWSER.json",
+      "counts": {
+        "PASS": 42,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Messaging fixtures",
+      "evidence": "STAGE9_MESSAGING_FIXTURES.json",
+      "counts": {
+        "PASS": 18,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Live messaging",
+      "evidence": "STAGE9_LIVE_MESSAGING.json",
+      "counts": {
+        "PASS": 10,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0,
+        "UNVERIFIED": 0
+      }
+    },
+    {
+      "name": "Live AI continuation",
+      "evidence": "STAGE9_AI_RESUME_BROWSER.json",
+      "counts": {
+        "PASS": 7,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "AI pending/retry fixtures",
+      "evidence": "STAGE9_AI_PENDING_BROWSER.json",
+      "counts": {
+        "PASS": 5,
+        "FAIL": 0
+      }
+    },
+    {
+      "name": "Visible live AI layout",
+      "evidence": "STAGE9_AI_LAYOUT_AFTER.json",
+      "counts": {
+        "PASS": 1,
+        "FAIL": 0
+      }
+    },
+    {
+      "name": "Realtime lifecycle",
+      "evidence": "STAGE9_PERFORMANCE_AFTER.json",
+      "counts": {
+        "PASS": 3,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "WebKit route/layout and forced-navigation diagnostics; Firefox launch",
+      "evidence": "STAGE9_CROSS_BROWSER.json",
+      "counts": {
+        "PASS": 54,
+        "FAIL": 1,
+        "BLOCKED": 0,
+        "UNVERIFIED": 1
+      }
+    },
+    {
+      "name": "WebKit normal navigation",
+      "evidence": "STAGE9_WEBKIT_RUNTIME.json",
+      "counts": {
+        "PASS": 2,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Live provider cases",
+      "evidence": "STAGE9_PROVIDER_CASES.json",
+      "counts": {
+        "PASS": 8,
+        "FAIL": 0,
+        "BLOCKED": 0
+      }
+    },
+    {
+      "name": "Live API",
+      "evidence": "STAGE9_API_RESULTS.json",
+      "counts": {
+        "PASS": 30,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 4
+      }
+    },
+    {
+      "name": "Actual teacher handoff reuse",
+      "evidence": "STAGE9_HANDOFF_BROWSER.json",
+      "counts": {
+        "PASS": 1
+      }
+    }
+  ],
+  "commands": {
+    "eslint": {
+      "exitCode": 0,
+      "log": "logs/stage9/eslint-final.log"
+    },
+    "typescript": {
+      "exitCode": 0,
+      "log": "logs/stage9/types-verified.log"
+    },
+    "productionBuild": {
+      "exitCode": 0,
+      "command": "npm run build -- --webpack",
+      "log": "logs/stage9/production-build.log"
+    },
+    "regressions": {
+      "passed": 71,
+      "failed": 0,
+      "log": "logs/stage9/regressions-final.log"
+    },
+    "dependencyAudit": {
+      "vulnerabilities": 0,
+      "log": "logs/stage9/audit.json"
+    }
+  },
+  "clientBoundary": {
+    "pass": true,
+    "clientChunksScanned": 46,
+    "method": "Private server key and password values compared in memory; none printed"
+  },
+  "coverage": {
+    "routes": 13,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark",
+      "system preference/persistence checks"
+    ],
+    "routeMeasurements": 185,
+    "publicSupplementMeasurements": 30,
+    "additionalReducedHeightMeasurements": 65,
+    "unintendedHorizontalOverflowPx": 0,
+    "finalAxeScans": 57,
+    "axeViolationInstances": 0,
+    "axeIncompleteNodeRuleInstances": {
+      "aria-prohibited-attr": 4,
+      "aria-valid-attr-value": 106,
+      "color-contrast": 44
+    },
+    "visibleLiveAiLayoutStates": 15,
+    "screenshots": 295,
+    "beforeAfterPairs": 56,
+    "gallery": "screenshots/stage9/index.html"
+  },
+  "performance": {
+    "idleWindowSeconds": 32,
+    "clientRequestsBefore": 158,
+    "clientRequestsAfter": 80,
+    "reductionPercent": 49.4,
+    "duplicateActiveTopics": 0,
+    "postLogoutTablePolls": 0,
+    "interpretation": "Bounded local observation; not production speed, route LCP or memory-leak certification."
+  },
+  "preservation": {
+    "before": "STAGE9_KNOWLEDGE_BEFORE.json",
+    "after": "STAGE9_KNOWLEDGE_AFTER.json",
+    "originalRecords": 351,
+    "matchingTables": 3,
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    },
+    "protectedFileHashesMatch": true,
+    "protectedFiles": [
+      "src/proxy.ts",
+      "src/lib/supabase/admin.ts",
+      "src/lib/supabase/client.ts",
+      "src/lib/supabase/server.ts",
+      "src/app/api/chat/route.ts",
+      "src/app/api/chat-sessions/route.ts",
+      "src/app/api/chat-sessions/[sessionId]/route.ts",
+      "supabase/.gitignore",
+      "supabase/config.toml",
+      "supabase/migrations/002_ai_chat_sessions_student_delete.sql",
+      "supabase/migrations/003_knowledge_base.sql",
+      "supabase/migrations/005_phase1_security_patch.sql",
+      "supabase/migrations/004_phase1_security.sql",
+      "supabase/migrations/001_initial_schema.sql",
+      "package.json",
+      "package-lock.json"
+    ],
+    "deletedBaselineFiles": []
+  },
+  "failedDiagnostics": [
+    {
+      "evidence": "STAGE9_CROSS_BROWSER.json",
+      "check": "webkit_NORMAL_RUNTIME_DIAGNOSTICS",
+      "pageErrors": 14,
+      "consoleErrors": 0,
+      "interpretation": "Forced document navigation/prefetch errors. Separate normal navigation passes; deliberate interruption reproduces cancelled-request access-control messages. Full 14-error attribution remains incomplete. This failure is retained, not waived."
+    }
+  ],
+  "unverified": [
+    "Firefox launch: both default and real profile launch fail; no sandbox bypass",
+    "Actual Safari/iOS/Android, physical mobile keyboard and safe-area behavior",
+    "Hardware screen readers and complete WCAG certification",
+    "Native browser zoom (CSS text sizing and narrow reflow are separately tested)",
+    "154 axe incomplete node/rule instances need manual review",
+    "Long-duration memory/leak and production performance; broad native-speaker review",
+    "Exhaustive attribution of WebKit forced-navigation errors"
+  ],
+  "skipped": [
+    "Destructive live submissions/deletions",
+    "Live public signup/email delivery and production email verification/recovery",
+    "Live daily 100-request exhaustion",
+    "API-only browser-workflow skip retained; separately covered by actual browser suites"
+  ],
+  "confirmedApplicationDefectsRemainingInTestedScope": [],
+  "invalidOrSupersededEvidence": [
+    "STAGE9_PERFORMANCE_INITIAL_UNVERIFIED.json",
+    "STAGE9_PERFORMANCE_DOCUMENT_OBSERVER_INITIAL.json",
+    "STAGE9_INTERACTIONS_INITIAL.json",
+    "STAGE9_INTERACTIONS_LONG_DM_BEFORE.json",
+    "STAGE9_MARKDOWN_AXE_BEFORE.json",
+    "STAGE9_CROSS_BROWSER_INITIAL.json",
+    "STAGE9_CROSS_BROWSER_NAVIGATION_DIAGNOSTIC.json",
+    "STAGE9_WEBKIT_RUNTIME_SELECTOR_INITIAL.json",
+    "STAGE9_PUBLIC_REFLOW_SELECTOR_INITIAL.json"
+  ],
+  "restrictions": {
+    "migrationsExecuted": false,
+    "schemasPoliciesAuthOrApiContractsChanged": false,
+    "knowledgeIntegrationStarted": false,
+    "stage10Started": false,
+    "destructiveLiveSubmissions": false,
+    "commitOrPushPerformed": false
+  },
+  "artifactSecurity": {
+    "evidence": "STAGE9_ARTIFACT_SECURITY.json",
+    "pass": true,
+    "filesScanned": 491,
+    "filesContainingPrivateValues": 0,
+    "method": "Compare configured server key/provider key/password values in memory against evidence, screenshots, rollback and changed source; values never printed."
+  }
+}

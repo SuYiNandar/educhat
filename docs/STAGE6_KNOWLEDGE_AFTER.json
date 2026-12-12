@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-04T19:07:25.155Z",
+  "tables": {
+    "categories": {
+      "count": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "expectedCount": 8,
+      "expectedMd5": "703e6715e1a16797c4e697e318824921",
+      "pass": true
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "expectedCount": 40,
+      "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+      "pass": true
+    },
+    "keywords": {
+      "count": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "expectedCount": 303,
+      "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+      "pass": true
+    }
+  },
+  "pass": true,
+  "total": 351
+}

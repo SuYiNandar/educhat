@@ -1,0 +1,562 @@
+{
+  "stage": 10,
+  "date": "2026-12-05",
+  "timezone": "Asia/Bangkok",
+  "finalBuildId": "1ZCdKxFs8aLHFPo54vxfN",
+  "baseExecutionBuildId": "jLKieasLc-igiRsTLsfMC",
+  "verdicts": {
+    "developmentUiAcceptance": {
+      "status": "PASS",
+      "reason": "Existing UI scope passes new final-stage executions and final-build affected-route/renderer/keyboard/theme checks; environmental and production gates remain explicit."
+    },
+    "functionalAcceptance": {
+      "status": "PASS",
+      "reason": "Existing student/teacher/Auth/AI/messaging workflows, persistence, ownership and retry cases pass. Deferred features are not claimed."
+    },
+    "securityRegressionAcceptance": {
+      "status": "PASS",
+      "reason": "71 local regressions plus30 live API cases verify tested role/owner/isolation/replay/quota controls; protected code unchanged. Fresh exhaustive catalog confirmation is separately UNVERIFIED."
+    },
+    "databasePreservation": {
+      "status": "PASS",
+      "reason": "Fresh before/after351-row canonical hashes match all three originals; no knowledge or migration changes."
+    },
+    "productionAuthenticationReadiness": {
+      "status": "BLOCKED",
+      "reason": "Auto-confirm is currently enabled; production SMTP/delivered verification/recovery and redirects are not accepted. Recovery UI is not implemented."
+    },
+    "overallProductionReleaseReadiness": {
+      "status": "BLOCKED",
+      "reason": "Production authentication gates, owner catalog/history verification and explicitly unverified environment acceptance remain. Nothing deployed."
+    }
+  },
+  "suites": [
+    {
+      "name": "All13 routes / shell / ownership / keyboard",
+      "evidence": "STAGE10_ROUTES_BROWSER.json",
+      "buildId": "1ZCdKxFs8aLHFPo54vxfN",
+      "counts": {
+        "PASS": 191,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 1,
+        "UNVERIFIED": 1
+      },
+      "executionScope": "final-build"
+    },
+    {
+      "name": "All13 routes / System resolution / five widths",
+      "evidence": "STAGE10_SYSTEM_BROWSER.json",
+      "buildId": "1ZCdKxFs8aLHFPo54vxfN",
+      "counts": {
+        "PASS": 131,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "final-build"
+    },
+    {
+      "name": "Ordinary axe and reduced-height aggregate",
+      "evidence": "STAGE10_AUDIT_AFTER.json",
+      "buildId": "1ZCdKxFs8aLHFPo54vxfN",
+      "counts": {
+        "PASS": 1,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "final-build"
+    },
+    {
+      "name": "Corrected semantic menus/language group",
+      "evidence": "STAGE10_SEMANTICS.json",
+      "buildId": "1ZCdKxFs8aLHFPo54vxfN",
+      "counts": {
+        "PASS": 6,
+        "FAIL": 0
+      },
+      "executionScope": "final-build"
+    },
+    {
+      "name": "Manual rendered contrast / overlays",
+      "evidence": "STAGE10_ACCESSIBILITY_REVIEW.json",
+      "buildId": "1ZCdKxFs8aLHFPo54vxfN",
+      "counts": {
+        "PASS": 2,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "final-build"
+    },
+    {
+      "name": "Markdown / two code blocks / readable tables",
+      "evidence": "STAGE10_MARKDOWN_BROWSER.json",
+      "buildId": "1ZCdKxFs8aLHFPo54vxfN",
+      "counts": {
+        "PASS": 42,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "final-build"
+    },
+    {
+      "name": "Reading position / Unicode / keyboard interactions",
+      "evidence": "STAGE10_INTERACTIONS.json",
+      "buildId": "1ZCdKxFs8aLHFPo54vxfN",
+      "counts": {
+        "PASS": 6,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "final-build"
+    },
+    {
+      "name": "Real persisted response Copy",
+      "evidence": "STAGE10_LIVE_COPY.json",
+      "buildId": "1ZCdKxFs8aLHFPo54vxfN",
+      "counts": {
+        "PASS": 1,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "final-build"
+    },
+    {
+      "name": "Public/Auth controls / four role logins",
+      "evidence": "STAGE10_PUBLIC_BROWSER.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 54,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0,
+        "UNVERIFIED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Public client-link / Back / System theme",
+      "evidence": "STAGE10_THEME_BROWSER.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 3,
+        "FAIL": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Student discovery/history/paging/error flows",
+      "evidence": "STAGE10_STUDENT_RESULTS.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 16,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 1,
+        "UNVERIFIED": 1
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Long history / confirmations",
+      "evidence": "STAGE10_HISTORY_LONG_RESULTS.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 11,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0,
+        "UNVERIFIED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Teacher live management / fixtures / ownership",
+      "evidence": "STAGE10_TEACHER_BROWSER.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 38,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0,
+        "UNVERIFIED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Teacher pending/error dialogs",
+      "evidence": "STAGE10_DIALOG_BROWSER.json",
+      "buildId": null,
+      "counts": {
+        "PASS": 4,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Long messaging / IME / recovery fixtures",
+      "evidence": "STAGE10_MESSAGING_FIXTURES.json",
+      "buildId": null,
+      "counts": {
+        "PASS": 18,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Actual Realtime / unread / reconnect / retry / isolation",
+      "evidence": "STAGE10_LIVE_MESSAGING.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 10,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 0,
+        "UNVERIFIED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Actual AI title / resume / cross-account isolation",
+      "evidence": "STAGE10_AI_RESUME_BROWSER.json",
+      "buildId": null,
+      "counts": {
+        "PASS": 7,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Pending / retry / intercepted registration429",
+      "evidence": "STAGE10_AI_PENDING_BROWSER.json",
+      "buildId": null,
+      "counts": {
+        "PASS": 5,
+        "FAIL": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Visible actual AI layout aggregate",
+      "evidence": "STAGE10_AI_LAYOUT_AFTER.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 1,
+        "FAIL": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Actual live factual languages / capability / follow-up",
+      "evidence": "STAGE10_LIVE_LANGUAGES.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 6,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Realtime lifecycle / bounded performance",
+      "evidence": "STAGE10_PERFORMANCE_AFTER.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 3,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "WebKit route matrix / cancellation classification",
+      "evidence": "STAGE10_WEBKIT_BOUNDARIES.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 55,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "UNVERIFIED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "WebKit normal desktop/mobile workflows",
+      "evidence": "STAGE10_WEBKIT_RUNTIME.json",
+      "buildId": "jLKieasLc-igiRsTLsfMC",
+      "counts": {
+        "PASS": 2,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Live provider representative cases",
+      "evidence": "STAGE10_PROVIDER_CASES.json",
+      "buildId": null,
+      "counts": {
+        "PASS": 11,
+        "FAIL": 0,
+        "BLOCKED": 0
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Authenticated API acceptance",
+      "evidence": "STAGE10_API_RESULTS.json",
+      "buildId": null,
+      "counts": {
+        "PASS": 30,
+        "FAIL": 0,
+        "BLOCKED": 0,
+        "SKIPPED": 4
+      },
+      "executionScope": "new Stage10 execution on previous build; protected implementation unchanged or provider/read-only review independent of UI build"
+    },
+    {
+      "name": "Actual repeated teacher handoff reuse",
+      "evidence": "STAGE10_HANDOFF_BROWSER.json",
+      "counts": {
+        "PASS": 1
+      },
+      "executionScope": "new Stage10 execution, unchanged handoff implementation"
+    }
+  ],
+  "regressions": {
+    "passed": 71,
+    "failed": 0,
+    "evidence": "logs/stage10/final-regressions.log"
+  },
+  "commands": {
+    "eslint": {
+      "exitCode": 0,
+      "log": "logs/stage10/final-eslint.log"
+    },
+    "typescript": {
+      "exitCode": 0,
+      "log": "logs/stage10/final-types.log"
+    },
+    "productionBuild": {
+      "exitCode": 0,
+      "command": "npm run build -- --webpack",
+      "log": "logs/stage10/final-build.log"
+    },
+    "dependencyAudit": {
+      "vulnerabilities": 0,
+      "log": "logs/stage10/audit.json"
+    },
+    "httpSmoke": {
+      "exitCode": 0,
+      "log": "logs/stage10/final-http.log"
+    }
+  },
+  "sourceApplicability": {
+    "reason": "Final third change only adds a named group role to existing preformatted code. Final-build route/System/axe/Markdown/interaction/copy/semantic checks rerun. Earlier Stage10 live API/provider/teacher/messaging results are not relabelled as final-build executions: their protected implementations remain byte-identical. No older-stage counts are added.",
+    "unchangedProtectedFiles": [
+      "src/proxy.ts",
+      "src/hooks/useMessagingInbox.ts",
+      "src/hooks/useTeacherSubjects.ts",
+      "src/hooks/useRealtimeMessages.ts",
+      "src/hooks/useShellData.ts",
+      "src/hooks/useUser.ts",
+      "src/hooks/useStudentHistory.ts",
+      "src/lib/gemini.ts",
+      "src/lib/auth/authorization.ts",
+      "src/lib/supabase/admin.ts",
+      "src/lib/supabase/client.ts",
+      "src/lib/supabase/server.ts",
+      "src/app/api/chat/route.ts",
+      "src/app/api/chat-sessions/route.ts",
+      "src/app/api/chat-sessions/[sessionId]/route.ts",
+      "supabase/.gitignore",
+      "supabase/config.toml",
+      "supabase/migrations/002_ai_chat_sessions_student_delete.sql",
+      "supabase/migrations/003_knowledge_base.sql",
+      "supabase/migrations/005_phase1_security_patch.sql",
+      "supabase/migrations/004_phase1_security.sql",
+      "supabase/migrations/001_initial_schema.sql",
+      "package.json",
+      "package-lock.json"
+    ],
+    "hashesMatchStart": true
+  },
+  "priorStageEntryGate": {
+    "status": "PASS_FOR_DEVELOPMENT_SCOPE",
+    "reviewInventory": "STAGE10_REVIEW_INVENTORY.json",
+    "resolvedStage9Findings": [
+      "Unsupported landing container label and closed-menu ID references corrected",
+      "Ordinary contrast incompletes reviewed with rendered colors/transparent-overlay checks",
+      "Code-block generic label additionally reproduced and corrected",
+      "All14 WebKit messages correlated with controlled document replacement and cancelled prefetches; raw failed diagnostic retained"
+    ],
+    "environmentalExceptionsNotPassed": [
+      "Firefox",
+      "Native browser zoom",
+      "Physical mobile/assistive hardware",
+      "Full WCAG certification"
+    ]
+  },
+  "responsive": {
+    "routes": 13,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "themes": [
+      "Light",
+      "Dark",
+      "System (both light/dark media resolution)"
+    ],
+    "routeMeasurements": 185,
+    "systemMeasurements": 130,
+    "reducedHeightMeasurements": 65,
+    "unintendedHorizontalOverflowPx": 0
+  },
+  "accessibility": {
+    "finalAxeScans": 57,
+    "violations": 0,
+    "ordinaryContrastIncompleteInstances": 46,
+    "ordinaryFollowup": "STAGE10_ACCESSIBILITY_REVIEW.json",
+    "markdownIncompleteInstances": 4,
+    "markdownManualRenderedPairs": 4,
+    "rawIncompleteResultsRetained": true,
+    "nativeZoom": "UNVERIFIED",
+    "physicalAssistiveTesting": "UNVERIFIED",
+    "fullWcagCertification": false
+  },
+  "performance": {
+    "evidence": "STAGE10_PERFORMANCE_AFTER.json",
+    "threadIdleSeconds": 32,
+    "clientRequests": 85,
+    "parsedTopicJoins": 12,
+    "duplicateActiveTopics": 0,
+    "postLogoutTableRequests": 0,
+    "clsSample": 0,
+    "memoryLeakAbsence": "UNVERIFIED; bounded metrics, no long soak or forced GC"
+  },
+  "database": {
+    "before": "STAGE10_KNOWLEDGE_BEFORE.json",
+    "after": "STAGE10_KNOWLEDGE_AFTER.json",
+    "records": 351,
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    },
+    "freshLiveCatalog": "UNVERIFIED_OWNER_RESULTS_PENDING",
+    "ownerScript": "STAGE10_DATABASE_READONLY_VERIFICATION.sql",
+    "original005Receipt": "UNVERIFIED; not marked successful, no history changes"
+  },
+  "fixtures": {
+    "evidence": "STAGE10_FIXTURE_INVENTORY.json",
+    "createdCounts": {
+      "subjects": 2,
+      "subject_info": 6,
+      "ai_chat_sessions": 4,
+      "ai_messages": 18,
+      "conversations": 1,
+      "direct_messages": 8
+    },
+    "retained": true,
+    "restrictedLedgersNotEnumerated": true
+  },
+  "screenshots": {
+    "images": 588,
+    "consistentBeforeAfterPairs": 52,
+    "historicalIntegrityChecks": 47,
+    "gallery": "screenshots/stage10/index.html"
+  },
+  "failedInitialDiagnostics": {
+    "rawWebKit": "STAGE10_WEBKIT_DIAGNOSTIC.json:54 PASS/1 FAIL, resolved by narrower explicit cancellation classification; not silently rewritten",
+    "studentHarness": "STAGE10_STUDENT_INITIAL_RESULTS.json and initial execution exit1; corrected query scope rerun16 PASS",
+    "languageHarness": "Initial execution exit1 due wrong Send message name/unhandled cancelled waiter; corrected Send question rerun6 PASS",
+    "historyMetadata": "Four output prefixes corrected with original capture hashes verified; original metadata retained",
+    "adminMetadata": "Known-fixture metadata denied under restricted server ACLs; no privileges expanded. Normal-role read-only inventory6/6 PASS."
+  },
+  "skipped": [
+    "Successful destructive live submissions",
+    "Real public signup/email delivery",
+    "Live daily100-request exhaustion",
+    "API-only browser-workflow skip retained; separate browser evidence supplies scope"
+  ],
+  "unverified": [
+    "Fresh owner-level catalog/RLS/history/sequence verification",
+    "Firefox runtime availability",
+    "Actual Safari/iOS/Android and physical mobile keyboard/safe-area behavior",
+    "Native browser-chrome zoom",
+    "Hardware screen readers/assistive devices and complete WCAG conformance",
+    "Broad native-speaker linguistic quality",
+    "Production SMTP/verification/recovery/redirect configuration and delivered email",
+    "Long-duration memory and production performance"
+  ],
+  "restrictions": {
+    "knowledgeIntegrationStarted": false,
+    "nextPhaseStarted": false,
+    "schemaMigrationsRlsAuthOrApiContractsModified": false,
+    "productionSettingsChanged": false,
+    "recordsDeleted": false,
+    "deployed": false,
+    "commitOrPush": false
+  },
+  "artifactSecurity": {
+    "evidence": "STAGE10_ARTIFACT_SECURITY.json",
+    "pass": true,
+    "filesScanned": 3634,
+    "filesContainingConfiguredPrivateValues": 0,
+    "sessionJwtPatterns": 0,
+    "method": "Configured private key/password values compared in memory; potential authenticated session JWT patterns counted without printing values. Includes source, tests, documentation, screenshots as raw bytes and private command/server logs. Pixel OCR and arbitrary unknown-secret detection are not claimed.",
+    "clientBundleEvidence": "STAGE10_CLIENT_BOUNDARY.json",
+    "privateConfigEvidence": "STAGE10_CONFIGURATION_BOUNDARY.json"
+  },
+  "clientBoundary": {
+    "pass": true,
+    "clientChunksScanned": 46,
+    "method": "Private server key and password values compared in memory; none printed"
+  },
+  "privateConfigurationBoundary": {
+    "privateFilesTracked": 0,
+    "privateFilesIgnored": 3,
+    "privateFileModes": [
+      {
+        "path": ".env.local",
+        "mode": "644"
+      },
+      {
+        "path": ".env.acceptance.local",
+        "mode": "600"
+      },
+      {
+        "path": ".env.acceptance-teachers.local.sql",
+        "mode": "600"
+      }
+    ],
+    "installedSupabaseSdk": "2.120.0",
+    "credentialsChanged": false,
+    "projectIdentityEvidence": "STAGE10_API_RESULTS.json: READ_ONLY_KEY_AND_PROJECT_IDENTITY",
+    "boundaryEvidence": "STAGE10_CLIENT_BOUNDARY.json"
+  }
+}

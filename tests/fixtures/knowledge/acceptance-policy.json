@@ -1,0 +1,24 @@
+{
+  "frozenAt": "2026-12-06T05:59:02.792591+00:00",
+  "heldoutEvaluated": false,
+  "heldoutSha256": "192953fa73cb684f7c4f6374bfb0578440a2920cc6316d7dfcca799e5353ffc7",
+  "developmentEvidence": "docs/KB2_EVALUATION_DEVELOPMENT.json",
+  "sourceSha256": {
+    "engine": "6ee790c89d277f69eae15c45376a3190833cee5256e3cb19759463e680d57381",
+    "normalize": "2968fa063173d465c6c5b4ced2d6591fd2df95676c3b6e0e21a8c3c093ac8cf8",
+    "repository": "93f9c40ce14b4827a4c50b97c3f02a902067c7b1c2231386f94c0d71e946dc81",
+    "types": "41c8d43c5787259f83fc5ed975c12a82347235e875dc714b4a88a2219a1af061"
+  },
+  "thresholds": {
+    "top1": 0.8,
+    "top3": 0.9,
+    "perLanguage": 0.75,
+    "unsupported": 0.9,
+    "ambiguity": 0.9,
+    "collision": 0.9,
+    "determinism": 1.0
+  },
+  "rationale": "Development top1=227/230, top3=230/230, unsupported=20/20, collision=12/12. Lower heldout floors allow independent phrasing but require explicit failure reports. Security/data invariants zero tolerance. No tuning or threshold lowering after heldout evaluation.",
+  "independenceLimit": "Mechanically separated and hashed before first evaluation; same AI authored code/labels. Not an external human blind holdout; all native-language quality remains unverified.",
+  "preEvaluationCorrection": "Two typo-case requested-language labels corrected before any heldout evaluation; questions/expected IDs/status unchanged."
+}

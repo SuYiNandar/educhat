@@ -1,0 +1,39 @@
+{
+  "frozenAt": "2026-12-06T07:59:25.769073+00:00",
+  "thresholds": {
+    "top1": 0.8,
+    "top3": 0.9,
+    "perLanguage": 0.75,
+    "unsupported": 0.9,
+    "ambiguity": 0.9,
+    "collision": 0.9,
+    "determinism": 1.0
+  },
+  "sourceSha256": {
+    "engine": "6ee790c89d277f69eae15c45376a3190833cee5256e3cb19759463e680d57381",
+    "normalize": "2968fa063173d465c6c5b4ced2d6591fd2df95676c3b6e0e21a8c3c093ac8cf8",
+    "repository": "93f9c40ce14b4827a4c50b97c3f02a902067c7b1c2231386f94c0d71e946dc81",
+    "types": "41c8d43c5787259f83fc5ed975c12a82347235e875dc714b4a88a2219a1af061",
+    "eligibility": "32dea94a71bbda5c94afcc6950ec8740663759ecc945feb2579ce1cadc9c3e80"
+  },
+  "fixtureSha256": {
+    "evaluation": "43d731f8d0a5a748a515e845cc8d7763dd72d94b60b9cff166cfaa6dd891f2a5",
+    "compatibility": "975cfeb20f0869556233d2defddb540c2f886ec4889c62a526e952521a205af0"
+  },
+  "additionalRequirements": [
+    "all 18 original ambiguities preserved",
+    "original candidate ranking byte-equivalent per query",
+    "same positive/negative denominators for ranking and decisions"
+  ],
+  "independenceLimit": "Fresh questions authored before development evaluation and never run during tuning; same AI author, no independent human/native review. New fresh questions separate from 204-case original compatibility regression.",
+  "singleFinalAttempt": true,
+  "eligibilityPolicy": {
+    "minimumCoverage": 0.6,
+    "unknownTokenWeight": 1,
+    "knownTokenWeight": "1+ln((N+1)/(df+1))",
+    "ambiguous": "unchanged clarification, not permission to answer",
+    "specificCalendar": "undated candidate cannot answer specific date/today/tomorrow/yesterday",
+    "unsupportedAttributes": "cost request needs monetary evidence; insurance request needs explicit source evidence",
+    "ranking": "original engine unchanged; no filtering/reordering"
+  }
+}

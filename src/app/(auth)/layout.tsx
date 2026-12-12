@@ -1,18 +1,3 @@
-export default function AuthLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="min-h-dvh min-h-[100dvh] flex items-center justify-center bg-gradient-to-br from-indigo-50 via-white to-cyan-50 p-4 sm:p-6">
-      <div className="w-full max-w-md pb-[max(0px,env(safe-area-inset-bottom))]">
-        <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-14 h-14 bg-primary rounded-2xl mb-4 shadow-lg shadow-primary/20">
-            <svg className="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-            </svg>
-          </div>
-          <h1 className="text-2xl font-bold text-text">EduChat</h1>
-          <p className="text-text-light mt-1">AI-powered educational assistant</p>
-        </div>
-        {children}
-      </div>
-    </div>
-  )
-}
+import PublicTheme from '@/components/public/PublicTheme'
+import ShellIcon from '@/components/dashboard/ShellIcon'
+export default function AuthLayout({children}:{children:React.ReactNode}){return <PublicTheme auth><div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-4 py-10 sm:px-6 sm:py-16 lg:grid-cols-2"><aside className="hidden max-w-md lg:block"><p className="text-sm font-medium text-primary">Your academic workspace</p><p className="mt-4 text-4xl font-semibold leading-tight tracking-tight">Less searching.<br/>More understanding.</p><p className="mt-5 text-base leading-relaxed text-text-light">Keep subject questions, saved AI conversations and direct teacher support together.</p><ul className="mt-8 space-y-5 text-sm">{[['subjects','Choose an available subject'],['chat','Ask using teacher-provided information'],['inbox','Contact your teacher for clarification']].map(([icon,text])=><li key={text} className="flex items-center gap-3"><span className="text-primary"><ShellIcon name={icon as 'subjects'|'chat'|'inbox'}/></span>{text}</li>)}</ul><p className="mt-8 text-xs leading-relaxed text-text-light">AI information may be incomplete. Teacher messaging is available within each subject&apos;s existing workflow.</p></aside><div className="mx-auto w-full min-w-0 max-w-md">{children}</div></div></PublicTheme>}

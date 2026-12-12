@@ -1,0 +1,5059 @@
+{
+  "ownerCapturedAt": "2026-12-05T15:57:07.283074+00:00",
+  "source": "KB1_OWNER_CATALOG_RESULT.txt",
+  "rawRowsRead": 860,
+  "scopeTables": [
+    "ai_chat_requests",
+    "ai_chat_sessions",
+    "ai_messages",
+    "ai_usage_events",
+    "categories",
+    "keywords",
+    "knowledge_entries"
+  ],
+  "checks": [
+    {
+      "name": "table:ai_chat_requests",
+      "status": "PASS",
+      "actual": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      },
+      "expected": null
+    },
+    {
+      "name": "table:ai_chat_sessions",
+      "status": "PASS",
+      "actual": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      },
+      "expected": null
+    },
+    {
+      "name": "table:ai_messages",
+      "status": "PASS",
+      "actual": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      },
+      "expected": null
+    },
+    {
+      "name": "table:ai_usage_events",
+      "status": "PASS",
+      "actual": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      },
+      "expected": null
+    },
+    {
+      "name": "table:categories",
+      "status": "PASS",
+      "actual": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      },
+      "expected": null
+    },
+    {
+      "name": "table:keywords",
+      "status": "PASS",
+      "actual": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      },
+      "expected": null
+    },
+    {
+      "name": "table:knowledge_entries",
+      "status": "PASS",
+      "actual": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      },
+      "expected": null
+    },
+    {
+      "name": "column:ai_chat_requests.attempt_id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 6
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_requests.created_at",
+      "status": "PASS",
+      "actual": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 8
+      },
+      "expected": {
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "identity": "",
+        "default": "now()"
+      }
+    },
+    {
+      "name": "column:ai_chat_requests.message",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 4
+      },
+      "expected": {
+        "type": "text",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_requests.request_id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 1
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_requests.response",
+      "status": "PASS",
+      "actual": {
+        "type": "jsonb",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 9
+      },
+      "expected": {
+        "type": "jsonb",
+        "not_null": false,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_requests.session_id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_requests.started_at",
+      "status": "PASS",
+      "actual": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 7
+      },
+      "expected": {
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "identity": "",
+        "default": "now()"
+      }
+    },
+    {
+      "name": "column:ai_chat_requests.status",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 5
+      },
+      "expected": {
+        "type": "text",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_requests.student_id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_sessions.created_at",
+      "status": "PASS",
+      "actual": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 5
+      },
+      "expected": {
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "identity": "",
+        "default": "now()"
+      }
+    },
+    {
+      "name": "column:ai_chat_sessions.id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "not_null": true,
+        "position": 1
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": "gen_random_uuid()"
+      }
+    },
+    {
+      "name": "column:ai_chat_sessions.student_id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_sessions.subject_id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_chat_sessions.title",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": "'New Chat'::text",
+        "identity": "",
+        "not_null": false,
+        "position": 4
+      },
+      "expected": {
+        "type": "text",
+        "not_null": false,
+        "identity": "",
+        "default": "'New Chat'::text"
+      }
+    },
+    {
+      "name": "column:ai_chat_sessions.updated_at",
+      "status": "PASS",
+      "actual": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 6
+      },
+      "expected": {
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "identity": "",
+        "default": "now()"
+      }
+    },
+    {
+      "name": "column:ai_messages.content",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 4
+      },
+      "expected": {
+        "type": "text",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_messages.created_at",
+      "status": "PASS",
+      "actual": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 6
+      },
+      "expected": {
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "identity": "",
+        "default": "now()"
+      }
+    },
+    {
+      "name": "column:ai_messages.id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "not_null": true,
+        "position": 1
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": "gen_random_uuid()"
+      }
+    },
+    {
+      "name": "column:ai_messages.needs_teacher",
+      "status": "PASS",
+      "actual": {
+        "type": "boolean",
+        "default": "false",
+        "identity": "",
+        "not_null": false,
+        "position": 5
+      },
+      "expected": {
+        "type": "boolean",
+        "not_null": false,
+        "identity": "",
+        "default": "false"
+      }
+    },
+    {
+      "name": "column:ai_messages.role",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3
+      },
+      "expected": {
+        "type": "text",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_messages.session_id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:ai_usage_events.created_at",
+      "status": "PASS",
+      "actual": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 2
+      },
+      "expected": {
+        "type": "timestamp with time zone",
+        "not_null": true,
+        "identity": "",
+        "default": "now()"
+      }
+    },
+    {
+      "name": "column:ai_usage_events.student_id",
+      "status": "PASS",
+      "actual": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 1
+      },
+      "expected": {
+        "type": "uuid",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:categories.category_id",
+      "status": "PASS",
+      "actual": {
+        "type": "integer",
+        "default": null,
+        "identity": "d",
+        "not_null": true,
+        "position": 1
+      },
+      "expected": {
+        "type": "integer",
+        "not_null": true,
+        "identity": "d",
+        "default": null
+      }
+    },
+    {
+      "name": "column:categories.category_name",
+      "status": "PASS",
+      "actual": {
+        "type": "character varying(100)",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2
+      },
+      "expected": {
+        "type": "character varying(100)",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:categories.description",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 3
+      },
+      "expected": {
+        "type": "text",
+        "not_null": false,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:keywords.entry_id",
+      "status": "PASS",
+      "actual": {
+        "type": "integer",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2
+      },
+      "expected": {
+        "type": "integer",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:keywords.keyword_id",
+      "status": "PASS",
+      "actual": {
+        "type": "integer",
+        "default": null,
+        "identity": "d",
+        "not_null": true,
+        "position": 1
+      },
+      "expected": {
+        "type": "integer",
+        "not_null": true,
+        "identity": "d",
+        "default": null
+      }
+    },
+    {
+      "name": "column:keywords.keyword_text",
+      "status": "PASS",
+      "actual": {
+        "type": "character varying(255)",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3
+      },
+      "expected": {
+        "type": "character varying(255)",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:keywords.language_code",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 4
+      },
+      "expected": {
+        "type": "text",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:knowledge_entries.answer_en",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 4
+      },
+      "expected": {
+        "type": "text",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:knowledge_entries.answer_mm",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 6
+      },
+      "expected": {
+        "type": "text",
+        "not_null": false,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:knowledge_entries.answer_th",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 5
+      },
+      "expected": {
+        "type": "text",
+        "not_null": false,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:knowledge_entries.category_id",
+      "status": "PASS",
+      "actual": {
+        "type": "integer",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2
+      },
+      "expected": {
+        "type": "integer",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:knowledge_entries.entry_id",
+      "status": "PASS",
+      "actual": {
+        "type": "integer",
+        "default": null,
+        "identity": "d",
+        "not_null": true,
+        "position": 1
+      },
+      "expected": {
+        "type": "integer",
+        "not_null": true,
+        "identity": "d",
+        "default": null
+      }
+    },
+    {
+      "name": "column:knowledge_entries.related_office",
+      "status": "PASS",
+      "actual": {
+        "type": "character varying(150)",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 7
+      },
+      "expected": {
+        "type": "character varying(150)",
+        "not_null": false,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "column:knowledge_entries.status",
+      "status": "PASS",
+      "actual": {
+        "type": "text",
+        "default": "'active'::text",
+        "identity": "",
+        "not_null": false,
+        "position": 8
+      },
+      "expected": {
+        "type": "text",
+        "not_null": false,
+        "identity": "",
+        "default": "'active'::text"
+      }
+    },
+    {
+      "name": "column:knowledge_entries.title",
+      "status": "PASS",
+      "actual": {
+        "type": "character varying(150)",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3
+      },
+      "expected": {
+        "type": "character varying(150)",
+        "not_null": true,
+        "identity": "",
+        "default": null
+      }
+    },
+    {
+      "name": "constraint:ai_chat_requests.ai_chat_requests_message_check",
+      "status": "PASS",
+      "actual": "CHECK ((((length(message) >= 1) AND (length(message) <= 4000)) AND (message ~ '[^[:space:]]'::text)))",
+      "expected": "CHECK ((((length(message) >= 1) AND (length(message) <= 4000)) AND (message ~ '[^[:space:]]'::text)))"
+    },
+    {
+      "name": "constraint:ai_chat_requests.ai_chat_requests_pkey",
+      "status": "PASS",
+      "actual": "PRIMARY KEY (request_id)",
+      "expected": "PRIMARY KEY (request_id)"
+    },
+    {
+      "name": "constraint:ai_chat_requests.ai_chat_requests_session_id_fkey",
+      "status": "PASS",
+      "actual": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE",
+      "expected": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "constraint:ai_chat_requests.ai_chat_requests_status_check",
+      "status": "PASS",
+      "actual": "CHECK ((status = ANY (ARRAY['pending'::text, 'complete'::text, 'failed'::text])))",
+      "expected": "CHECK ((status = ANY (ARRAY['pending'::text, 'complete'::text, 'failed'::text])))"
+    },
+    {
+      "name": "constraint:ai_chat_requests.ai_chat_requests_student_id_fkey",
+      "status": "PASS",
+      "actual": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE",
+      "expected": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "constraint:ai_chat_sessions.ai_chat_sessions_pkey",
+      "status": "PASS",
+      "actual": "PRIMARY KEY (id)",
+      "expected": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "constraint:ai_chat_sessions.ai_chat_sessions_student_id_fkey",
+      "status": "PASS",
+      "actual": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE",
+      "expected": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "constraint:ai_chat_sessions.ai_chat_sessions_subject_id_fkey",
+      "status": "PASS",
+      "actual": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE",
+      "expected": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "constraint:ai_messages.ai_messages_pkey",
+      "status": "PASS",
+      "actual": "PRIMARY KEY (id)",
+      "expected": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "constraint:ai_messages.ai_messages_role_check",
+      "status": "PASS",
+      "actual": "CHECK ((role = ANY (ARRAY['user'::text, 'assistant'::text])))",
+      "expected": "CHECK ((role = ANY (ARRAY['user'::text, 'assistant'::text])))"
+    },
+    {
+      "name": "constraint:ai_messages.ai_messages_session_id_fkey",
+      "status": "PASS",
+      "actual": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE",
+      "expected": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "constraint:ai_usage_events.ai_usage_events_student_id_fkey",
+      "status": "PASS",
+      "actual": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE",
+      "expected": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "constraint:categories.categories_category_name_key",
+      "status": "PASS",
+      "actual": "UNIQUE (category_name)",
+      "expected": "UNIQUE (category_name)"
+    },
+    {
+      "name": "constraint:categories.categories_pkey",
+      "status": "PASS",
+      "actual": "PRIMARY KEY (category_id)",
+      "expected": "PRIMARY KEY (category_id)"
+    },
+    {
+      "name": "constraint:keywords.keywords_entry_id_fkey",
+      "status": "PASS",
+      "actual": "FOREIGN KEY (entry_id) REFERENCES knowledge_entries(entry_id)",
+      "expected": "FOREIGN KEY (entry_id) REFERENCES knowledge_entries(entry_id)"
+    },
+    {
+      "name": "constraint:keywords.keywords_language_code_check",
+      "status": "PASS",
+      "actual": "CHECK ((language_code = ANY (ARRAY['en'::text, 'th'::text, 'mm'::text])))",
+      "expected": "CHECK ((language_code = ANY (ARRAY['en'::text, 'th'::text, 'mm'::text])))"
+    },
+    {
+      "name": "constraint:keywords.keywords_pkey",
+      "status": "PASS",
+      "actual": "PRIMARY KEY (keyword_id)",
+      "expected": "PRIMARY KEY (keyword_id)"
+    },
+    {
+      "name": "constraint:knowledge_entries.knowledge_entries_category_id_fkey",
+      "status": "PASS",
+      "actual": "FOREIGN KEY (category_id) REFERENCES categories(category_id)",
+      "expected": "FOREIGN KEY (category_id) REFERENCES categories(category_id)"
+    },
+    {
+      "name": "constraint:knowledge_entries.knowledge_entries_pkey",
+      "status": "PASS",
+      "actual": "PRIMARY KEY (entry_id)",
+      "expected": "PRIMARY KEY (entry_id)"
+    },
+    {
+      "name": "constraint:knowledge_entries.knowledge_entries_status_check",
+      "status": "PASS",
+      "actual": "CHECK ((status = ANY (ARRAY['active'::text, 'inactive'::text])))",
+      "expected": "CHECK ((status = ANY (ARRAY['active'::text, 'inactive'::text])))"
+    },
+    {
+      "name": "index:ai_chat_requests.ai_chat_requests_pkey",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:ai_chat_requests.ai_requests_usage",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:ai_chat_sessions.ai_chat_sessions_pkey",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:ai_chat_sessions.idx_ai_sessions_student",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:ai_chat_sessions.idx_ai_sessions_subject",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:ai_messages.ai_messages_pkey",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:ai_messages.idx_ai_messages_session",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:ai_usage_events.ai_usage_budget",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:categories.categories_category_name_key",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:categories.categories_pkey",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:keywords.idx_keywords_entry",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:keywords.keywords_pkey",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:knowledge_entries.idx_knowledge_category",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "index:knowledge_entries.knowledge_entries_pkey",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "policy:ai_chat_sessions.session_create",
+      "status": "PASS",
+      "actual": {
+        "cmd": "INSERT",
+        "qual": null,
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_chat_sessions",
+        "permissive": "PERMISSIVE",
+        "policyname": "session_create",
+        "schemaname": "public",
+        "with_check": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))"
+      },
+      "expected": {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))"
+      }
+    },
+    {
+      "name": "policy:ai_chat_sessions.session_delete",
+      "status": "PASS",
+      "actual": {
+        "cmd": "DELETE",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_chat_sessions",
+        "permissive": "PERMISSIVE",
+        "policyname": "session_delete",
+        "schemaname": "public",
+        "with_check": null
+      },
+      "expected": {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_delete",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "DELETE",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "with_check": null
+      }
+    },
+    {
+      "name": "policy:ai_chat_sessions.session_read",
+      "status": "PASS",
+      "actual": {
+        "cmd": "SELECT",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_chat_sessions",
+        "permissive": "PERMISSIVE",
+        "policyname": "session_read",
+        "schemaname": "public",
+        "with_check": null
+      },
+      "expected": {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "with_check": null
+      }
+    },
+    {
+      "name": "policy:ai_messages.ai_read",
+      "status": "PASS",
+      "actual": {
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\\n   FROM ai_chat_sessions s\\n  WHERE ((s.id = ai_messages.session_id) AND (s.student_id = ( SELECT auth.uid() AS uid)))))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_messages",
+        "permissive": "PERMISSIVE",
+        "policyname": "ai_read",
+        "schemaname": "public",
+        "with_check": null
+      },
+      "expected": {
+        "tablename": "ai_messages",
+        "policyname": "ai_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\n   FROM ai_chat_sessions s\n  WHERE ((s.id = ai_messages.session_id) AND (s.student_id = ( SELECT auth.uid() AS uid)))))",
+        "with_check": null
+      }
+    },
+    {
+      "name": "policy:categories.Authenticated users can read categories",
+      "status": "PASS",
+      "actual": {
+        "cmd": "SELECT",
+        "qual": "true",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "categories",
+        "permissive": "PERMISSIVE",
+        "policyname": "Authenticated users can read categories",
+        "schemaname": "public",
+        "with_check": null
+      },
+      "expected": {
+        "tablename": "categories",
+        "policyname": "Authenticated users can read categories",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      }
+    },
+    {
+      "name": "policy:keywords.Authenticated users can read keywords",
+      "status": "PASS",
+      "actual": {
+        "cmd": "SELECT",
+        "qual": "true",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "keywords",
+        "permissive": "PERMISSIVE",
+        "policyname": "Authenticated users can read keywords",
+        "schemaname": "public",
+        "with_check": null
+      },
+      "expected": {
+        "tablename": "keywords",
+        "policyname": "Authenticated users can read keywords",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      }
+    },
+    {
+      "name": "policy:knowledge_entries.Authenticated users can read knowledge_entries",
+      "status": "PASS",
+      "actual": {
+        "cmd": "SELECT",
+        "qual": "true",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "knowledge_entries",
+        "permissive": "PERMISSIVE",
+        "policyname": "Authenticated users can read knowledge_entries",
+        "schemaname": "public",
+        "with_check": null
+      },
+      "expected": {
+        "tablename": "knowledge_entries",
+        "policyname": "Authenticated users can read knowledge_entries",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      }
+    },
+    {
+      "name": "table_acl:ai_chat_requests:anon:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:anon:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:anon:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:anon:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:authenticated:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:authenticated:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:authenticated:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:authenticated:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:service_role:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:service_role:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:service_role:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:service_role:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_requests:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:anon:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:anon:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:anon:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:anon:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:authenticated:DELETE",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:authenticated:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:authenticated:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:authenticated:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:service_role:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:service_role:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:service_role:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:service_role:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_chat_sessions:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:anon:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:anon:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:anon:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:anon:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:authenticated:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:authenticated:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:ai_messages:authenticated:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:authenticated:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:service_role:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:service_role:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:service_role:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:service_role:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_messages:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:anon:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:anon:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:anon:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:anon:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:authenticated:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:authenticated:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:authenticated:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:authenticated:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:service_role:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:service_role:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:service_role:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:service_role:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:ai_usage_events:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:anon:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:anon:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:anon:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:anon:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:authenticated:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:authenticated:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:categories:authenticated:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:authenticated:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:service_role:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:service_role:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:categories:service_role:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:service_role:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:categories:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:anon:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:anon:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:anon:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:anon:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:authenticated:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:authenticated:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:keywords:authenticated:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:authenticated:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:service_role:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:service_role:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:keywords:service_role:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:service_role:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:keywords:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:anon:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:anon:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:anon:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:anon:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:authenticated:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:authenticated:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:knowledge_entries:authenticated:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:authenticated:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:service_role:DELETE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:service_role:MAINTAIN",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "table_acl:knowledge_entries:service_role:TRIGGER",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:service_role:TRUNCATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "table_acl:knowledge_entries:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_requests.attempt_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.created_at:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.message:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_requests.request_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.response:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.session_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.started_at:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_requests.status:service_role:UPDATE",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_requests.student_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.created_at:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.student_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.subject_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:authenticated:INSERT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.title:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_chat_sessions.updated_at:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_messages.content:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.content:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.created_at:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_messages.id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.needs_teacher:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_messages.role:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.role:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_messages.session_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.created_at:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:ai_usage_events.student_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:categories.category_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:categories.category_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:categories.category_name:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.category_name:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:categories.category_name:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:categories.description:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:categories.description:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:categories.description:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:keywords.entry_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.entry_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:keywords.entry_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:keywords.keyword_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:keywords.keyword_text:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:keywords.language_code:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:keywords.language_code:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:keywords.language_code:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_en:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_mm:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.answer_th:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.category_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.entry_id:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.related_office:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.status:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:anon:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:anon:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:anon:SELECT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:anon:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:authenticated:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:authenticated:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:authenticated:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:authenticated:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:service_role:INSERT",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:service_role:REFERENCES",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:service_role:SELECT",
+      "status": "PASS",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "column_acl:knowledge_entries.title:service_role:UPDATE",
+      "status": "PASS",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "function:can_view_profile(uuid)",
+      "status": "PASS",
+      "actual": {
+        "acl": "{postgres=X/postgres,authenticated=X/postgres}",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "anon_execute": false,
+        "definition_md5": "f0f055d71006820fa7c4e267429d1163",
+        "service_execute": false,
+        "security_definer": true,
+        "authenticated_execute": true
+      },
+      "expected": "f0f055d71006820fa7c4e267429d1163"
+    },
+    {
+      "name": "function:claim_ai_request(uuid,uuid,text,uuid)",
+      "status": "PASS",
+      "actual": {
+        "acl": "{postgres=X/postgres,authenticated=X/postgres}",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "anon_execute": false,
+        "definition_md5": "2c82cd345f0bfe01d72b2dab09cba874",
+        "service_execute": false,
+        "security_definer": true,
+        "authenticated_execute": true
+      },
+      "expected": "2c82cd345f0bfe01d72b2dab09cba874"
+    },
+    {
+      "name": "function:current_app_role()",
+      "status": "PASS",
+      "actual": {
+        "acl": "{postgres=X/postgres,authenticated=X/postgres}",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "anon_execute": false,
+        "definition_md5": "388f6c32e4d42e825701390ff590e198",
+        "service_execute": false,
+        "security_definer": true,
+        "authenticated_execute": true
+      },
+      "expected": "388f6c32e4d42e825701390ff590e198"
+    },
+    {
+      "name": "function:finish_ai_request(uuid,uuid,text,boolean)",
+      "status": "PASS",
+      "actual": {
+        "acl": "{postgres=X/postgres,service_role=X/postgres}",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "anon_execute": false,
+        "definition_md5": "7bcd528da21fd1471e8800ac18b73cec",
+        "service_execute": true,
+        "security_definer": true,
+        "authenticated_execute": false
+      },
+      "expected": "7bcd528da21fd1471e8800ac18b73cec"
+    },
+    {
+      "name": "completeness:KB1_02_COLUMNS",
+      "status": "PASS",
+      "actual": 38,
+      "expected": 38
+    },
+    {
+      "name": "completeness:KB1_03_CONSTRAINTS",
+      "status": "PASS",
+      "actual": 20,
+      "expected": 20
+    },
+    {
+      "name": "completeness:KB1_04_INDEXES",
+      "status": "PASS",
+      "actual": 14,
+      "expected": 14
+    },
+    {
+      "name": "completeness:KB1_05_POLICIES",
+      "status": "PASS",
+      "actual": 7,
+      "expected": 7
+    },
+    {
+      "name": "completeness:KB1_06_EFFECTIVE_TABLE_ACL",
+      "status": "PASS",
+      "actual": 168,
+      "expected": 168
+    },
+    {
+      "name": "completeness:KB1_08_COLUMN_ACL",
+      "status": "PASS",
+      "actual": 456,
+      "expected": 456
+    },
+    {
+      "name": "completeness:KB1_10_FUNCTIONS",
+      "status": "PASS",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "name": "scoped_user_triggers",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "sequence_state:categories",
+      "status": "PASS",
+      "actual": {
+        "cache": 1,
+        "sequence": "public.categories_category_id_seq",
+        "increment": 1,
+        "last_value": 8
+      },
+      "expected": null
+    },
+    {
+      "name": "sequence_state:keywords",
+      "status": "PASS",
+      "actual": {
+        "cache": 1,
+        "sequence": "public.keywords_keyword_id_seq",
+        "increment": 1,
+        "last_value": 303
+      },
+      "expected": null
+    },
+    {
+      "name": "sequence_state:knowledge_entries",
+      "status": "PASS",
+      "actual": {
+        "cache": 1,
+        "sequence": "public.knowledge_entries_entry_id_seq",
+        "increment": 1,
+        "last_value": 40
+      },
+      "expected": null
+    },
+    {
+      "name": "owner_hash:categories",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "owner_hash:keywords",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "owner_hash:knowledge_entries",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    }
+  ],
+  "counts": {
+    "PASS": 728,
+    "FAIL": 0
+  },
+  "migrationHistory": {
+    "historyRelation": null,
+    "absenceConfirmed": true,
+    "appliedMigrationVersions": "UNVERIFIED",
+    "original005Receipt": "UNVERIFIED"
+  },
+  "limits": [
+    "Seven public tables and four named routines only; auth.users and direct-message triggers were not selected.",
+    "Current sequence last values are verified; sequence ACLs and schema USAGE/role flags were not selected.",
+    "Default ACLs contain dangerous grants to future objects; no automatic change authorized.",
+    "Four function config fragments had Markdown transport over-escaping. Original raw evidence preserved; minimal config-only normalization logged; exact full-definition hashes match the repository reference."
+  ]
+}

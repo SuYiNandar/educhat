@@ -1,0 +1,2462 @@
+{
+  "source": "docs/live-patch-preflight-result.txt",
+  "sourceSha256": "9326b00c7bda65dde36f12750ca4d39b136f6bab3a7564ff49627314d44b89b5",
+  "provenance": "Actual owner preflight captured2026-12-02T17:01:45.739643+00:00, BEFORE migration005 security correction; historical only, not fresh effective ACL confirmation.",
+  "rows": [
+    {
+      "section": "00_CONTEXT",
+      "object": "database",
+      "status": "INFO",
+      "details": {
+        "user": "postgres",
+        "warning": "Share function definitions only after checking for credentials; no raw user/message content is selected",
+        "database": "postgres",
+        "captured_at": "2026-12-02T17:01:45.739643+00:00",
+        "server_version": "17.12"
+      }
+    },
+    {
+      "section": "01_TABLES",
+      "object": "ai_chat_requests",
+      "status": "REVIEW",
+      "details": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      }
+    },
+    {
+      "section": "01_TABLES",
+      "object": "ai_chat_sessions",
+      "status": "REVIEW",
+      "details": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      }
+    },
+    {
+      "section": "01_TABLES",
+      "object": "ai_messages",
+      "status": "REVIEW",
+      "details": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      }
+    },
+    {
+      "section": "01_TABLES",
+      "object": "ai_usage_events",
+      "status": "REVIEW",
+      "details": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      }
+    },
+    {
+      "section": "01_TABLES",
+      "object": "categories",
+      "status": "REVIEW",
+      "details": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      }
+    },
+    {
+      "section": "01_TABLES",
+      "object": "keywords",
+      "status": "REVIEW",
+      "details": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      }
+    },
+    {
+      "section": "01_TABLES",
+      "object": "knowledge_entries",
+      "status": "REVIEW",
+      "details": {
+        "rls": true,
+        "kind": "r",
+        "owner": "postgres",
+        "force_rls": false
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.attempt_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 6,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.created_at",
+      "status": "REVIEW",
+      "details": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 8,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.message",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 4,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.request_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 1,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.response",
+      "status": "REVIEW",
+      "details": {
+        "type": "jsonb",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 9,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.session_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.started_at",
+      "status": "REVIEW",
+      "details": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 7,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.status",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 5,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_requests.student_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_sessions.created_at",
+      "status": "REVIEW",
+      "details": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 5,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_sessions.id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "not_null": true,
+        "position": 1,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_sessions.student_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_sessions.subject_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_sessions.title",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": "'New Chat'::text",
+        "identity": "",
+        "not_null": false,
+        "position": 4,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_chat_sessions.updated_at",
+      "status": "REVIEW",
+      "details": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 6,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_messages.content",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 4,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_messages.created_at",
+      "status": "REVIEW",
+      "details": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 6,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_messages.id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": "gen_random_uuid()",
+        "identity": "",
+        "not_null": true,
+        "position": 1,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_messages.needs_teacher",
+      "status": "REVIEW",
+      "details": {
+        "type": "boolean",
+        "default": "false",
+        "identity": "",
+        "not_null": false,
+        "position": 5,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_messages.role",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_messages.session_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_usage_events.created_at",
+      "status": "REVIEW",
+      "details": {
+        "type": "timestamp with time zone",
+        "default": "now()",
+        "identity": "",
+        "not_null": true,
+        "position": 2,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "ai_usage_events.student_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "uuid",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 1,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "categories.category_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "integer",
+        "default": null,
+        "identity": "d",
+        "not_null": true,
+        "position": 1,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "categories.category_name",
+      "status": "REVIEW",
+      "details": {
+        "type": "character varying(100)",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "categories.description",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 3,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "keywords.entry_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "integer",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "keywords.keyword_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "integer",
+        "default": null,
+        "identity": "d",
+        "not_null": true,
+        "position": 1,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "keywords.keyword_text",
+      "status": "REVIEW",
+      "details": {
+        "type": "character varying(255)",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "keywords.language_code",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 4,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "knowledge_entries.answer_en",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 4,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "knowledge_entries.answer_mm",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 6,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "knowledge_entries.answer_th",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 5,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "knowledge_entries.category_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "integer",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 2,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "knowledge_entries.entry_id",
+      "status": "REVIEW",
+      "details": {
+        "type": "integer",
+        "default": null,
+        "identity": "d",
+        "not_null": true,
+        "position": 1,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "knowledge_entries.related_office",
+      "status": "REVIEW",
+      "details": {
+        "type": "character varying(150)",
+        "default": null,
+        "identity": "",
+        "not_null": false,
+        "position": 7,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "knowledge_entries.status",
+      "status": "REVIEW",
+      "details": {
+        "type": "text",
+        "default": "'active'::text",
+        "identity": "",
+        "not_null": false,
+        "position": 8,
+        "generated": ""
+      }
+    },
+    {
+      "section": "02_COLUMNS",
+      "object": "knowledge_entries.title",
+      "status": "REVIEW",
+      "details": {
+        "type": "character varying(150)",
+        "default": null,
+        "identity": "",
+        "not_null": true,
+        "position": 3,
+        "generated": ""
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_requests:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_chat_sessions:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_messages:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "ai_usage_events:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "categories:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "keywords:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:anon",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:authenticated",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "DELETE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "INSERT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "SELECT"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:postgres",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "UPDATE"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "MAINTAIN"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "REFERENCES"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRIGGER"
+      }
+    },
+    {
+      "section": "04_TABLE_ACL",
+      "object": "knowledge_entries:service_role",
+      "status": "REVIEW",
+      "details": {
+        "grantor": "postgres",
+        "grantable": false,
+        "privilege": "TRUNCATE"
+      }
+    },
+    {
+      "section": "07_POLICIES",
+      "object": "ai_chat_sessions.session_create",
+      "status": "REVIEW",
+      "details": {
+        "cmd": "INSERT",
+        "qual": null,
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_chat_sessions",
+        "permissive": "PERMISSIVE",
+        "policyname": "session_create",
+        "schemaname": "public",
+        "with_check": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))"
+      }
+    },
+    {
+      "section": "07_POLICIES",
+      "object": "ai_chat_sessions.session_delete",
+      "status": "REVIEW",
+      "details": {
+        "cmd": "DELETE",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_chat_sessions",
+        "permissive": "PERMISSIVE",
+        "policyname": "session_delete",
+        "schemaname": "public",
+        "with_check": null
+      }
+    },
+    {
+      "section": "07_POLICIES",
+      "object": "ai_chat_sessions.session_read",
+      "status": "REVIEW",
+      "details": {
+        "cmd": "SELECT",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_chat_sessions",
+        "permissive": "PERMISSIVE",
+        "policyname": "session_read",
+        "schemaname": "public",
+        "with_check": null
+      }
+    },
+    {
+      "section": "07_POLICIES",
+      "object": "ai_messages.ai_read",
+      "status": "REVIEW",
+      "details": {
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\\n   FROM ai_chat_sessions s\\n  WHERE ((s.id = ai_messages.session_id) AND (s.student_id = ( SELECT auth.uid() AS uid)))))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "ai_messages",
+        "permissive": "PERMISSIVE",
+        "policyname": "ai_read",
+        "schemaname": "public",
+        "with_check": null
+      }
+    },
+    {
+      "section": "07_POLICIES",
+      "object": "categories.Authenticated users can read categories",
+      "status": "REVIEW",
+      "details": {
+        "cmd": "SELECT",
+        "qual": "true",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "categories",
+        "permissive": "PERMISSIVE",
+        "policyname": "Authenticated users can read categories",
+        "schemaname": "public",
+        "with_check": null
+      }
+    },
+    {
+      "section": "07_POLICIES",
+      "object": "keywords.Authenticated users can read keywords",
+      "status": "REVIEW",
+      "details": {
+        "cmd": "SELECT",
+        "qual": "true",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "keywords",
+        "permissive": "PERMISSIVE",
+        "policyname": "Authenticated users can read keywords",
+        "schemaname": "public",
+        "with_check": null
+      }
+    },
+    {
+      "section": "07_POLICIES",
+      "object": "knowledge_entries.Authenticated users can read knowledge_entries",
+      "status": "REVIEW",
+      "details": {
+        "cmd": "SELECT",
+        "qual": "true",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "knowledge_entries",
+        "permissive": "PERMISSIVE",
+        "policyname": "Authenticated users can read knowledge_entries",
+        "schemaname": "public",
+        "with_check": null
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_chat_requests.ai_chat_requests_message_check",
+      "status": "REVIEW",
+      "details": {
+        "type": "c",
+        "validated": true,
+        "deferrable": false,
+        "definition": "CHECK (((length(message) >= 1) AND (length(message) <= 4000)))",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_chat_requests.ai_chat_requests_pkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "p",
+        "validated": true,
+        "deferrable": false,
+        "definition": "PRIMARY KEY (request_id)",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_chat_requests.ai_chat_requests_session_id_fkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "f",
+        "validated": true,
+        "deferrable": false,
+        "definition": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE",
+        "delete_action": "c",
+        "update_action": "a"
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_chat_requests.ai_chat_requests_status_check",
+      "status": "REVIEW",
+      "details": {
+        "type": "c",
+        "validated": true,
+        "deferrable": false,
+        "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'complete'::text, 'failed'::text])))",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_chat_requests.ai_chat_requests_student_id_fkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "f",
+        "validated": true,
+        "deferrable": false,
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id)",
+        "delete_action": "a",
+        "update_action": "a"
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_chat_sessions.ai_chat_sessions_pkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "p",
+        "validated": true,
+        "deferrable": false,
+        "definition": "PRIMARY KEY (id)",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_chat_sessions.ai_chat_sessions_student_id_fkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "f",
+        "validated": true,
+        "deferrable": false,
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE",
+        "delete_action": "c",
+        "update_action": "a"
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_chat_sessions.ai_chat_sessions_subject_id_fkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "f",
+        "validated": true,
+        "deferrable": false,
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE",
+        "delete_action": "c",
+        "update_action": "a"
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_messages.ai_messages_pkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "p",
+        "validated": true,
+        "deferrable": false,
+        "definition": "PRIMARY KEY (id)",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_messages.ai_messages_role_check",
+      "status": "REVIEW",
+      "details": {
+        "type": "c",
+        "validated": true,
+        "deferrable": false,
+        "definition": "CHECK ((role = ANY (ARRAY['user'::text, 'assistant'::text])))",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_messages.ai_messages_session_id_fkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "f",
+        "validated": true,
+        "deferrable": false,
+        "definition": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE",
+        "delete_action": "c",
+        "update_action": "a"
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "ai_usage_events.ai_usage_events_student_id_fkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "f",
+        "validated": true,
+        "deferrable": false,
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id)",
+        "delete_action": "a",
+        "update_action": "a"
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "categories.categories_category_name_key",
+      "status": "REVIEW",
+      "details": {
+        "type": "u",
+        "validated": true,
+        "deferrable": false,
+        "definition": "UNIQUE (category_name)",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "categories.categories_pkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "p",
+        "validated": true,
+        "deferrable": false,
+        "definition": "PRIMARY KEY (category_id)",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "keywords.keywords_entry_id_fkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "f",
+        "validated": true,
+        "deferrable": false,
+        "definition": "FOREIGN KEY (entry_id) REFERENCES knowledge_entries(entry_id)",
+        "delete_action": "a",
+        "update_action": "a"
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "keywords.keywords_language_code_check",
+      "status": "REVIEW",
+      "details": {
+        "type": "c",
+        "validated": true,
+        "deferrable": false,
+        "definition": "CHECK ((language_code = ANY (ARRAY['en'::text, 'th'::text, 'mm'::text])))",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "keywords.keywords_pkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "p",
+        "validated": true,
+        "deferrable": false,
+        "definition": "PRIMARY KEY (keyword_id)",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "knowledge_entries.knowledge_entries_category_id_fkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "f",
+        "validated": true,
+        "deferrable": false,
+        "definition": "FOREIGN KEY (category_id) REFERENCES categories(category_id)",
+        "delete_action": "a",
+        "update_action": "a"
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "knowledge_entries.knowledge_entries_pkey",
+      "status": "REVIEW",
+      "details": {
+        "type": "p",
+        "validated": true,
+        "deferrable": false,
+        "definition": "PRIMARY KEY (entry_id)",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "08_CONSTRAINTS",
+      "object": "knowledge_entries.knowledge_entries_status_check",
+      "status": "REVIEW",
+      "details": {
+        "type": "c",
+        "validated": true,
+        "deferrable": false,
+        "definition": "CHECK ((status = ANY (ARRAY['active'::text, 'inactive'::text])))",
+        "delete_action": " ",
+        "update_action": " "
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "ai_chat_requests.ai_chat_requests_pkey",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE UNIQUE INDEX ai_chat_requests_pkey ON public.ai_chat_requests USING btree (request_id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "ai_chat_requests.ai_requests_usage",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE INDEX ai_requests_usage ON public.ai_chat_requests USING btree (student_id, started_at)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "ai_chat_sessions.ai_chat_sessions_pkey",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE UNIQUE INDEX ai_chat_sessions_pkey ON public.ai_chat_sessions USING btree (id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "ai_chat_sessions.idx_ai_sessions_student",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE INDEX idx_ai_sessions_student ON public.ai_chat_sessions USING btree (student_id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "ai_chat_sessions.idx_ai_sessions_subject",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE INDEX idx_ai_sessions_subject ON public.ai_chat_sessions USING btree (subject_id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "ai_messages.ai_messages_pkey",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE UNIQUE INDEX ai_messages_pkey ON public.ai_messages USING btree (id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "ai_messages.idx_ai_messages_session",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE INDEX idx_ai_messages_session ON public.ai_messages USING btree (session_id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "ai_usage_events.ai_usage_budget",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE INDEX ai_usage_budget ON public.ai_usage_events USING btree (student_id, created_at)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "categories.categories_category_name_key",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE UNIQUE INDEX categories_category_name_key ON public.categories USING btree (category_name)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "categories.categories_pkey",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE UNIQUE INDEX categories_pkey ON public.categories USING btree (category_id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "keywords.idx_keywords_entry",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE INDEX idx_keywords_entry ON public.keywords USING btree (entry_id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "keywords.keywords_pkey",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE UNIQUE INDEX keywords_pkey ON public.keywords USING btree (keyword_id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "knowledge_entries.idx_knowledge_category",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE INDEX idx_knowledge_category ON public.knowledge_entries USING btree (category_id)"
+      }
+    },
+    {
+      "section": "09_INDEXES",
+      "object": "knowledge_entries.knowledge_entries_pkey",
+      "status": "REVIEW",
+      "details": {
+        "owner": "postgres",
+        "ready": true,
+        "valid": true,
+        "definition": "CREATE UNIQUE INDEX knowledge_entries_pkey ON public.knowledge_entries USING btree (entry_id)"
+      }
+    },
+    {
+      "section": "12_DATA_BASELINE",
+      "object": "ai_chat_requests",
+      "status": "SAVE_FOR_COMPARISON",
+      "details": {
+        "records": 0,
+        "content_hash": null
+      }
+    },
+    {
+      "section": "12_DATA_BASELINE",
+      "object": "ai_chat_sessions",
+      "status": "SAVE_FOR_COMPARISON",
+      "details": {
+        "records": 0,
+        "content_hash": null
+      }
+    },
+    {
+      "section": "12_DATA_BASELINE",
+      "object": "ai_messages",
+      "status": "SAVE_FOR_COMPARISON",
+      "details": {
+        "records": 0,
+        "content_hash": null
+      }
+    },
+    {
+      "section": "12_DATA_BASELINE",
+      "object": "ai_usage_events",
+      "status": "SAVE_FOR_COMPARISON",
+      "details": {
+        "records": 0,
+        "content_hash": null
+      }
+    },
+    {
+      "section": "12_DATA_BASELINE",
+      "object": "categories",
+      "status": "PASS",
+      "details": {
+        "records": 8,
+        "content_hash": "703e6715e1a16797c4e697e318824921",
+        "expected_hash": "703e6715e1a16797c4e697e318824921",
+        "expected_records": 8
+      }
+    },
+    {
+      "section": "12_DATA_BASELINE",
+      "object": "keywords",
+      "status": "PASS",
+      "details": {
+        "records": 303,
+        "content_hash": "6afe565a9ea425b195280bde28b4a308",
+        "expected_hash": "6afe565a9ea425b195280bde28b4a308",
+        "expected_records": 303
+      }
+    },
+    {
+      "section": "12_DATA_BASELINE",
+      "object": "knowledge_entries",
+      "status": "PASS",
+      "details": {
+        "records": 40,
+        "content_hash": "c9b475c59a09792a2d817252682aa781",
+        "expected_hash": "c9b475c59a09792a2d817252682aa781",
+        "expected_records": 40
+      }
+    }
+  ]
+}

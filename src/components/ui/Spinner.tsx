@@ -1,9 +1,21 @@
-import { cn } from '@/lib/utils'
-
-export default function Spinner({ className }: { className?: string }) {
+import { cn } from "@/lib/utils";
+export default function Spinner({
+  className,
+  label = "Loading",
+}: {
+  className?: string;
+  label?: string;
+}) {
   return (
-    <div className={cn('flex items-center justify-center', className)}>
-      <div className="w-6 h-6 border-2 border-primary/20 border-t-primary rounded-full animate-spin" />
+    <div
+      role="status"
+      aria-label={label}
+      className={cn("flex items-center justify-center", className)}
+    >
+      <span
+        aria-hidden="true"
+        className="h-6 w-6 animate-spin rounded-full border-2 border-border border-t-primary"
+      />
     </div>
-  )
+  );
 }

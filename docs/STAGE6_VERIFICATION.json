@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-05",
+  "verdict": "PASS_WITH_DOCUMENTED_LIMITATIONS_STOP_FOR_REVIEW",
+  "buildId": "FfVPu6XKnQ2jIqb0HKDM5",
+  "scope": "Stage 6 messaging only; no Stage 7/Knowledge Base integration",
+  "suites": {
+    "routes": {
+      "PASS": 191,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "liveMessaging": {
+      "PASS": 10,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "fixtures": {
+      "PASS": 16,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "contrast": {
+      "PASS": 2,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "aiReadability": {
+      "PASS": 42,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "aiResume": {
+      "PASS": 7,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "aiPending": {
+      "PASS": 5,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "api": {
+      "PASS": 30,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 4,
+      "UNVERIFIED": 0
+    }
+  },
+  "handoff": {
+    "PASS": 1,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 0,
+    "UNVERIFIED": 0
+  },
+  "browserPassAssertions": 274,
+  "overlapNotUniqueJourneys": true,
+  "regressions": {
+    "PASS": 59,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 0,
+    "UNVERIFIED": 0
+  },
+  "actualLiveEvidence": [
+    "STAGE6_LIVE_BROWSER.json",
+    "STAGE6_CONTRAST_BROWSER.json",
+    "STAGE6_AI_RESUME_BROWSER.json",
+    "STAGE6_HANDOFF_BROWSER.json",
+    "STAGE6_API_RESULTS.json"
+  ],
+  "browserOnlyFixtures": [
+    "STAGE6_FIXTURE_BROWSER.json",
+    "STAGE6_AI_TABLE_REGRESSION.json",
+    "STAGE6_AI_PENDING_REGRESSION.json"
+  ],
+  "apiBuildScope": "Passed before final client-only wrapping/identity recovery rebuild; backend/API/server-auth bytes unchanged",
+  "layout": {
+    "existingRoutes": 13,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "splitPaneMinViewportPx": 1280,
+    "inboxPanePx": 320,
+    "routeMeasurements": 185,
+    "messagingStressMeasurements": 10,
+    "documentAndContainerOverflowPx": 0
+  },
+  "realtime": {
+    "actualTestFrames": 40,
+    "globalTeacherUnreadHeadCountVerified": 0,
+    "reconnectNoPageReload": "PASS",
+    "duplicateSubmitLostAckAndSameIdRetry": "PASS",
+    "catchUpPageSize": 500,
+    "snapshotFallbackSeconds": 15
+  },
+  "timestamps": {
+    "storedValuesChanged": false,
+    "display": "Browser resolved timezone/locale",
+    "knownValue": "2026-12-05T03:00:00Z",
+    "AsiaBangkok": "10:00 AM",
+    "UTC": "03:00 AM",
+    "historicalOriginalWarningAttribution": "UNVERIFIED; no stored timestamp defect established"
+  },
+  "contrast": {
+    "actualLiveTextSamples": 196,
+    "minimumRatio": 6.287528596095884,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "hardwareCertification": false
+  },
+  "localChecks": "STAGE6_LOCAL_CHECKS.json",
+  "knowledge": {
+    "total": 351,
+    "originalHashesUnchanged": true,
+    "before": "STAGE6_KNOWLEDGE_BEFORE.json",
+    "after": "STAGE6_KNOWLEDGE_AFTER.json",
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    }
+  },
+  "clientBoundary": {
+    "pass": true,
+    "clientChunksScanned": 45,
+    "method": "Private server key and password values compared in memory; none printed"
+  },
+  "changedExistingSource": [
+    "src/app/(dashboard)/student/messages/[conversationId]/page.tsx",
+    "src/app/(dashboard)/student/messages/page.tsx",
+    "src/app/(dashboard)/teacher/messages/[conversationId]/page.tsx",
+    "src/app/(dashboard)/teacher/messages/page.tsx",
+    "src/hooks/useRealtimeMessages.ts",
+    "src/hooks/useShellData.ts",
+    "src/hooks/useUser.ts"
+  ],
+  "allOtherSourceMigrationsApisAndDependenciesUnchanged": true,
+  "unverified": [
+    "Physical mobile keyboard/safe-area hardware",
+    "Screen-reader hardware",
+    "Firefox/Safari engine checks",
+    "Broad native-speaker quality",
+    "Individual historical timestamp warning attribution",
+    "Production authentication/email delivery"
+  ],
+  "intentionalLiveSkips": [
+    "Signup/email delivery",
+    "Daily 100-request exhaustion",
+    "Destructive submissions"
+  ],
+  "unsupportedFeaturesNotImplemented": [
+    "Online presence",
+    "Typing indicators",
+    "Read receipts",
+    "Attachments",
+    "Voice/video calls",
+    "Message editing/deletion",
+    "Backend renaming"
+  ],
+  "rollback": "STAGE6_ROLLBACK_MANIFEST.json",
+  "evidence": [
+    "STAGE6_ROUTES_BROWSER.json",
+    "STAGE6_LIVE_BROWSER.json",
+    "STAGE6_FIXTURE_BROWSER.json",
+    "STAGE6_CONTRAST_BROWSER.json",
+    "STAGE6_AI_TABLE_REGRESSION.json",
+    "STAGE6_AI_RESUME_BROWSER.json",
+    "STAGE6_AI_PENDING_REGRESSION.json",
+    "STAGE6_API_RESULTS.json",
+    "STAGE6_HANDOFF_BROWSER.json",
+    "STAGE6_SCREENSHOTS_BEFORE.json",
+    "STAGE6_SCREENSHOTS_AFTER.json"
+  ],
+  "stage61Followup": {
+    "checkpoint": "STAGE61_CHECKPOINT.md",
+    "evidence": "STAGE61_VERIFICATION.json",
+    "note": "Historical results retained. Suspect AI full-page images and accidental fixture count-header warning are corrected in separately labeled Stage 6.1 evidence."
+  }
+}

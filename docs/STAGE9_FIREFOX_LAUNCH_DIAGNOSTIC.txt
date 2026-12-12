@@ -1,0 +1,21 @@
+browserType.launchPersistentContext: Failed to launch the browser process.
+Browser logs:
+
+<launching> /private/tmp/educhat-stage9-browsers/firefox-1572/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /private/tmp/educhat-stage9-firefox-wgV8TC -juggler-pipe about:blank
+<launched> pid=70526
+[pid=70526][err] *** You are running in headless mode.
+[pid=70526][err] Could not find profile folder.
+[pid=70526] <process did exit: exitCode=1, signal=null>
+[pid=70526] starting temporary directories cleanup
+Call log:
+[2m  - <launching> /private/tmp/educhat-stage9-browsers/firefox-1572/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /private/tmp/educhat-stage9-firefox-wgV8TC -juggler-pipe about:blank[22m
+[2m  - <launched> pid=70526[22m
+[2m  - [pid=70526][err] *** You are running in headless mode.[22m
+[2m  - [pid=70526][err] Could not find profile folder.[22m
+[2m  - [pid=70526] <process did exit: exitCode=1, signal=null>[22m
+[2m  - [pid=70526] starting temporary directories cleanup[22m
+[2m  - [pid=70526] <gracefully close start>[22m
+[2m  - [pid=70526] <kill>[22m
+[2m  - [pid=70526] <skipped force kill spawnedProcess.killed=false processClosed=true>[22m
+[2m  - [pid=70526] finished temporary directories cleanup[22m
+[2m  - [pid=70526] <gracefully close end>[22m

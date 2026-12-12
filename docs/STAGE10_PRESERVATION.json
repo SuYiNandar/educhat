@@ -1,0 +1,66 @@
+{
+  "changedExistingFiles": [
+    "src/app/page.tsx",
+    "src/components/ui/DropdownMenu.tsx",
+    "src/components/chat/AiMarkdown.tsx",
+    "docs/DESIGN_SYSTEM.md",
+    "docs/UI_REDESIGN_PLAN.md"
+  ],
+  "protectedFiles": [
+    "src/proxy.ts",
+    "src/hooks/useMessagingInbox.ts",
+    "src/hooks/useTeacherSubjects.ts",
+    "src/hooks/useRealtimeMessages.ts",
+    "src/hooks/useShellData.ts",
+    "src/hooks/useUser.ts",
+    "src/hooks/useStudentHistory.ts",
+    "src/lib/gemini.ts",
+    "src/lib/auth/authorization.ts",
+    "src/lib/supabase/admin.ts",
+    "src/lib/supabase/client.ts",
+    "src/lib/supabase/server.ts",
+    "src/app/api/chat/route.ts",
+    "src/app/api/chat-sessions/route.ts",
+    "src/app/api/chat-sessions/[sessionId]/route.ts",
+    "supabase/.gitignore",
+    "supabase/config.toml",
+    "supabase/migrations/002_ai_chat_sessions_student_delete.sql",
+    "supabase/migrations/003_knowledge_base.sql",
+    "supabase/migrations/005_phase1_security_patch.sql",
+    "supabase/migrations/004_phase1_security.sql",
+    "supabase/migrations/001_initial_schema.sql",
+    "package.json",
+    "package-lock.json"
+  ],
+  "protectedFileHashesMatch": true,
+  "preexistingReportsChangedOnlyCanonicalDesignDocuments": true,
+  "originalIncidentAndHistoricalEvidenceUnchanged": true,
+  "baselineFilesDeleted": [],
+  "rollbackCopies": [
+    {
+      "path": "src/app/page.tsx",
+      "copy": "docs/rollback/stage10/src/app/page.tsx.rollback",
+      "sha256": "2ef74a4832d30532b50a7af0ce42ca81aa3566e674fd536f90749eaeead1140a"
+    },
+    {
+      "path": "src/components/ui/DropdownMenu.tsx",
+      "copy": "docs/rollback/stage10/src/components/ui/DropdownMenu.tsx.rollback",
+      "sha256": "c17dc72c9f7d4ffd8e01339a00dc839c03c86d2325dd79fd84bf672324ec7856"
+    },
+    {
+      "path": "src/components/chat/AiMarkdown.tsx",
+      "copy": "docs/rollback/stage10/src/components/chat/AiMarkdown.tsx.rollback",
+      "sha256": "6f940b6d7308699142ed878d2e74d5db8e85984e85be8150fa483961ead819f0"
+    },
+    {
+      "path": "docs/DESIGN_SYSTEM.md",
+      "copy": "docs/rollback/stage10/docs/DESIGN_SYSTEM.md.rollback",
+      "sha256": "e6b5caeab8c3a184d17e205cfbc53d8daaf394439df663b0a0b0f1b732c1bb1d"
+    },
+    {
+      "path": "docs/UI_REDESIGN_PLAN.md",
+      "copy": "docs/rollback/stage10/docs/UI_REDESIGN_PLAN.md.rollback",
+      "sha256": "336a310ea56261c18a1eb480c4a603a40157e1617c8936b0f93961e01be3ef54"
+    }
+  ]
+}

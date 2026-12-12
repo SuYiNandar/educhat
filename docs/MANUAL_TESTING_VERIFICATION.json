@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-04",
+  "verdict": "STAGE_4_1_DEVELOPMENT_REMEDIATION_PASS_READY_FOR_ACCEPTANCE",
+  "buildId": "p7wcocktqc3XcTRzHzYcD",
+  "issues": [
+    {
+      "issue": 1,
+      "status": "Confirmed \u2014 configuration issue; production work deferred",
+      "rootCause": "Supabase Auth email rate limiting",
+      "frontendDefectEstablished": false,
+      "historicalConfiguration": "UNVERIFIED"
+    },
+    {
+      "issue": 2,
+      "status": "Already Fixed and Verified"
+    },
+    {
+      "issue": 3,
+      "status": "Already Fixed and Verified"
+    },
+    {
+      "issue": 4,
+      "status": "Fixed"
+    },
+    {
+      "issue": 5,
+      "status": "Fixed"
+    },
+    {
+      "issue": 6,
+      "status": "Fixed"
+    },
+    {
+      "issue": 7,
+      "status": "Fixed"
+    },
+    {
+      "issue": 8,
+      "status": "Fixed"
+    },
+    {
+      "issue": 9,
+      "status": "Pending Approval"
+    },
+    {
+      "issue": 10,
+      "status": "Deferred"
+    }
+  ],
+  "suites": {
+    "routes": {
+      "PASS": 191,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "pendingRetrySignup": {
+      "PASS": 5,
+      "FAIL": 0
+    },
+    "liveAiBrowser": {
+      "PASS": 3,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "titleResumeBrowser": {
+      "PASS": 5,
+      "FAIL": 0
+    },
+    "providerPolicy": {
+      "PASS": 8,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "api": {
+      "PASS": 30,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 4
+    }
+  },
+  "regressions": {
+    "PASS": 45,
+    "FAIL": 0
+  },
+  "localChecks": {
+    "eslint": "PASS zero warnings",
+    "typescript": "PASS",
+    "productionBuild": "PASS webpack",
+    "clientBoundary": {
+      "pass": true,
+      "clientChunksScanned": 41,
+      "method": "Private server key and password values compared in memory; none printed"
+    }
+  },
+  "layout": {
+    "routeMeasurements": 185,
+    "pendingMeasurements": [
+      {
+        "width": 320,
+        "document": 320,
+        "containers": [
+          {
+            "client": 320,
+            "scroll": 320
+          },
+          {
+            "client": 288,
+            "scroll": 288
+          },
+          {
+            "client": 320,
+            "scroll": 320
+          }
+        ],
+        "sendRight": 304
+      },
+      {
+        "width": 390,
+        "document": 390,
+        "containers": [
+          {
+            "client": 390,
+            "scroll": 390
+          },
+          {
+            "client": 358,
+            "scroll": 358
+          },
+          {
+            "client": 390,
+            "scroll": 390
+          }
+        ],
+        "sendRight": 374
+      },
+      {
+        "width": 768,
+        "document": 768,
+        "containers": [
+          {
+            "client": 768,
+            "scroll": 768
+          },
+          {
+            "client": 720,
+            "scroll": 720
+          },
+          {
+            "client": 768,
+            "scroll": 768
+          }
+        ],
+        "sendRight": 744
+      },
+      {
+        "width": 1024,
+        "document": 1024,
+        "containers": [
+          {
+            "client": 768,
+            "scroll": 768
+          },
+          {
+            "client": 704,
+            "scroll": 704
+          },
+          {
+            "client": 752,
+            "scroll": 752
+          }
+        ],
+        "sendRight": 992
+      },
+      {
+        "width": 1440,
+        "document": 1440,
+        "containers": [
+          {
+            "client": 1184,
+            "scroll": 1184
+          },
+          {
+            "client": 1120,
+            "scroll": 1120
+          },
+          {
+            "client": 1168,
+            "scroll": 1168
+          }
+        ],
+        "sendRight": 1296
+      }
+    ],
+    "routes": 13,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "overflowPx": 0
+  },
+  "protectedFilesUnchanged": 14,
+  "knowledgeRecords": 351,
+  "originalHashesPreserved": true,
+  "authInspection": {
+    "checkedAt": "2026-12-03T20:52:54.620Z",
+    "readOnly": true,
+    "status": "PARTIAL",
+    "settings": {
+      "emailEnabled": true,
+      "mailAutoconfirm": true,
+      "disableSignup": false
+    },
+    "authLogs": "UNAVAILABLE: application secret key is not a management access token",
+    "smtpAndQuota": "UNVERIFIED: requires project-owner dashboard evidence",
+    "signupSent": false
+  },
+  "blockers": [],
+  "pendingApproval": [
+    "Durable greeting-aware titles and manual renaming"
+  ],
+  "deferred": [
+    "Knowledge Base and campus routing"
+  ],
+  "unverified": [
+    "Physical mobile keyboard and safe-area hardware",
+    "Screen-reader hardware",
+    "Native-speaker broad linguistic QA",
+    "Destructive submissions",
+    "Production confirmation and recovery email delivery",
+    "Configuration at historical failure times",
+    "Individual original refresh/logout-warning attribution"
+  ],
+  "stage5Started": false,
+  "knowledgeIntegrationStarted": false,
+  "evidence": [
+    "MANUAL_AI_AFTER.json",
+    "MANUAL_AI_BEFORE.json",
+    "MANUAL_API_RESULTS.json",
+    "MANUAL_AUTH_INSPECTION.json",
+    "MANUAL_BROWSER_AFTER.json",
+    "MANUAL_BROWSER_BEFORE.json",
+    "MANUAL_BROWSER_INCOMPLETE_FIXTURE.json",
+    "MANUAL_CLIENT_BOUNDARY.json",
+    "MANUAL_KNOWLEDGE_AFTER.json",
+    "MANUAL_KNOWLEDGE_BEFORE.json",
+    "MANUAL_LIVE_AI_BROWSER.json",
+    "MANUAL_ROUTES_BROWSER.json",
+    "MANUAL_ROUTES_ORIGINAL_PATH_METADATA.json",
+    "MANUAL_TITLE_SYNC_BROWSER.json",
+    "STAGE41_SESSION_REVIEW.json",
+    "STAGE41_KNOWLEDGE.json"
+  ],
+  "productionAuthenticationVerdict": "NOT_VERIFIED_SEPARATE_APPROVAL_REQUIRED",
+  "authHistoricalEvidence": {
+    "source": "User-confirmed Supabase dashboard Auth investigation; not independently fetched by agent",
+    "date": "2026-12-04",
+    "timestampBasis": "Dashboard displayed; timezone not supplied; no conversion assumed",
+    "events": [
+      {
+        "time": "03:08:30",
+        "method": "POST",
+        "path": "/signup",
+        "status": 429,
+        "message": "email rate limit exceeded"
+      },
+      {
+        "time": "03:08:59",
+        "method": "POST",
+        "path": "/recover",
+        "status": 429,
+        "message": "email rate limit exceeded"
+      },
+      {
+        "time": "03:10:18",
+        "method": "POST",
+        "path": "/signup",
+        "status": 429,
+        "message": "email rate limit exceeded"
+      }
+    ],
+    "historicalRootCause": "CONFIRMED_EMAIL_RATE_LIMIT",
+    "configurationAtTimeOfFailure": "UNVERIFIED"
+  },
+  "currentAuthConfiguration": {
+    "source": "User-verified dashboard screenshots",
+    "signupEnabled": true,
+    "confirmEmail": false,
+    "emailProviderEnabled": true,
+    "customSmtpEnabled": false,
+    "emailLimitPerHour": 2,
+    "signupSigninPerIp": {
+      "requests": 30,
+      "windowMinutes": 5
+    },
+    "changedByAgent": false,
+    "mustNotBeProjectedOntoHistoricalFailures": true
+  },
+  "reportedDevelopmentAcceptance": {
+    "account": "Student C",
+    "createdAndConfirmedDashboardTime": "03:13",
+    "source": "User manual verification",
+    "authenticationAndWorkflows": "PASS",
+    "productionEmailDeliveryProven": false
+  },
+  "sessionWarningReview": {
+    "checkedAt": "2026-12-04T12:37:34.439Z",
+    "results": [
+      {
+        "name": "FRESH_LOGIN_VALID_REFRESH_AND_IDENTITY",
+        "status": "PASS"
+      },
+      {
+        "name": "LOCAL_LOGOUT_REVOKES_TEST_SESSION",
+        "status": "PASS"
+      },
+      {
+        "name": "REVOKED_REFRESH_IS_EXPECTED_REJECTION_NOT_REFRESH_LOOP",
+        "status": "PASS"
+      },
+      {
+        "name": "REPEATED_LOGOUT_AND_GETUSER_WHEN_SIGNED_OUT",
+        "status": "PASS"
+      },
+      {
+        "name": "BROWSER_LOGIN_LOGOUT_SECOND_TAB_PROTECTED_REDIRECT_AND_RELOGIN",
+        "status": "PASS"
+      }
+    ],
+    "warnings": [
+      {
+        "scenario": "Deliberately reuse revoked dedicated test-session refresh token",
+        "code": "refresh_token_not_found",
+        "status": 400
+      },
+      {
+        "scenario": "getUser without any session",
+        "code": "AuthSessionMissingError",
+        "status": 400
+      }
+    ],
+    "historicalWarningAttribution": "Unverified: original warning codes/timestamps not supplied",
+    "counts": {
+      "PASS": 5,
+      "FAIL": 0
+    },
+    "conclusion": "Expected artifacts reproduced for revoked/empty test sessions; no normal fresh-session application defect reproduced. Original individual warning attribution remains unverified."
+  },
+  "productionGates": [
+    "Approved production SMTP and sender configuration",
+    "Approved email verification and controlled end-to-end registration confirmation",
+    "Approved complete password-recovery workflow and actual delivery tests",
+    "Safe quota/cooldown handling and operational monitoring"
+  ],
+  "stage41ClosingChecks": {
+    "authSessionDiagnostics": {
+      "PASS": 5,
+      "FAIL": 0
+    },
+    "freshKnowledgeRead": "351 original records and original hashes PASS",
+    "diagnosticScriptLint": "PASS",
+    "applicationSourceChanges": false,
+    "priorFullBuildRegressionBrowserEvidence": "Retained from previous remediation; no rebuild/general sweep repeated for documentation/session review"
+  },
+  "productionAuthPlan": "PRODUCTION_AUTH_WORK_PACKAGE.md",
+  "stage5Proposal": "STAGE5_PROPOSAL.md"
+}

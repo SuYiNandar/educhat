@@ -1,0 +1,41 @@
+import 'server-only'
+import { retrieve } from './engine'
+import { normalize, words } from './normalize'
+import type { KnowledgeDataset, RetrievalOptions, RetrievalResult } from './types'
+
+// Grammatical context is not topical evidence. No institutional facts or query IDs.
+const grammar = new Set(words(normalize(`tell find need want know give information details help explain show locate get obtain regarding concerning university campus student students which who much many has have there this that it its at from by as some any us our their they you your am looking like ask question applies required available includes also may reply answer respond english thai myanmar burmese language
+ที่ไหน ภาษา ไทย อังกฤษ พม่า ตอบ ขอ ข้อมูล เกี่ยว กับ หน่อย ช่วย บอก อยาก ทราบ ต้องการ อยู่ ตรง ไหน อย่าง ไร ที่ เป็น ของ และ หรือ ได้ ต้อง ควร ใคร เมื่อ เวลา อะไร มี ไหม การ จะ ให้ ใน จาก สำหรับ ครับ ค่ะ นักศึกษา มหาวิทยาลัย
+မြန်မာစာ မြန်မာ အင်္ဂလိပ် ထိုင်း လို ဖြေ ဘယ် ဘယ်လို ဘာ ဘယ်သူ မှာ ရှိ သလဲ လဲ ရ မ ကို က ပါ သည် တယ် သလား လို့ အကြောင်း ပြော ပြ ပြောပြ ပေး သိ ချင် ကျေးဇူးပြု ပြီး အတွက် နဲ့ သို့ မှ ကျောင်းသား ကျောင်းသူ တက္ကသိုလ်`)))
+const terms = (text: string) => words(normalize(text).replace(/(\p{Script=Latin})(?=[\p{Script=Thai}\p{Script=Myanmar}])|([\p{Script=Thai}\p{Script=Myanmar}])(?=\p{Script=Latin})/gu, '$& ')).filter(t => !grammar.has(t))
+export interface EligibilityResult {
+  ranking: RetrievalResult
+  decision: RetrievalResult
+  reason: 'unchanged' | 'topic_missing' | 'insufficient_coverage' | 'undated_specific_time' | 'unsupported_attribute'
+}
+/** Independent final decision: never mutates, filters or reorders ranked candidates. */
+export function retrieveWithEligibility(dataset: KnowledgeDataset, query: unknown, options: RetrievalOptions = {}): EligibilityResult {
+  const ranking = retrieve(dataset, query, options)
+  // Clarification is not permission to answer. Preserve every original ambiguity.
+  if (ranking.status !== 'matched' || typeof query !== 'string') return { ranking, decision: ranking, reason: 'unchanged' }
+  const reject = (reason: EligibilityResult['reason']): EligibilityResult => ({ ranking, decision: { status: 'no_match', reason: 'insufficient_evidence' }, reason })
+  const top = ranking.candidate, input = normalize(query), queryTerms = terms(query)
+  const keywords = dataset.keywords.filter(k => k.entryId === top.entryId)
+  const vocabulary = new Set(terms(top.title + ' ' + keywords.map(k => k.text).join(' ') + ' ' + top.answer))
+  const topics = new Set(terms(top.title + ' ' + keywords.map(k => k.text).join(' ')))
+  const frequency = new Map<string, number>()
+  for (const entry of dataset.entries) for (const t of new Set(terms(entry.title + ' ' + dataset.keywords.filter(k => k.entryId === entry.entryId).map(k => k.text).join(' ')))) frequency.set(t, (frequency.get(t) || 0) + 1)
+  const topic = queryTerms.some(t => topics.has(t) && (frequency.get(t) || 0) <= Math.max(2, dataset.entries.length / 4))
+  if (!topic) return reject('topic_missing')
+  if (/\b(?:today|tomorrow|yesterday)\b|\b20\d{2}\b|วันนี้|พรุ่งนี้|เมื่อวาน|ဒီနေ့|မနက်ဖြန်|မနေ့က/u.test(input) && !top.freshness.verifiedCurrent) return reject('undated_specific_time')
+  const source = normalize(top.title + ' ' + top.answer)
+  const amountRequest = /\b(?:how much|price|cost|fee|charge|deposit|refund|discount)\b|ราคา|ค่าใช้จ่าย|ค่าธรรมเนียม|ဘယ်လောက်|စျေးနှုန်း/u.test(input)
+  const amountEvidence = /(?:\d[\d,.]*\s*(?:baht|usd|thb|kyat|บาท|ကျပ်)|[$฿]\s*\d)|\b(?:free|no charge)\b/u.test(source)
+  if (amountRequest && !amountEvidence) return reject('unsupported_attribute')
+  if (/\b(?:insurance|insured|premium)\b|ประกัน|အာမခံ/u.test(input) && !/\b(?:insurance|insured|premium)\b|ประกัน|အာမခံ/u.test(source)) return reject('unsupported_attribute')
+  const weight = (t: string) => frequency.has(t) ? 1 + Math.log((dataset.entries.length + 1) / (frequency.get(t)! + 1)) : 1
+  const total = queryTerms.reduce((sum, t) => sum + weight(t), 0)
+  const covered = queryTerms.filter(t => vocabulary.has(t)).reduce((sum, t) => sum + weight(t), 0)
+  if (!total || covered / total < 0.6) return reject('insufficient_coverage')
+  return { ranking, decision: ranking, reason: 'unchanged' }
+}

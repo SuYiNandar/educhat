@@ -1,0 +1,162 @@
+{
+  "verdict": "CORE_FUNCTIONAL_PATHS_PASS_ACCESSIBILITY_SIGNOFF_PENDING",
+  "counts": {
+    "PASS": 22,
+    "FAIL": 4,
+    "BLOCKED": 0,
+    "SKIPPED": 4
+  },
+  "checks": [
+    {
+      "id": "C01",
+      "status": "PASS",
+      "description": "Student A login form submits stored credentials and opens /student."
+    },
+    {
+      "id": "C02",
+      "status": "PASS",
+      "description": "Teacher A fresh browser login opens /teacher with correct identity."
+    },
+    {
+      "id": "C03",
+      "status": "PASS",
+      "description": "Teacher B fresh browser login opens its own empty teacher workspace."
+    },
+    {
+      "id": "C04",
+      "status": "PASS",
+      "description": "One deliberately invalid Teacher B password shows generic credential"
+    },
+    {
+      "id": "C05",
+      "status": "PASS",
+      "description": "Student dashboard, AI history, AI thread, inbox and DM thread open."
+    },
+    {
+      "id": "C06",
+      "status": "PASS",
+      "description": "Teacher dashboard, subjects, subject detail, inbox and DM thread open."
+    },
+    {
+      "id": "C07",
+      "status": "PASS",
+      "description": "Teacher A creates one named synthetic subject through Add Subject."
+    },
+    {
+      "id": "C08",
+      "status": "PASS",
+      "description": "Teacher A adds one General information entry through Add Information."
+    },
+    {
+      "id": "C09",
+      "status": "PASS",
+      "description": "Teacher A edits that entry and the new 09:30 text appears after save."
+    },
+    {
+      "id": "C10",
+      "status": "PASS",
+      "description": "Student search returns an explicit no-results state; Clear search"
+    },
+    {
+      "id": "C11",
+      "status": "PASS",
+      "description": "Ask AI on the new synthetic subject creates a new empty AI session."
+    },
+    {
+      "id": "C12",
+      "status": "PASS",
+      "description": "Browser AI question in an existing synthetic course returns ORCHID-739."
+    },
+    {
+      "id": "C13",
+      "status": "PASS",
+      "description": "Full page navigation/reload of the AI thread retains the new question"
+    },
+    {
+      "id": "C14",
+      "status": "PASS",
+      "description": "Student sends a synthetic DM; Teacher A's inbox/thread displays it."
+    },
+    {
+      "id": "C15",
+      "status": "PASS",
+      "description": "Teacher sends a synthetic reply; Student A's still-open thread displays"
+    },
+    {
+      "id": "C16",
+      "status": "PASS",
+      "description": "Student A and both teacher sessions return to /login on Sign Out."
+    },
+    {
+      "id": "C17",
+      "status": "PASS",
+      "description": "Protected teacher/student routes return to login after logout."
+    },
+    {
+      "id": "C18",
+      "status": "PASS",
+      "description": "Basic sampled reflow at 320x844, 390x844 and 768x844 CSS viewports:"
+    },
+    {
+      "id": "C19",
+      "status": "PASS",
+      "description": "Sampled student and teacher Console panels show zero visible messages"
+    },
+    {
+      "id": "C20",
+      "status": "PASS",
+      "description": "Student reload/polling Network sample: exclusion of 200/204/101/304"
+    },
+    {
+      "id": "C21",
+      "status": "FAIL",
+      "description": "Wrong-owner UI: Teacher B can open Teacher A's published subject and"
+    },
+    {
+      "id": "C22",
+      "status": "FAIL",
+      "description": "Accessible names/semantics: icon-only send/edit/delete/close controls"
+    },
+    {
+      "id": "C23",
+      "status": "FAIL",
+      "description": "Overlay keyboard behavior: Escape does not close the mobile drawer"
+    },
+    {
+      "id": "C24",
+      "status": "FAIL",
+      "description": "Current ordinary-text action token contrast: white on primary 4.47:1,"
+    },
+    {
+      "id": "C25",
+      "status": "PASS",
+      "description": "Public register page opens with labeled fields and no teacher selector;"
+    },
+    {
+      "id": "C26",
+      "status": "PASS",
+      "description": "Original knowledge counts/hashes match independently read live rows;"
+    },
+    {
+      "id": "C27",
+      "status": "SKIPPED",
+      "description": "Actual public signup, email delivery and callback confirmation."
+    },
+    {
+      "id": "C28",
+      "status": "SKIPPED",
+      "description": "Live 100-request daily quota load; isolated regression covers the"
+    },
+    {
+      "id": "C29",
+      "status": "SKIPPED",
+      "description": "Destructive subject/session/info deletion; fixtures retained."
+    },
+    {
+      "id": "C30",
+      "status": "SKIPPED",
+      "description": "Firefox/Safari, actual mobile keyboard/safe areas, screen reader,"
+    }
+  ],
+  "note": "Full detail and test limits are in PHASE1C_BROWSER_ACCEPTANCE.txt"
+}

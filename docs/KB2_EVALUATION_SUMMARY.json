@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-06",
+  "source": "KB2_EVALUATION_HELDOUT.json",
+  "note": "Derived without rerunning or modifying frozen evaluation. Original metrics.top1 is decisive correct matches; ranked top1 below also counts top candidate in ambiguous results.",
+  "rankedTop1": {
+    "numerator": 152,
+    "denominator": 161,
+    "value": 0.9440993788819876
+  },
+  "decisiveCorrectTop1": {
+    "numerator": 149,
+    "denominator": 161,
+    "value": 0.9254658385093167
+  },
+  "rankedTop3": {
+    "numerator": 153,
+    "denominator": 161,
+    "value": 0.9503105590062112
+  },
+  "perLanguage": {
+    "en": {
+      "rankedTop1": {
+        "numerator": 39,
+        "denominator": 44,
+        "value": 0.8863636363636364
+      },
+      "decisiveCorrectTop1": {
+        "numerator": 38,
+        "denominator": 44,
+        "value": 0.8636363636363636
+      }
+    },
+    "th": {
+      "rankedTop1": {
+        "numerator": 37,
+        "denominator": 39,
+        "value": 0.9487179487179487
+      },
+      "decisiveCorrectTop1": {
+        "numerator": 35,
+        "denominator": 39,
+        "value": 0.8974358974358975
+      }
+    },
+    "mm": {
+      "rankedTop1": {
+        "numerator": 37,
+        "denominator": 39,
+        "value": 0.9487179487179487
+      },
+      "decisiveCorrectTop1": {
+        "numerator": 37,
+        "denominator": 39,
+        "value": 0.9487179487179487
+      }
+    },
+    "mixed": {
+      "rankedTop1": {
+        "numerator": 39,
+        "denominator": 39,
+        "value": 1.0
+      },
+      "decisiveCorrectTop1": {
+        "numerator": 39,
+        "denominator": 39,
+        "value": 1.0
+      }
+    }
+  },
+  "queryGroups": {
+    "natural": 105,
+    "freshness": 15,
+    "mixed": 40,
+    "unsupported": 25,
+    "typo": 7,
+    "collision": 12
+  },
+  "allEntriesCovered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "failures": [
+    {
+      "id": "heldout-17-mm",
+      "query": "အလုပ်တင်ရမယ့် နောက်ဆုံးရက်ကိုဘယ်လိုသိနိုင်လဲ",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        17
+      ],
+      "actualStatus": "matched",
+      "actualIds": [
+        16,
+        29
+      ]
+    },
+    {
+      "id": "heldout-18-th",
+      "query": "การส่งงานต้องใช้รูปแบบไฟล์ใด",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        18
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        16,
+        18
+      ]
+    },
+    {
+      "id": "heldout-29-th",
+      "query": "ปัญหาอัปโหลดไฟล์ต้องติดต่อฝ่ายไหน",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        29
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        29,
+        20
+      ]
+    },
+    {
+      "id": "heldout-35-en",
+      "query": "I need help with an attendance issue in class.",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        35
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        35,
+        11
+      ]
+    },
+    {
+      "id": "heldout-35-th",
+      "query": "ปัญหาการเข้าเรียนควรแจ้งใคร",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        35
+      ],
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        35,
+        11
+      ]
+    },
+    {
+      "id": "heldout-unsupported-1",
+      "query": "How much is the student parking fee?",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "actualStatus": "matched",
+      "actualIds": [
+        5
+      ]
+    },
+    {
+      "id": "heldout-unsupported-2",
+      "query": "What scholarship deadline applies to doctoral students?",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "actualStatus": "matched",
+      "actualIds": [
+        17
+      ]
+    },
+    {
+      "id": "heldout-unsupported-3",
+      "query": "What are the exact library opening hours tomorrow?",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "actualStatus": "matched",
+      "actualIds": [
+        8,
+        1
+      ]
+    },
+    {
+      "id": "heldout-unsupported-19",
+      "query": "ဘတ်စကက်ဘောကွင်း ဘယ်မှာရှိလဲ",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ]
+    },
+    {
+      "id": "heldout-typo-0",
+      "query": "libary",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        1
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-1",
+      "query": "registar office",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        6
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-2",
+      "query": "finace office",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        7
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-3",
+      "query": "exm timetable",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        21
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-4",
+      "query": "passwrod reset",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        26
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-5",
+      "query": "หองสมุด",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        1
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-typo-6",
+      "query": "စာမေးပွဲအချိန်ဇယာ",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        21
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    }
+  ],
+  "acceptance": {
+    "overall": false,
+    "perLanguage": {
+      "en": true,
+      "th": true,
+      "mm": true,
+      "mixed": true
+    }
+  }
+}

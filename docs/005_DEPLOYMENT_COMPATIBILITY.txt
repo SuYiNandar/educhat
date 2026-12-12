@@ -1,0 +1,119 @@
+POST-EXECUTION INCIDENT HOLD: do not rerun 005. The live 42P01 preservation error supersedes the prior deployment verdict. Follow docs/005_RECOVERY_INVESTIGATION.txt and run only the single-statement read-only recovery inspection until current state is verified. The record below is historical.
+
+005 FINAL DEPLOYMENT COMPATIBILITY — 3 December 2026
+VERDICT: READY TO APPLY to the inspected deployment.
+005 SHA-256: ed5ad635a6deb857a8ca82b4b71c6f934409df27eb8055c13aabf5445394c6f7
+
+EVIDENCE READ IN FULL
+Input: docs/live-patch-preflight-result.txt
+SHA-256: 9326b00c7bda65dde36f12750ca4d39b136f6bab3a7564ff49627314d44b89b5
+All 432 lines were parsed: 430 result rows, with no skipped/truncated data rows.
+Markdown transport escaping was restored in memory; the input file is unchanged.
+All six SQL bodies AND complete definitions reproduce their supplied MD5 hashes.
+
+EXACT-MATCH VERIFICATION
+6 function signatures/results/definitions: supported by the existing 005 allowlist.
+70 column definitions, including order/types/nullability/identity/defaults: match.
+37 constraint definitions and validation states: match supported earlier-004 state.
+26 indexes, definitions/validity/readiness/owners: match.
+20 RLS policies, complete expressions/roles/commands: match.
+2 enabled trigger definitions/owners: match.
+12 ordinary postgres-owned tables: RLS enabled, FORCE RLS disabled; match.
+207 table ACL rows, 17 column ACL rows, 10 function ACL rows: inspected and replayed.
+PostgreSQL 17.12, non-superuser postgres with BYPASSRLS: supported and replayed.
+CLI migration history: absent; 005 does not create or rewrite it.
+No exported API-role memberships or invalid role flags; expected Realtime tables.
+Nine non-knowledge tables are empty; no invalid request ownership or orphan knowledge.
+
+CURRENT FUNCTION DEFINITION HASHES (accepted; no guard was weakened)
+can_view_profile:   f0f055d71006820fa7c4e267429d1163
+claim_ai_request:   642a4f85475fc3bc83045013d58f5203
+current_app_role:   388f6c32e4d42e825701390ff590e198
+finish_ai_request:  54f3d24e2859e9c614125891f86072af
+handle_new_user:    b96418e527f5619967e1959284533f9c
+touch_conversation:e4d0e3e6df5690d70d035b37f298f410
+
+PRIVILEGES HARDENED
+The actual export contains TRUNCATE/REFERENCES/TRIGGER/MAINTAIN grants, including
+all twelve tables for service_role and the knowledge tables for public-facing roles.
+005 explicitly removes those unnecessary service-role operations on the nine
+non-knowledge tables (including independent column REFERENCES). Knowledge table
+and column grants are reset for PUBLIC/anon/authenticated/service_role; only
+SELECT is regranted to authenticated/service_role. Knowledge identity-sequence
+permissions are removed without advancing/resetting their values. Postgres keeps
+ownership and administrative privileges. Existing supported trusted-server DML
+privileges on non-ledger application tables are not unnecessarily removed.
+MAINTAIN is explicitly verified on PostgreSQL 17. Global pg_maintain inheritance
+causes a safe abort. Effective checks catch residual inherited/column privileges.
+Future-object default ACLs are inspected/reported; no project-wide ALTER DEFAULT
+PRIVILEGES or unrelated schema change is introduced.
+
+DATABASE TEST RESULTS
+A new PostgreSQL 17 cluster reconstructed every exported catalog/grant row above,
+using the actual supplied function definitions. Before 005, each reconstructed
+section was compared in full against the export. Execution then used a postgres
+role with SUPERUSER=false and BYPASSRLS=true, matching the managed live role.
+005 committed successfully. Exact-definition/effective-security postflight checks
+all passed, all three diagnostics became YES, and all twelve table data fingerprints
+remained identical. This was a disposable local cluster, not a live migration.
+Fresh corrected 004 -> 005 and earlier 004 -> 005 remain compatible in regression
+coverage, including broad Supabase-style defaults, NULL/whitespace handling,
+atomic persistence, duplicates, role/ownership changes and rollback on drift.
+
+PRESERVATION BASELINE (unchanged)
+categories          8  703e6715e1a16797c4e697e318824921
+knowledge_entries  40  c9b475c59a09792a2d817252682aa781
+keywords          303  6afe565a9ea425b195280bde28b4a308
+All 351 original IDs, relationships and multilingual fields remain identical in
+replay and populated-upgrade tests; knowledge sequence state also remains unchanged.
+
+VALIDATION
+npm test: 16 tests pass.
+Real PostgreSQL 17 live-export/non-superuser-owner replay: PASS.
+Real PostgreSQL 17 two-backend collision/default-grant test: PASS.
+ESLint, TypeScript, production build: PASS. npm audit: 0 vulnerabilities.
+The live database itself remains unmodified; deployment acceptance follows below.
+
+EXACT EXECUTION INSTRUCTIONS
+1. Keep an established backup and enter a maintenance window; stop application
+   writers and privileged AI workers. Confirm 005 has not been applied since this
+   export. If schema or data changed, rerun docs/phase1-patch-preflight.sql first.
+2. In the correct Supabase project's SQL Editor, as postgres, execute the ENTIRE
+   supabase/migrations/005_phase1_security_patch.sql file ONCE. Do not select
+   fragments. Do not rerun migrations 001–004. Do not use a broad db push against
+   this project, because no CLI migration history exists.
+3. Expected: the transaction reaches COMMIT without exceptions. Lock/statement
+   timeouts or any guard/postcondition error mean STOP; ROLLBACK an aborted SQL
+   transaction if needed, save the error, and investigate instead of bypassing it.
+4. With writers still stopped, execute docs/phase1-patch-postflight.sql in full.
+   Save its consolidated result set. Expected:
+   - fail_closed_check=request_lock_check=safe_conflict_check=YES on every row.
+   - All exact-definition/security sections PASS; no FAIL or BLOCK.
+   - No client/service TRUNCATE/REFERENCES/TRIGGER/MAINTAIN on knowledge;
+     no service whole-table administrative privileges on application/ledger tables.
+   - Read-only knowledge access for authenticated/service_role; owner retained.
+   - Both AI ledger student foreign keys ON DELETE CASCADE.
+   - Knowledge counts AND hashes exactly equal the three values above.
+   - All twelve record fingerprints match the preflight captured immediately before
+     deployment. The nine other tables remain empty if no writers ran since export.
+   - Realtime still contains conversations/direct_messages; history stays absent.
+   INFO, COMPARE_WITH_PREFLIGHT and REVIEW of retained future default ACLs are
+   informational; they are not a substitute for passing all security checks.
+5. Save the deployed 005 digest, execution receipt and pre/post results privately.
+   Do not fabricate or retroactively rewrite 001–004 history. Perform the existing
+   authenticated application smoke checks before reopening normal traffic.
+
+REPRODUCE LOCAL COMPATIBILITY TESTS
+npm test
+PHASE1_PG_TEST_ROOT=/private/tmp/phase1-pg-review node tests/live-postgres.mjs
+PHASE1_PG_TEST_ROOT=/private/tmp/phase1-pg-review node tests/concurrency-postgres.mjs
+Optional PostgreSQL/pg packages reside outside the repo as described in the rollout
+record. Both scripts create only new local test clusters and accept no live DB URL.
+
+CHANGES IN THIS REVIEW
+005 and its postflight: service-role administrative/column-reference grant cleanup
+and corresponding effective checks. Exact-match guards/signatures unchanged.
+Added complete-export parser/guard regression and non-superuser PostgreSQL replay.
+Updated this verdict and rollout pointer. The supplied export, migrations 001–004,
+backup and all unrelated user changes are preserved. No live migration, row deletion,
+reset, commit, push or Phase 2 work was performed.

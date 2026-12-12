@@ -1,0 +1,3735 @@
+{
+  "base": {
+    "columns": [
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "title",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'New Chat'::text"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "session_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "role",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "needs_teacher",
+        "type": "boolean",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "false"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "categories",
+        "attname": "category_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "categories",
+        "attname": "category_name",
+        "type": "character varying(100)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "categories",
+        "attname": "description",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "conversations",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "teacher_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "conversations",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "conversation_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "sender_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "is_read",
+        "type": "boolean",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "false"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "keywords",
+        "attname": "keyword_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "entry_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "keyword_text",
+        "type": "character varying(255)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "language_code",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "entry_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "category_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "title",
+        "type": "character varying(150)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_en",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_th",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_mm",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "related_office",
+        "type": "character varying(150)",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "status",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'active'::text"
+      },
+      {
+        "table_name": "profiles",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "email",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "full_name",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "role",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "avatar_url",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "profiles",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "title",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "category",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'general'::text"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "teacher_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "name",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "description",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      }
+    ],
+    "functions": [
+      {
+        "proname": "handle_new_user",
+        "args": "",
+        "result": "trigger",
+        "body_hash": "1a08c861793a580a49024e28a49ba7e8",
+        "definition_hash": "99ffc93042110c87f153b49aab69a73a",
+        "definition": "CREATE OR REPLACE FUNCTION public.handle_new_user()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\nAS $function$\nBEGIN\n  INSERT INTO public.profiles (id, email, full_name, role)\n  VALUES (\n    NEW.id,\n    NEW.email,\n    COALESCE(NEW.raw_user_meta_data->>'full_name', 'User'),\n    COALESCE(NEW.raw_user_meta_data->>'role', 'student')\n  );\n  RETURN NEW;\nEND;\n$function$\n"
+      }
+    ],
+    "constraints": [
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_role_check",
+        "contype": "c",
+        "definition": "CHECK ((role = ANY (ARRAY['user'::text, 'assistant'::text])))"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_session_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "categories",
+        "conname": "categories_category_name_key",
+        "contype": "u",
+        "definition": "UNIQUE (category_name)"
+      },
+      {
+        "table_name": "categories",
+        "conname": "categories_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (category_id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_student_id_teacher_id_subject_id_key",
+        "contype": "u",
+        "definition": "UNIQUE (student_id, teacher_id, subject_id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE SET NULL"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_teacher_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (teacher_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_conversation_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (conversation_id) REFERENCES conversations(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_sender_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (sender_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_entry_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (entry_id) REFERENCES knowledge_entries(entry_id)"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_language_code_check",
+        "contype": "c",
+        "definition": "CHECK ((language_code = ANY (ARRAY['en'::text, 'th'::text, 'mm'::text])))"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (keyword_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_category_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (category_id) REFERENCES categories(category_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (entry_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_status_check",
+        "contype": "c",
+        "definition": "CHECK ((status = ANY (ARRAY['active'::text, 'inactive'::text])))"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_role_check",
+        "contype": "c",
+        "definition": "CHECK ((role = ANY (ARRAY['student'::text, 'teacher'::text])))"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_category_check",
+        "contype": "c",
+        "definition": "CHECK ((category = ANY (ARRAY['exam'::text, 'room'::text, 'schedule'::text, 'announcement'::text, 'general'::text])))"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_teacher_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (teacher_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_teacher_id_name_key",
+        "contype": "u",
+        "definition": "UNIQUE (teacher_id, name)"
+      }
+    ],
+    "indexes": [
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "ai_chat_sessions_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ai_chat_sessions_pkey ON public.ai_chat_sessions USING btree (id)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "idx_ai_sessions_student",
+        "indexdef": "CREATE INDEX idx_ai_sessions_student ON public.ai_chat_sessions USING btree (student_id)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "idx_ai_sessions_subject",
+        "indexdef": "CREATE INDEX idx_ai_sessions_subject ON public.ai_chat_sessions USING btree (subject_id)"
+      },
+      {
+        "tablename": "ai_messages",
+        "indexname": "ai_messages_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ai_messages_pkey ON public.ai_messages USING btree (id)"
+      },
+      {
+        "tablename": "ai_messages",
+        "indexname": "idx_ai_messages_session",
+        "indexdef": "CREATE INDEX idx_ai_messages_session ON public.ai_messages USING btree (session_id)"
+      },
+      {
+        "tablename": "categories",
+        "indexname": "categories_category_name_key",
+        "indexdef": "CREATE UNIQUE INDEX categories_category_name_key ON public.categories USING btree (category_name)"
+      },
+      {
+        "tablename": "categories",
+        "indexname": "categories_pkey",
+        "indexdef": "CREATE UNIQUE INDEX categories_pkey ON public.categories USING btree (category_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "conversations_pkey",
+        "indexdef": "CREATE UNIQUE INDEX conversations_pkey ON public.conversations USING btree (id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "conversations_student_id_teacher_id_subject_id_key",
+        "indexdef": "CREATE UNIQUE INDEX conversations_student_id_teacher_id_subject_id_key ON public.conversations USING btree (student_id, teacher_id, subject_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "idx_conversations_student",
+        "indexdef": "CREATE INDEX idx_conversations_student ON public.conversations USING btree (student_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "idx_conversations_teacher",
+        "indexdef": "CREATE INDEX idx_conversations_teacher ON public.conversations USING btree (teacher_id)"
+      },
+      {
+        "tablename": "direct_messages",
+        "indexname": "direct_messages_pkey",
+        "indexdef": "CREATE UNIQUE INDEX direct_messages_pkey ON public.direct_messages USING btree (id)"
+      },
+      {
+        "tablename": "direct_messages",
+        "indexname": "idx_direct_messages_conversation",
+        "indexdef": "CREATE INDEX idx_direct_messages_conversation ON public.direct_messages USING btree (conversation_id)"
+      },
+      {
+        "tablename": "keywords",
+        "indexname": "idx_keywords_entry",
+        "indexdef": "CREATE INDEX idx_keywords_entry ON public.keywords USING btree (entry_id)"
+      },
+      {
+        "tablename": "keywords",
+        "indexname": "keywords_pkey",
+        "indexdef": "CREATE UNIQUE INDEX keywords_pkey ON public.keywords USING btree (keyword_id)"
+      },
+      {
+        "tablename": "knowledge_entries",
+        "indexname": "idx_knowledge_category",
+        "indexdef": "CREATE INDEX idx_knowledge_category ON public.knowledge_entries USING btree (category_id)"
+      },
+      {
+        "tablename": "knowledge_entries",
+        "indexname": "knowledge_entries_pkey",
+        "indexdef": "CREATE UNIQUE INDEX knowledge_entries_pkey ON public.knowledge_entries USING btree (entry_id)"
+      },
+      {
+        "tablename": "profiles",
+        "indexname": "profiles_pkey",
+        "indexdef": "CREATE UNIQUE INDEX profiles_pkey ON public.profiles USING btree (id)"
+      },
+      {
+        "tablename": "subject_info",
+        "indexname": "idx_subject_info_subject",
+        "indexdef": "CREATE INDEX idx_subject_info_subject ON public.subject_info USING btree (subject_id)"
+      },
+      {
+        "tablename": "subject_info",
+        "indexname": "subject_info_pkey",
+        "indexdef": "CREATE UNIQUE INDEX subject_info_pkey ON public.subject_info USING btree (id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "idx_subjects_teacher",
+        "indexdef": "CREATE INDEX idx_subjects_teacher ON public.subjects USING btree (teacher_id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "subjects_pkey",
+        "indexdef": "CREATE UNIQUE INDEX subjects_pkey ON public.subjects USING btree (id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "subjects_teacher_id_name_key",
+        "indexdef": "CREATE UNIQUE INDEX subjects_teacher_id_name_key ON public.subjects USING btree (teacher_id, name)"
+      }
+    ],
+    "policies": [
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "Students can create sessions",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "(auth.uid() = student_id)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "Students can delete own sessions",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "DELETE",
+        "qual": "(auth.uid() = student_id)",
+        "with_check": null
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "Students can update own sessions",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "UPDATE",
+        "qual": "(auth.uid() = student_id)",
+        "with_check": null
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "Students can view own sessions",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "SELECT",
+        "qual": "(auth.uid() = student_id)",
+        "with_check": null
+      },
+      {
+        "tablename": "ai_messages",
+        "policyname": "Students can insert messages",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "(EXISTS ( SELECT 1\n   FROM ai_chat_sessions\n  WHERE ((ai_chat_sessions.id = ai_messages.session_id) AND (ai_chat_sessions.student_id = auth.uid()))))"
+      },
+      {
+        "tablename": "ai_messages",
+        "policyname": "Students can view own messages",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\n   FROM ai_chat_sessions\n  WHERE ((ai_chat_sessions.id = ai_messages.session_id) AND (ai_chat_sessions.student_id = auth.uid()))))",
+        "with_check": null
+      },
+      {
+        "tablename": "categories",
+        "policyname": "Authenticated users can read categories",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "conversations",
+        "policyname": "Participants can update conversations",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "UPDATE",
+        "qual": "((auth.uid() = student_id) OR (auth.uid() = teacher_id))",
+        "with_check": null
+      },
+      {
+        "tablename": "conversations",
+        "policyname": "Participants can view conversations",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "SELECT",
+        "qual": "((auth.uid() = student_id) OR (auth.uid() = teacher_id))",
+        "with_check": null
+      },
+      {
+        "tablename": "conversations",
+        "policyname": "Students can create conversations",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "(auth.uid() = student_id)"
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "Participants can send direct messages",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((auth.uid() = sender_id) AND (EXISTS ( SELECT 1\n   FROM conversations\n  WHERE ((conversations.id = direct_messages.conversation_id) AND ((conversations.student_id = auth.uid()) OR (conversations.teacher_id = auth.uid()))))))"
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "Participants can view direct messages",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\n   FROM conversations\n  WHERE ((conversations.id = direct_messages.conversation_id) AND ((conversations.student_id = auth.uid()) OR (conversations.teacher_id = auth.uid())))))",
+        "with_check": null
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "Recipients can update read status",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "UPDATE",
+        "qual": "(EXISTS ( SELECT 1\n   FROM conversations\n  WHERE ((conversations.id = direct_messages.conversation_id) AND ((conversations.student_id = auth.uid()) OR (conversations.teacher_id = auth.uid())))))",
+        "with_check": null
+      },
+      {
+        "tablename": "keywords",
+        "policyname": "Authenticated users can read keywords",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "knowledge_entries",
+        "policyname": "Authenticated users can read knowledge_entries",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "profiles",
+        "policyname": "Anyone can view profiles",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "profiles",
+        "policyname": "Users can update own profile",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "UPDATE",
+        "qual": "(auth.uid() = id)",
+        "with_check": null
+      },
+      {
+        "tablename": "subject_info",
+        "policyname": "Anyone can view subject info",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "subject_info",
+        "policyname": "Teachers can delete subject info",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "DELETE",
+        "qual": "(EXISTS ( SELECT 1\n   FROM subjects\n  WHERE ((subjects.id = subject_info.subject_id) AND (subjects.teacher_id = auth.uid()))))",
+        "with_check": null
+      },
+      {
+        "tablename": "subject_info",
+        "policyname": "Teachers can insert subject info",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "(EXISTS ( SELECT 1\n   FROM subjects\n  WHERE ((subjects.id = subject_info.subject_id) AND (subjects.teacher_id = auth.uid()))))"
+      },
+      {
+        "tablename": "subject_info",
+        "policyname": "Teachers can update subject info",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "UPDATE",
+        "qual": "(EXISTS ( SELECT 1\n   FROM subjects\n  WHERE ((subjects.id = subject_info.subject_id) AND (subjects.teacher_id = auth.uid()))))",
+        "with_check": null
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "Anyone can view subjects",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "Teachers can delete own subjects",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "DELETE",
+        "qual": "(auth.uid() = teacher_id)",
+        "with_check": null
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "Teachers can insert own subjects",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "(auth.uid() = teacher_id)"
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "Teachers can update own subjects",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "public"
+        ],
+        "cmd": "UPDATE",
+        "qual": "(auth.uid() = teacher_id)",
+        "with_check": null
+      }
+    ],
+    "triggers": [
+      {
+        "relname": "users",
+        "tgname": "on_auth_user_created",
+        "definition": "CREATE TRIGGER on_auth_user_created AFTER INSERT ON auth.users FOR EACH ROW EXECUTE FUNCTION handle_new_user()"
+      }
+    ],
+    "hashes": [
+      {
+        "name": "categories",
+        "count": 8,
+        "hash": "703e6715e1a16797c4e697e318824921"
+      },
+      {
+        "name": "knowledge_entries",
+        "count": 40,
+        "hash": "c9b475c59a09792a2d817252682aa781"
+      },
+      {
+        "name": "keywords",
+        "count": 303,
+        "hash": "6afe565a9ea425b195280bde28b4a308"
+      }
+    ]
+  },
+  "original": {
+    "columns": [
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "request_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "session_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "message",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "status",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "attempt_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "started_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "response",
+        "type": "jsonb",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "title",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'New Chat'::text"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "session_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "role",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "needs_teacher",
+        "type": "boolean",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "false"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_usage_events",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_usage_events",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "categories",
+        "attname": "category_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "categories",
+        "attname": "category_name",
+        "type": "character varying(100)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "categories",
+        "attname": "description",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "conversations",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "teacher_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "conversations",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "conversation_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "sender_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "is_read",
+        "type": "boolean",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "false"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "keywords",
+        "attname": "keyword_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "entry_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "keyword_text",
+        "type": "character varying(255)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "language_code",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "entry_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "category_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "title",
+        "type": "character varying(150)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_en",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_th",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_mm",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "related_office",
+        "type": "character varying(150)",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "status",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'active'::text"
+      },
+      {
+        "table_name": "profiles",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "email",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "full_name",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "role",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "avatar_url",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "profiles",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "title",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "category",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'general'::text"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "teacher_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "name",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "description",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      }
+    ],
+    "functions": [
+      {
+        "proname": "can_view_profile",
+        "args": "target uuid",
+        "result": "boolean",
+        "body_hash": "9273215bca6dec5d0d1a6f8583099a65",
+        "definition_hash": "f0f055d71006820fa7c4e267429d1163",
+        "definition": "CREATE OR REPLACE FUNCTION public.can_view_profile(target uuid)\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n SELECT auth.uid() IS NOT NULL AND (target=auth.uid()\n OR EXISTS(SELECT 1 FROM public.profiles WHERE id=target AND role='teacher')\n OR EXISTS(SELECT 1 FROM public.conversations WHERE\n (student_id=target AND teacher_id=auth.uid()) OR (teacher_id=target AND student_id=auth.uid())))\n$function$\n"
+      },
+      {
+        "proname": "claim_ai_request",
+        "args": "p_request uuid, p_session uuid, p_message text, p_attempt uuid",
+        "result": "jsonb",
+        "body_hash": "32992faac6ca0a5aafa77b350f4720ed",
+        "definition_hash": "642a4f85475fc3bc83045013d58f5203",
+        "definition": "CREATE OR REPLACE FUNCTION public.claim_ai_request(p_request uuid, p_session uuid, p_message text, p_attempt uuid)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nDECLARE r public.ai_chat_requests; BEGIN\n IF auth.uid() IS NULL OR public.current_app_role()<>'student' THEN RAISE EXCEPTION 'forbidden'; END IF;\n PERFORM pg_advisory_xact_lock(hashtextextended(auth.uid()::text,0));\n IF NOT EXISTS(SELECT 1 FROM public.ai_chat_sessions WHERE id=p_session AND student_id=auth.uid()) THEN RAISE EXCEPTION 'forbidden'; END IF;\n SELECT * INTO r FROM public.ai_chat_requests WHERE request_id=p_request FOR UPDATE;\n IF FOUND THEN\n  IF r.student_id<>auth.uid() OR r.session_id<>p_session OR r.message<>p_message THEN RETURN jsonb_build_object('state','conflict'); END IF;\n  IF r.status='complete' THEN RETURN jsonb_build_object('state','complete','response',r.response); END IF;\n  IF r.status='pending' AND r.started_at>now()-interval '90 seconds' THEN RETURN jsonb_build_object('state','busy'); END IF;\n END IF;\n IF EXISTS(SELECT 1 FROM public.ai_chat_requests WHERE session_id=p_session AND status='pending' AND started_at>now()-interval '90 seconds') THEN RETURN jsonb_build_object('state','busy'); END IF;\n IF (SELECT count(*) FROM public.ai_usage_events WHERE student_id=auth.uid() AND created_at>now()-interval '1 minute')>=6\n OR (SELECT count(*) FROM public.ai_usage_events WHERE student_id=auth.uid() AND created_at>now()-interval '1 day')>=100 THEN RETURN jsonb_build_object('state','limited'); END IF;\n INSERT INTO public.ai_usage_events(student_id) VALUES(auth.uid());\n INSERT INTO public.ai_chat_requests(request_id,student_id,session_id,message,status,attempt_id)\n VALUES(p_request,auth.uid(),p_session,p_message,'pending',p_attempt)\n ON CONFLICT(request_id) DO UPDATE SET status='pending',attempt_id=p_attempt,started_at=now();\n RETURN jsonb_build_object('state','claimed'); END $function$\n"
+      },
+      {
+        "proname": "current_app_role",
+        "args": "",
+        "result": "text",
+        "body_hash": "2c48d7d57f43c3d14a0545b8af362d5e",
+        "definition_hash": "388f6c32e4d42e825701390ff590e198",
+        "definition": "CREATE OR REPLACE FUNCTION public.current_app_role()\n RETURNS text\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n  SELECT role FROM public.profiles WHERE id = (SELECT auth.uid())\n$function$\n"
+      },
+      {
+        "proname": "finish_ai_request",
+        "args": "p_request uuid, p_attempt uuid, p_text text, p_needs_teacher boolean",
+        "result": "jsonb",
+        "body_hash": "040e26286538a44139c9f32a067494fa",
+        "definition_hash": "54f3d24e2859e9c614125891f86072af",
+        "definition": "CREATE OR REPLACE FUNCTION public.finish_ai_request(p_request uuid, p_attempt uuid, p_text text, p_needs_teacher boolean)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nDECLARE r public.ai_chat_requests; u public.ai_messages; a public.ai_messages; result jsonb; BEGIN\n SELECT * INTO r FROM public.ai_chat_requests WHERE request_id=p_request FOR UPDATE;\n IF NOT FOUND OR r.attempt_id<>p_attempt OR r.status<>'pending' THEN RAISE EXCEPTION 'invalid attempt'; END IF;\n IF length(btrim(p_text)) NOT BETWEEN 1 AND 12000 OR p_needs_teacher IS NULL THEN RAISE EXCEPTION 'invalid response'; END IF;\n INSERT INTO public.ai_messages(session_id,role,content,created_at) VALUES(r.session_id,'user',r.message,clock_timestamp()) RETURNING * INTO u;\n INSERT INTO public.ai_messages(session_id,role,content,needs_teacher,created_at) VALUES(r.session_id,'assistant',p_text,p_needs_teacher,greatest(clock_timestamp(),u.created_at+interval '1 microsecond')) RETURNING * INTO a;\n UPDATE public.ai_chat_sessions SET updated_at=now(),title=CASE WHEN title='New Chat' THEN left(r.message,50) ELSE title END WHERE id=r.session_id;\n IF NOT FOUND THEN RAISE EXCEPTION 'session missing'; END IF;\n result=jsonb_build_object('content',p_text,'needsTeacher',p_needs_teacher,'userMessage',to_jsonb(u),'assistantMessage',to_jsonb(a));\n UPDATE public.ai_chat_requests SET status='complete',response=result WHERE request_id=p_request;\n RETURN result; END $function$\n"
+      },
+      {
+        "proname": "handle_new_user",
+        "args": "",
+        "result": "trigger",
+        "body_hash": "65bdb2c15346dfa7848457cae0e9c859",
+        "definition_hash": "b96418e527f5619967e1959284533f9c",
+        "definition": "CREATE OR REPLACE FUNCTION public.handle_new_user()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nBEGIN\n  INSERT INTO public.profiles(id,email,full_name,role)\n  VALUES(NEW.id,NEW.email,COALESCE(NEW.raw_user_meta_data->>'full_name','User'),'student');\n  RETURN NEW;\nEND $function$\n"
+      },
+      {
+        "proname": "touch_conversation",
+        "args": "",
+        "result": "trigger",
+        "body_hash": "f92dbb7c0998de2c01cd28d3db02a05a",
+        "definition_hash": "e4d0e3e6df5690d70d035b37f298f410",
+        "definition": "CREATE OR REPLACE FUNCTION public.touch_conversation()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nBEGIN UPDATE public.conversations SET updated_at=now() WHERE id=NEW.conversation_id; RETURN NEW; END $function$\n"
+      }
+    ],
+    "constraints": [
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_message_check",
+        "contype": "c",
+        "definition": "CHECK (((length(message) >= 1) AND (length(message) <= 4000)))"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (request_id)"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_session_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_status_check",
+        "contype": "c",
+        "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'complete'::text, 'failed'::text])))"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id)"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_role_check",
+        "contype": "c",
+        "definition": "CHECK ((role = ANY (ARRAY['user'::text, 'assistant'::text])))"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_session_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_usage_events",
+        "conname": "ai_usage_events_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id)"
+      },
+      {
+        "table_name": "categories",
+        "conname": "categories_category_name_key",
+        "contype": "u",
+        "definition": "UNIQUE (category_name)"
+      },
+      {
+        "table_name": "categories",
+        "conname": "categories_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (category_id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_student_id_teacher_id_subject_id_key",
+        "contype": "u",
+        "definition": "UNIQUE (student_id, teacher_id, subject_id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE SET NULL"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_teacher_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (teacher_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_conversation_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (conversation_id) REFERENCES conversations(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_sender_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (sender_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_entry_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (entry_id) REFERENCES knowledge_entries(entry_id)"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_language_code_check",
+        "contype": "c",
+        "definition": "CHECK ((language_code = ANY (ARRAY['en'::text, 'th'::text, 'mm'::text])))"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (keyword_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_category_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (category_id) REFERENCES categories(category_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (entry_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_status_check",
+        "contype": "c",
+        "definition": "CHECK ((status = ANY (ARRAY['active'::text, 'inactive'::text])))"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_role_check",
+        "contype": "c",
+        "definition": "CHECK ((role = ANY (ARRAY['student'::text, 'teacher'::text])))"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_category_check",
+        "contype": "c",
+        "definition": "CHECK ((category = ANY (ARRAY['exam'::text, 'room'::text, 'schedule'::text, 'announcement'::text, 'general'::text])))"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_teacher_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (teacher_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_teacher_id_name_key",
+        "contype": "u",
+        "definition": "UNIQUE (teacher_id, name)"
+      }
+    ],
+    "indexes": [
+      {
+        "tablename": "ai_chat_requests",
+        "indexname": "ai_chat_requests_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ai_chat_requests_pkey ON public.ai_chat_requests USING btree (request_id)"
+      },
+      {
+        "tablename": "ai_chat_requests",
+        "indexname": "ai_requests_usage",
+        "indexdef": "CREATE INDEX ai_requests_usage ON public.ai_chat_requests USING btree (student_id, started_at)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "ai_chat_sessions_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ai_chat_sessions_pkey ON public.ai_chat_sessions USING btree (id)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "idx_ai_sessions_student",
+        "indexdef": "CREATE INDEX idx_ai_sessions_student ON public.ai_chat_sessions USING btree (student_id)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "idx_ai_sessions_subject",
+        "indexdef": "CREATE INDEX idx_ai_sessions_subject ON public.ai_chat_sessions USING btree (subject_id)"
+      },
+      {
+        "tablename": "ai_messages",
+        "indexname": "ai_messages_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ai_messages_pkey ON public.ai_messages USING btree (id)"
+      },
+      {
+        "tablename": "ai_messages",
+        "indexname": "idx_ai_messages_session",
+        "indexdef": "CREATE INDEX idx_ai_messages_session ON public.ai_messages USING btree (session_id)"
+      },
+      {
+        "tablename": "ai_usage_events",
+        "indexname": "ai_usage_budget",
+        "indexdef": "CREATE INDEX ai_usage_budget ON public.ai_usage_events USING btree (student_id, created_at)"
+      },
+      {
+        "tablename": "categories",
+        "indexname": "categories_category_name_key",
+        "indexdef": "CREATE UNIQUE INDEX categories_category_name_key ON public.categories USING btree (category_name)"
+      },
+      {
+        "tablename": "categories",
+        "indexname": "categories_pkey",
+        "indexdef": "CREATE UNIQUE INDEX categories_pkey ON public.categories USING btree (category_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "conversations_pkey",
+        "indexdef": "CREATE UNIQUE INDEX conversations_pkey ON public.conversations USING btree (id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "conversations_student_id_teacher_id_subject_id_key",
+        "indexdef": "CREATE UNIQUE INDEX conversations_student_id_teacher_id_subject_id_key ON public.conversations USING btree (student_id, teacher_id, subject_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "idx_conversations_student",
+        "indexdef": "CREATE INDEX idx_conversations_student ON public.conversations USING btree (student_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "idx_conversations_teacher",
+        "indexdef": "CREATE INDEX idx_conversations_teacher ON public.conversations USING btree (teacher_id)"
+      },
+      {
+        "tablename": "direct_messages",
+        "indexname": "direct_messages_pkey",
+        "indexdef": "CREATE UNIQUE INDEX direct_messages_pkey ON public.direct_messages USING btree (id)"
+      },
+      {
+        "tablename": "direct_messages",
+        "indexname": "idx_direct_messages_conversation",
+        "indexdef": "CREATE INDEX idx_direct_messages_conversation ON public.direct_messages USING btree (conversation_id)"
+      },
+      {
+        "tablename": "keywords",
+        "indexname": "idx_keywords_entry",
+        "indexdef": "CREATE INDEX idx_keywords_entry ON public.keywords USING btree (entry_id)"
+      },
+      {
+        "tablename": "keywords",
+        "indexname": "keywords_pkey",
+        "indexdef": "CREATE UNIQUE INDEX keywords_pkey ON public.keywords USING btree (keyword_id)"
+      },
+      {
+        "tablename": "knowledge_entries",
+        "indexname": "idx_knowledge_category",
+        "indexdef": "CREATE INDEX idx_knowledge_category ON public.knowledge_entries USING btree (category_id)"
+      },
+      {
+        "tablename": "knowledge_entries",
+        "indexname": "knowledge_entries_pkey",
+        "indexdef": "CREATE UNIQUE INDEX knowledge_entries_pkey ON public.knowledge_entries USING btree (entry_id)"
+      },
+      {
+        "tablename": "profiles",
+        "indexname": "profiles_pkey",
+        "indexdef": "CREATE UNIQUE INDEX profiles_pkey ON public.profiles USING btree (id)"
+      },
+      {
+        "tablename": "subject_info",
+        "indexname": "idx_subject_info_subject",
+        "indexdef": "CREATE INDEX idx_subject_info_subject ON public.subject_info USING btree (subject_id)"
+      },
+      {
+        "tablename": "subject_info",
+        "indexname": "subject_info_pkey",
+        "indexdef": "CREATE UNIQUE INDEX subject_info_pkey ON public.subject_info USING btree (id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "idx_subjects_teacher",
+        "indexdef": "CREATE INDEX idx_subjects_teacher ON public.subjects USING btree (teacher_id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "subjects_pkey",
+        "indexdef": "CREATE UNIQUE INDEX subjects_pkey ON public.subjects USING btree (id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "subjects_teacher_id_name_key",
+        "indexdef": "CREATE UNIQUE INDEX subjects_teacher_id_name_key ON public.subjects USING btree (teacher_id, name)"
+      }
+    ],
+    "policies": [
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_delete",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "DELETE",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "with_check": null
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "with_check": null
+      },
+      {
+        "tablename": "ai_messages",
+        "policyname": "ai_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\n   FROM ai_chat_sessions s\n  WHERE ((s.id = ai_messages.session_id) AND (s.student_id = ( SELECT auth.uid() AS uid)))))",
+        "with_check": null
+      },
+      {
+        "tablename": "categories",
+        "policyname": "Authenticated users can read categories",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "conversations",
+        "policyname": "conversation_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text) AND (student_id <> teacher_id) AND (EXISTS ( SELECT 1\n   FROM profiles p\n  WHERE ((p.id = conversations.teacher_id) AND (p.role = 'teacher'::text)))) AND ((subject_id IS NULL) OR (EXISTS ( SELECT 1\n   FROM subjects s\n  WHERE ((s.id = conversations.subject_id) AND (s.teacher_id = conversations.teacher_id))))))"
+      },
+      {
+        "tablename": "conversations",
+        "policyname": "conversation_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) OR (teacher_id = ( SELECT auth.uid() AS uid)))",
+        "with_check": null
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "dm_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((sender_id = ( SELECT auth.uid() AS uid)) AND ((length(btrim(content)) >= 1) AND (length(btrim(content)) <= 4000)) AND (NOT is_read) AND (EXISTS ( SELECT 1\n   FROM conversations c\n  WHERE ((c.id = direct_messages.conversation_id) AND ((c.student_id = ( SELECT auth.uid() AS uid)) OR (c.teacher_id = ( SELECT auth.uid() AS uid)))))))"
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "dm_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\n   FROM conversations c\n  WHERE ((c.id = direct_messages.conversation_id) AND ((c.student_id = ( SELECT auth.uid() AS uid)) OR (c.teacher_id = ( SELECT auth.uid() AS uid))))))",
+        "with_check": null
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "dm_read_status",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "UPDATE",
+        "qual": "((sender_id <> ( SELECT auth.uid() AS uid)) AND (EXISTS ( SELECT 1\n   FROM conversations c\n  WHERE ((c.id = direct_messages.conversation_id) AND ((c.student_id = ( SELECT auth.uid() AS uid)) OR (c.teacher_id = ( SELECT auth.uid() AS uid)))))))",
+        "with_check": "((is_read = true) AND (sender_id <> ( SELECT auth.uid() AS uid)))"
+      },
+      {
+        "tablename": "keywords",
+        "policyname": "Authenticated users can read keywords",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "knowledge_entries",
+        "policyname": "Authenticated users can read knowledge_entries",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "profiles",
+        "policyname": "profile_edit",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "UPDATE",
+        "qual": "(id = ( SELECT auth.uid() AS uid))",
+        "with_check": "(id = ( SELECT auth.uid() AS uid))"
+      },
+      {
+        "tablename": "profiles",
+        "policyname": "profile_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "can_view_profile(id)",
+        "with_check": null
+      },
+      {
+        "tablename": "subject_info",
+        "policyname": "info_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "subject_info",
+        "policyname": "info_write",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "ALL",
+        "qual": "((current_app_role() = 'teacher'::text) AND (EXISTS ( SELECT 1\n   FROM subjects s\n  WHERE ((s.id = subject_info.subject_id) AND (s.teacher_id = ( SELECT auth.uid() AS uid))))))",
+        "with_check": "((current_app_role() = 'teacher'::text) AND (EXISTS ( SELECT 1\n   FROM subjects s\n  WHERE ((s.id = subject_info.subject_id) AND (s.teacher_id = ( SELECT auth.uid() AS uid))))))"
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "subject_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((teacher_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'teacher'::text))"
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "subject_delete",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "DELETE",
+        "qual": "((teacher_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'teacher'::text))",
+        "with_check": null
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "subject_edit",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "UPDATE",
+        "qual": "((teacher_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'teacher'::text))",
+        "with_check": "((teacher_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'teacher'::text))"
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "subject_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      }
+    ],
+    "triggers": [
+      {
+        "relname": "direct_messages",
+        "tgname": "dm_touch",
+        "definition": "CREATE TRIGGER dm_touch AFTER INSERT ON public.direct_messages FOR EACH ROW EXECUTE FUNCTION touch_conversation()"
+      },
+      {
+        "relname": "users",
+        "tgname": "on_auth_user_created",
+        "definition": "CREATE TRIGGER on_auth_user_created AFTER INSERT ON auth.users FOR EACH ROW EXECUTE FUNCTION handle_new_user()"
+      }
+    ],
+    "hashes": [
+      {
+        "name": "categories",
+        "count": 8,
+        "hash": "703e6715e1a16797c4e697e318824921"
+      },
+      {
+        "name": "knowledge_entries",
+        "count": 40,
+        "hash": "c9b475c59a09792a2d817252682aa781"
+      },
+      {
+        "name": "keywords",
+        "count": 303,
+        "hash": "6afe565a9ea425b195280bde28b4a308"
+      }
+    ]
+  },
+  "corrected": {
+    "columns": [
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "request_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "session_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "message",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "status",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "attempt_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "started_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "attname": "response",
+        "type": "jsonb",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "title",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'New Chat'::text"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "session_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "role",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "needs_teacher",
+        "type": "boolean",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "false"
+      },
+      {
+        "table_name": "ai_messages",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "ai_usage_events",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "ai_usage_events",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "categories",
+        "attname": "category_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "categories",
+        "attname": "category_name",
+        "type": "character varying(100)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "categories",
+        "attname": "description",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "conversations",
+        "attname": "student_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "teacher_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "conversations",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "conversations",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "conversation_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "sender_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "is_read",
+        "type": "boolean",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "false"
+      },
+      {
+        "table_name": "direct_messages",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "keywords",
+        "attname": "keyword_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "entry_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "keyword_text",
+        "type": "character varying(255)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "keywords",
+        "attname": "language_code",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "entry_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "d",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "category_id",
+        "type": "integer",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "title",
+        "type": "character varying(150)",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_en",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_th",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "answer_mm",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "related_office",
+        "type": "character varying(150)",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "knowledge_entries",
+        "attname": "status",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'active'::text"
+      },
+      {
+        "table_name": "profiles",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "email",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "full_name",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "role",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "avatar_url",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "profiles",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "profiles",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "subject_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "title",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "content",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "category",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "'general'::text"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subject_info",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "gen_random_uuid()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "teacher_id",
+        "type": "uuid",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "name",
+        "type": "text",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "description",
+        "type": "text",
+        "attnotnull": false,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": null
+      },
+      {
+        "table_name": "subjects",
+        "attname": "created_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      },
+      {
+        "table_name": "subjects",
+        "attname": "updated_at",
+        "type": "timestamp with time zone",
+        "attnotnull": true,
+        "attidentity": "",
+        "attgenerated": "",
+        "default_expr": "now()"
+      }
+    ],
+    "functions": [
+      {
+        "proname": "can_view_profile",
+        "args": "target uuid",
+        "result": "boolean",
+        "body_hash": "9273215bca6dec5d0d1a6f8583099a65",
+        "definition_hash": "f0f055d71006820fa7c4e267429d1163",
+        "definition": "CREATE OR REPLACE FUNCTION public.can_view_profile(target uuid)\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n SELECT auth.uid() IS NOT NULL AND (target=auth.uid()\n OR EXISTS(SELECT 1 FROM public.profiles WHERE id=target AND role='teacher')\n OR EXISTS(SELECT 1 FROM public.conversations WHERE\n (student_id=target AND teacher_id=auth.uid()) OR (teacher_id=target AND student_id=auth.uid())))\n$function$\n"
+      },
+      {
+        "proname": "claim_ai_request",
+        "args": "p_request uuid, p_session uuid, p_message text, p_attempt uuid",
+        "result": "jsonb",
+        "body_hash": "b8ce139a621fe0b9deaa9daa3021da1c",
+        "definition_hash": "2c82cd345f0bfe01d72b2dab09cba874",
+        "definition": "CREATE OR REPLACE FUNCTION public.claim_ai_request(p_request uuid, p_session uuid, p_message text, p_attempt uuid)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nDECLARE r public.ai_chat_requests; trusted_role text; existing_request boolean; BEGIN\n IF auth.uid() IS NULL OR public.current_app_role() IS DISTINCT FROM 'student' THEN RAISE EXCEPTION 'forbidden'; END IF;\n IF p_request IS NULL OR p_session IS NULL OR p_attempt IS NULL OR p_message IS NULL\n OR length(p_message) NOT BETWEEN 1 AND 4000 OR p_message !~ '[^[:space:]]' THEN RAISE EXCEPTION 'invalid request'; END IF;\n -- Global request lock precedes the per-student budget lock. Different students\n -- colliding on one UUID cannot both observe an absent row then overwrite it.\n PERFORM pg_advisory_xact_lock(hashtextextended('ai-request:'||p_request::text,0));\n PERFORM pg_advisory_xact_lock(hashtextextended('ai-user:'||auth.uid()::text,0));\n SELECT * INTO r FROM public.ai_chat_requests WHERE request_id=p_request FOR UPDATE;\n existing_request := FOUND;\n -- Match finish's row -> profile -> session lock order.\n SELECT role INTO trusted_role FROM public.profiles WHERE id=auth.uid() FOR SHARE;\n IF trusted_role IS DISTINCT FROM 'student' THEN RAISE EXCEPTION 'forbidden'; END IF;\n PERFORM 1 FROM public.ai_chat_sessions WHERE id=p_session AND student_id=auth.uid() FOR SHARE;\n IF NOT FOUND THEN RAISE EXCEPTION 'forbidden'; END IF;\n IF existing_request THEN\n  IF r.student_id IS DISTINCT FROM auth.uid() OR r.session_id IS DISTINCT FROM p_session OR r.message IS DISTINCT FROM p_message THEN RETURN jsonb_build_object('state','conflict'); END IF;\n  IF r.status='complete' THEN RETURN jsonb_build_object('state','complete','response',r.response); END IF;\n  IF r.status='pending' AND r.started_at>clock_timestamp()-interval '90 seconds' THEN RETURN jsonb_build_object('state','busy'); END IF;\n END IF;\n IF EXISTS(SELECT 1 FROM public.ai_chat_requests WHERE session_id=p_session AND status='pending' AND started_at>clock_timestamp()-interval '90 seconds') THEN RETURN jsonb_build_object('state','busy'); END IF;\n IF (SELECT count(*) FROM public.ai_usage_events WHERE student_id=auth.uid() AND created_at>clock_timestamp()-interval '1 minute')>=6\n OR (SELECT count(*) FROM public.ai_usage_events WHERE student_id=auth.uid() AND created_at>clock_timestamp()-interval '1 day')>=100 THEN RETURN jsonb_build_object('state','limited'); END IF;\n IF existing_request THEN\n  UPDATE public.ai_chat_requests SET status='pending',attempt_id=p_attempt,started_at=clock_timestamp()\n  WHERE request_id=p_request AND student_id=auth.uid() AND session_id=p_session AND message=p_message\n    AND (status='failed' OR (status='pending' AND started_at<=clock_timestamp()-interval '90 seconds'));\n ELSE\n  -- Defense against inserts by privileged code not participating in advisory locks.\n  -- DO NOTHING can never modify the conflicting row, including its owner/session.\n  INSERT INTO public.ai_chat_requests(request_id,student_id,session_id,message,status,attempt_id,started_at,created_at)\n  VALUES(p_request,auth.uid(),p_session,p_message,'pending',p_attempt,clock_timestamp(),clock_timestamp())\n  ON CONFLICT(request_id) DO NOTHING;\n END IF;\n IF NOT FOUND THEN RETURN jsonb_build_object('state','conflict'); END IF;\n INSERT INTO public.ai_usage_events(student_id,created_at) VALUES(auth.uid(),clock_timestamp());\n RETURN jsonb_build_object('state','claimed'); END $function$\n"
+      },
+      {
+        "proname": "current_app_role",
+        "args": "",
+        "result": "text",
+        "body_hash": "2c48d7d57f43c3d14a0545b8af362d5e",
+        "definition_hash": "388f6c32e4d42e825701390ff590e198",
+        "definition": "CREATE OR REPLACE FUNCTION public.current_app_role()\n RETURNS text\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO ''\nAS $function$\n  SELECT role FROM public.profiles WHERE id = (SELECT auth.uid())\n$function$\n"
+      },
+      {
+        "proname": "finish_ai_request",
+        "args": "p_request uuid, p_attempt uuid, p_text text, p_needs_teacher boolean",
+        "result": "jsonb",
+        "body_hash": "2b0dfc69b24503ec966e4d5ed4a72d12",
+        "definition_hash": "7bcd528da21fd1471e8800ac18b73cec",
+        "definition": "CREATE OR REPLACE FUNCTION public.finish_ai_request(p_request uuid, p_attempt uuid, p_text text, p_needs_teacher boolean)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nDECLARE r public.ai_chat_requests; u public.ai_messages; a public.ai_messages; result jsonb; trusted_role text; BEGIN\n SELECT * INTO r FROM public.ai_chat_requests WHERE request_id=p_request FOR UPDATE;\n IF NOT FOUND OR p_attempt IS NULL OR r.attempt_id IS DISTINCT FROM p_attempt OR r.status IS DISTINCT FROM 'pending'\n OR r.started_at<=clock_timestamp()-interval '90 seconds' THEN RAISE EXCEPTION 'invalid attempt'; END IF;\n IF p_text IS NULL OR length(p_text) NOT BETWEEN 1 AND 12000\n OR p_text !~ U&'[^[:space:]\\0085\\00A0\\1680\\2000-\\200A\\2028\\2029\\202F\\205F\\3000\\FEFF]'\n OR p_needs_teacher IS NULL THEN RAISE EXCEPTION 'invalid response'; END IF;\n -- Completion uses the request's trusted owner, never service JWT metadata.\n -- SHARE blocks role revocation during completion; UPDATE locks ownership/deletion.\n SELECT role INTO trusted_role FROM public.profiles WHERE id=r.student_id FOR SHARE;\n IF trusted_role IS DISTINCT FROM 'student' THEN RAISE EXCEPTION 'forbidden'; END IF;\n PERFORM 1 FROM public.ai_chat_sessions WHERE id=r.session_id AND student_id=r.student_id FOR UPDATE;\n IF NOT FOUND THEN RAISE EXCEPTION 'forbidden'; END IF;\n INSERT INTO public.ai_messages(session_id,role,content,created_at) VALUES(r.session_id,'user',r.message,clock_timestamp()) RETURNING * INTO u;\n INSERT INTO public.ai_messages(session_id,role,content,needs_teacher,created_at) VALUES(r.session_id,'assistant',p_text,p_needs_teacher,greatest(clock_timestamp(),u.created_at+interval '1 microsecond')) RETURNING * INTO a;\n UPDATE public.ai_chat_sessions SET updated_at=now(),title=CASE WHEN title='New Chat' THEN left(r.message,50) ELSE title END WHERE id=r.session_id;\n IF NOT FOUND THEN RAISE EXCEPTION 'session missing'; END IF;\n result=jsonb_build_object('content',p_text,'needsTeacher',p_needs_teacher,'userMessage',to_jsonb(u),'assistantMessage',to_jsonb(a));\n UPDATE public.ai_chat_requests SET status='complete',response=result WHERE request_id=p_request;\n RETURN result; END $function$\n"
+      },
+      {
+        "proname": "handle_new_user",
+        "args": "",
+        "result": "trigger",
+        "body_hash": "65bdb2c15346dfa7848457cae0e9c859",
+        "definition_hash": "b96418e527f5619967e1959284533f9c",
+        "definition": "CREATE OR REPLACE FUNCTION public.handle_new_user()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nBEGIN\n  INSERT INTO public.profiles(id,email,full_name,role)\n  VALUES(NEW.id,NEW.email,COALESCE(NEW.raw_user_meta_data->>'full_name','User'),'student');\n  RETURN NEW;\nEND $function$\n"
+      },
+      {
+        "proname": "touch_conversation",
+        "args": "",
+        "result": "trigger",
+        "body_hash": "f92dbb7c0998de2c01cd28d3db02a05a",
+        "definition_hash": "e4d0e3e6df5690d70d035b37f298f410",
+        "definition": "CREATE OR REPLACE FUNCTION public.touch_conversation()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\nBEGIN UPDATE public.conversations SET updated_at=now() WHERE id=NEW.conversation_id; RETURN NEW; END $function$\n"
+      }
+    ],
+    "constraints": [
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_message_check",
+        "contype": "c",
+        "definition": "CHECK ((((length(message) >= 1) AND (length(message) <= 4000)) AND (message ~ '[^[:space:]]'::text)))"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (request_id)"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_session_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_status_check",
+        "contype": "c",
+        "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'complete'::text, 'failed'::text])))"
+      },
+      {
+        "table_name": "ai_chat_requests",
+        "conname": "ai_chat_requests_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_chat_sessions",
+        "conname": "ai_chat_sessions_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_role_check",
+        "contype": "c",
+        "definition": "CHECK ((role = ANY (ARRAY['user'::text, 'assistant'::text])))"
+      },
+      {
+        "table_name": "ai_messages",
+        "conname": "ai_messages_session_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (session_id) REFERENCES ai_chat_sessions(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "ai_usage_events",
+        "conname": "ai_usage_events_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "categories",
+        "conname": "categories_category_name_key",
+        "contype": "u",
+        "definition": "UNIQUE (category_name)"
+      },
+      {
+        "table_name": "categories",
+        "conname": "categories_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (category_id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_student_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (student_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_student_id_teacher_id_subject_id_key",
+        "contype": "u",
+        "definition": "UNIQUE (student_id, teacher_id, subject_id)"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE SET NULL"
+      },
+      {
+        "table_name": "conversations",
+        "conname": "conversations_teacher_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (teacher_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_conversation_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (conversation_id) REFERENCES conversations(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "direct_messages",
+        "conname": "direct_messages_sender_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (sender_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_entry_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (entry_id) REFERENCES knowledge_entries(entry_id)"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_language_code_check",
+        "contype": "c",
+        "definition": "CHECK ((language_code = ANY (ARRAY['en'::text, 'th'::text, 'mm'::text])))"
+      },
+      {
+        "table_name": "keywords",
+        "conname": "keywords_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (keyword_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_category_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (category_id) REFERENCES categories(category_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (entry_id)"
+      },
+      {
+        "table_name": "knowledge_entries",
+        "conname": "knowledge_entries_status_check",
+        "contype": "c",
+        "definition": "CHECK ((status = ANY (ARRAY['active'::text, 'inactive'::text])))"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "profiles",
+        "conname": "profiles_role_check",
+        "contype": "c",
+        "definition": "CHECK ((role = ANY (ARRAY['student'::text, 'teacher'::text])))"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_category_check",
+        "contype": "c",
+        "definition": "CHECK ((category = ANY (ARRAY['exam'::text, 'room'::text, 'schedule'::text, 'announcement'::text, 'general'::text])))"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "subject_info",
+        "conname": "subject_info_subject_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (subject_id) REFERENCES subjects(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_pkey",
+        "contype": "p",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_teacher_id_fkey",
+        "contype": "f",
+        "definition": "FOREIGN KEY (teacher_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "table_name": "subjects",
+        "conname": "subjects_teacher_id_name_key",
+        "contype": "u",
+        "definition": "UNIQUE (teacher_id, name)"
+      }
+    ],
+    "indexes": [
+      {
+        "tablename": "ai_chat_requests",
+        "indexname": "ai_chat_requests_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ai_chat_requests_pkey ON public.ai_chat_requests USING btree (request_id)"
+      },
+      {
+        "tablename": "ai_chat_requests",
+        "indexname": "ai_requests_usage",
+        "indexdef": "CREATE INDEX ai_requests_usage ON public.ai_chat_requests USING btree (student_id, started_at)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "ai_chat_sessions_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ai_chat_sessions_pkey ON public.ai_chat_sessions USING btree (id)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "idx_ai_sessions_student",
+        "indexdef": "CREATE INDEX idx_ai_sessions_student ON public.ai_chat_sessions USING btree (student_id)"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "indexname": "idx_ai_sessions_subject",
+        "indexdef": "CREATE INDEX idx_ai_sessions_subject ON public.ai_chat_sessions USING btree (subject_id)"
+      },
+      {
+        "tablename": "ai_messages",
+        "indexname": "ai_messages_pkey",
+        "indexdef": "CREATE UNIQUE INDEX ai_messages_pkey ON public.ai_messages USING btree (id)"
+      },
+      {
+        "tablename": "ai_messages",
+        "indexname": "idx_ai_messages_session",
+        "indexdef": "CREATE INDEX idx_ai_messages_session ON public.ai_messages USING btree (session_id)"
+      },
+      {
+        "tablename": "ai_usage_events",
+        "indexname": "ai_usage_budget",
+        "indexdef": "CREATE INDEX ai_usage_budget ON public.ai_usage_events USING btree (student_id, created_at)"
+      },
+      {
+        "tablename": "categories",
+        "indexname": "categories_category_name_key",
+        "indexdef": "CREATE UNIQUE INDEX categories_category_name_key ON public.categories USING btree (category_name)"
+      },
+      {
+        "tablename": "categories",
+        "indexname": "categories_pkey",
+        "indexdef": "CREATE UNIQUE INDEX categories_pkey ON public.categories USING btree (category_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "conversations_pkey",
+        "indexdef": "CREATE UNIQUE INDEX conversations_pkey ON public.conversations USING btree (id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "conversations_student_id_teacher_id_subject_id_key",
+        "indexdef": "CREATE UNIQUE INDEX conversations_student_id_teacher_id_subject_id_key ON public.conversations USING btree (student_id, teacher_id, subject_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "idx_conversations_student",
+        "indexdef": "CREATE INDEX idx_conversations_student ON public.conversations USING btree (student_id)"
+      },
+      {
+        "tablename": "conversations",
+        "indexname": "idx_conversations_teacher",
+        "indexdef": "CREATE INDEX idx_conversations_teacher ON public.conversations USING btree (teacher_id)"
+      },
+      {
+        "tablename": "direct_messages",
+        "indexname": "direct_messages_pkey",
+        "indexdef": "CREATE UNIQUE INDEX direct_messages_pkey ON public.direct_messages USING btree (id)"
+      },
+      {
+        "tablename": "direct_messages",
+        "indexname": "idx_direct_messages_conversation",
+        "indexdef": "CREATE INDEX idx_direct_messages_conversation ON public.direct_messages USING btree (conversation_id)"
+      },
+      {
+        "tablename": "keywords",
+        "indexname": "idx_keywords_entry",
+        "indexdef": "CREATE INDEX idx_keywords_entry ON public.keywords USING btree (entry_id)"
+      },
+      {
+        "tablename": "keywords",
+        "indexname": "keywords_pkey",
+        "indexdef": "CREATE UNIQUE INDEX keywords_pkey ON public.keywords USING btree (keyword_id)"
+      },
+      {
+        "tablename": "knowledge_entries",
+        "indexname": "idx_knowledge_category",
+        "indexdef": "CREATE INDEX idx_knowledge_category ON public.knowledge_entries USING btree (category_id)"
+      },
+      {
+        "tablename": "knowledge_entries",
+        "indexname": "knowledge_entries_pkey",
+        "indexdef": "CREATE UNIQUE INDEX knowledge_entries_pkey ON public.knowledge_entries USING btree (entry_id)"
+      },
+      {
+        "tablename": "profiles",
+        "indexname": "profiles_pkey",
+        "indexdef": "CREATE UNIQUE INDEX profiles_pkey ON public.profiles USING btree (id)"
+      },
+      {
+        "tablename": "subject_info",
+        "indexname": "idx_subject_info_subject",
+        "indexdef": "CREATE INDEX idx_subject_info_subject ON public.subject_info USING btree (subject_id)"
+      },
+      {
+        "tablename": "subject_info",
+        "indexname": "subject_info_pkey",
+        "indexdef": "CREATE UNIQUE INDEX subject_info_pkey ON public.subject_info USING btree (id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "idx_subjects_teacher",
+        "indexdef": "CREATE INDEX idx_subjects_teacher ON public.subjects USING btree (teacher_id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "subjects_pkey",
+        "indexdef": "CREATE UNIQUE INDEX subjects_pkey ON public.subjects USING btree (id)"
+      },
+      {
+        "tablename": "subjects",
+        "indexname": "subjects_teacher_id_name_key",
+        "indexdef": "CREATE UNIQUE INDEX subjects_teacher_id_name_key ON public.subjects USING btree (teacher_id, name)"
+      }
+    ],
+    "policies": [
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))"
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_delete",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "DELETE",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "with_check": null
+      },
+      {
+        "tablename": "ai_chat_sessions",
+        "policyname": "session_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text))",
+        "with_check": null
+      },
+      {
+        "tablename": "ai_messages",
+        "policyname": "ai_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\n   FROM ai_chat_sessions s\n  WHERE ((s.id = ai_messages.session_id) AND (s.student_id = ( SELECT auth.uid() AS uid)))))",
+        "with_check": null
+      },
+      {
+        "tablename": "categories",
+        "policyname": "Authenticated users can read categories",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "conversations",
+        "policyname": "conversation_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((student_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'student'::text) AND (student_id <> teacher_id) AND (EXISTS ( SELECT 1\n   FROM profiles p\n  WHERE ((p.id = conversations.teacher_id) AND (p.role = 'teacher'::text)))) AND ((subject_id IS NULL) OR (EXISTS ( SELECT 1\n   FROM subjects s\n  WHERE ((s.id = conversations.subject_id) AND (s.teacher_id = conversations.teacher_id))))))"
+      },
+      {
+        "tablename": "conversations",
+        "policyname": "conversation_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "((student_id = ( SELECT auth.uid() AS uid)) OR (teacher_id = ( SELECT auth.uid() AS uid)))",
+        "with_check": null
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "dm_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((sender_id = ( SELECT auth.uid() AS uid)) AND ((length(btrim(content)) >= 1) AND (length(btrim(content)) <= 4000)) AND (NOT is_read) AND (EXISTS ( SELECT 1\n   FROM conversations c\n  WHERE ((c.id = direct_messages.conversation_id) AND ((c.student_id = ( SELECT auth.uid() AS uid)) OR (c.teacher_id = ( SELECT auth.uid() AS uid)))))))"
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "dm_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "(EXISTS ( SELECT 1\n   FROM conversations c\n  WHERE ((c.id = direct_messages.conversation_id) AND ((c.student_id = ( SELECT auth.uid() AS uid)) OR (c.teacher_id = ( SELECT auth.uid() AS uid))))))",
+        "with_check": null
+      },
+      {
+        "tablename": "direct_messages",
+        "policyname": "dm_read_status",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "UPDATE",
+        "qual": "((sender_id <> ( SELECT auth.uid() AS uid)) AND (EXISTS ( SELECT 1\n   FROM conversations c\n  WHERE ((c.id = direct_messages.conversation_id) AND ((c.student_id = ( SELECT auth.uid() AS uid)) OR (c.teacher_id = ( SELECT auth.uid() AS uid)))))))",
+        "with_check": "((is_read = true) AND (sender_id <> ( SELECT auth.uid() AS uid)))"
+      },
+      {
+        "tablename": "keywords",
+        "policyname": "Authenticated users can read keywords",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "knowledge_entries",
+        "policyname": "Authenticated users can read knowledge_entries",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "profiles",
+        "policyname": "profile_edit",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "UPDATE",
+        "qual": "(id = ( SELECT auth.uid() AS uid))",
+        "with_check": "(id = ( SELECT auth.uid() AS uid))"
+      },
+      {
+        "tablename": "profiles",
+        "policyname": "profile_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "can_view_profile(id)",
+        "with_check": null
+      },
+      {
+        "tablename": "subject_info",
+        "policyname": "info_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      },
+      {
+        "tablename": "subject_info",
+        "policyname": "info_write",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "ALL",
+        "qual": "((current_app_role() = 'teacher'::text) AND (EXISTS ( SELECT 1\n   FROM subjects s\n  WHERE ((s.id = subject_info.subject_id) AND (s.teacher_id = ( SELECT auth.uid() AS uid))))))",
+        "with_check": "((current_app_role() = 'teacher'::text) AND (EXISTS ( SELECT 1\n   FROM subjects s\n  WHERE ((s.id = subject_info.subject_id) AND (s.teacher_id = ( SELECT auth.uid() AS uid))))))"
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "subject_create",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "INSERT",
+        "qual": null,
+        "with_check": "((teacher_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'teacher'::text))"
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "subject_delete",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "DELETE",
+        "qual": "((teacher_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'teacher'::text))",
+        "with_check": null
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "subject_edit",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "UPDATE",
+        "qual": "((teacher_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'teacher'::text))",
+        "with_check": "((teacher_id = ( SELECT auth.uid() AS uid)) AND (current_app_role() = 'teacher'::text))"
+      },
+      {
+        "tablename": "subjects",
+        "policyname": "subject_read",
+        "permissive": "PERMISSIVE",
+        "roles": [
+          "authenticated"
+        ],
+        "cmd": "SELECT",
+        "qual": "true",
+        "with_check": null
+      }
+    ],
+    "triggers": [
+      {
+        "relname": "direct_messages",
+        "tgname": "dm_touch",
+        "definition": "CREATE TRIGGER dm_touch AFTER INSERT ON public.direct_messages FOR EACH ROW EXECUTE FUNCTION touch_conversation()"
+      },
+      {
+        "relname": "users",
+        "tgname": "on_auth_user_created",
+        "definition": "CREATE TRIGGER on_auth_user_created AFTER INSERT ON auth.users FOR EACH ROW EXECUTE FUNCTION handle_new_user()"
+      }
+    ],
+    "hashes": [
+      {
+        "name": "categories",
+        "count": 8,
+        "hash": "703e6715e1a16797c4e697e318824921"
+      },
+      {
+        "name": "knowledge_entries",
+        "count": 40,
+        "hash": "c9b475c59a09792a2d817252682aa781"
+      },
+      {
+        "name": "keywords",
+        "count": 303,
+        "hash": "6afe565a9ea425b195280bde28b4a308"
+      }
+    ]
+  }
+}

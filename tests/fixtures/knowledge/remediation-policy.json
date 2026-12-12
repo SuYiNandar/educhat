@@ -1,0 +1,34 @@
+{
+  "frozenAt": "2026-12-06T07:23:10.645582+00:00",
+  "thresholds": {
+    "top1": 0.8,
+    "top3": 0.9,
+    "perLanguage": 0.75,
+    "unsupported": 0.9,
+    "ambiguity": 0.9,
+    "collision": 0.9,
+    "determinism": 1.0
+  },
+  "sourceSha256": {
+    "engine": "6cc73ca9b6d75ba850949f796393957d9b375f43a9a0e247e7c8f91ec3947f6e",
+    "normalize": "2968fa063173d465c6c5b4ced2d6591fd2df95676c3b6e0e21a8c3c093ac8cf8",
+    "repository": "93f9c40ce14b4827a4c50b97c3f02a902067c7b1c2231386f94c0d71e946dc81",
+    "types": "41c8d43c5787259f83fc5ed975c12a82347235e875dc714b4a88a2219a1af061"
+  },
+  "fixtureSha256": {
+    "remediation-evaluation-2": "0b6126afe0cd26e968a5be1d3a56e8c87ee03338b0151a3c1e7d74132400a2a6",
+    "remediation-compatibility": "975cfeb20f0869556233d2defddb540c2f886ec4889c62a526e952521a205af0"
+  },
+  "developmentEvidence": "docs/KB2_EVALUATION_REMEDIATION_DEVELOPMENT.json",
+  "independenceLimit": "New questions not evaluated during tuning. Mechanically separate and frozen; same AI authorship, not independent human/native-speaker evaluation. Original 18 ambiguities explicitly reused as regression checks, not new accuracy evidence.",
+  "rules": {
+    "queryCoverageMinimum": 0.6,
+    "unknownTokenWeight": 3,
+    "topicWeight": "1+ln((entryCount+1)/(keywordTitleDocumentFrequency+1))",
+    "anchorMaximumDocumentFrequency": "max(2,entryCount/4)",
+    "additionalGuards": "known competing full-keyword concepts; cost/insurance request requires supporting attribute vocabulary in candidate source"
+  },
+  "noChangesAfterFreshEvaluation": true,
+  "rejectedCandidate": "docs/KB2_REMEDIATION_REJECTED_CANDIDATE.json",
+  "evaluationDataset": "remediation-evaluation-2.json; authored before freeze and not previously evaluated"
+}

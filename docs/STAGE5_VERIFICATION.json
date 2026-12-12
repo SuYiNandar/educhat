@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-04",
+  "verdict": "STAGE_5_1_TARGETED_PASS_WITH_PRIOR_STAGE5_EVIDENCE_RETAINED",
+  "scope": "Approved Stage 5 AI chat only; stop for review",
+  "buildId": "T5R0AoDtgLO24cz2C8O7K",
+  "browser": {
+    "routes": {
+      "PASS": 191,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "features": {
+      "PASS": 8,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0,
+      "UNVERIFIED": 0
+    },
+    "live": {
+      "PASS": 7,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "remediation": {
+      "PASS": 5,
+      "FAIL": 0
+    }
+  },
+  "totalBrowserPassAssertions": 211,
+  "overlappingAssertionsNotUniqueJourneys": true,
+  "api": {
+    "PASS": 30,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 4
+  },
+  "apiBuildScope": "API suite ran before final presentation-only refinements; all backend/API/auth source bytes remain identical",
+  "liveProvider": {
+    "PASS": 8,
+    "FAIL": 0,
+    "BLOCKED": 0
+  },
+  "regressions": {
+    "PASS": 51,
+    "FAIL": 0
+  },
+  "localChecks": "STAGE5_LOCAL_CHECKS.json",
+  "responsive": {
+    "routes": 13,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "routeMeasurements": 185,
+    "markdownMeasurements": 10,
+    "pendingMeasurements": 5,
+    "horizontalDocumentAndContainerOverflowPx": 0,
+    "intentionalCodeTableScroll": "Allowed inside bounded named regions",
+    "measuredReadingWidthPx": [
+      832,
+      832
+    ]
+  },
+  "contrast": {
+    "chatSamples": 14,
+    "minimumChatTextRatio": 7.197777407537436,
+    "minimumShellSampleRatio": 5.622931089240878,
+    "method": "Actual computed foreground/background pairs; targeted checks, not full WCAG/hardware certification"
+  },
+  "titles": {
+    "implementation": "Display derivation from authorized persisted data, identical header/sidebar/history rules",
+    "userMessageWindow": 12,
+    "unicodeCodePointLimit": 50,
+    "databaseTitleWrites": 0,
+    "manualRename": "PENDING_SEPARATE_BACKEND_APPROVAL",
+    "limitations": "STAGE5_TITLE_LIMITATIONS.md"
+  },
+  "drafts": {
+    "storage": "Owner/session-scoped memory only",
+    "limit": 50,
+    "fullReloadPersistence": false,
+    "unresolvedRequestIdRetainedDuringSpaNavigation": true
+  },
+  "knowledge": {
+    "total": 351,
+    "before": "STAGE5_KNOWLEDGE_BEFORE.json",
+    "after": "STAGE5_KNOWLEDGE_AFTER.json",
+    "originalHashesUnchanged": true,
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    }
+  },
+  "clientSecretBoundary": {
+    "pass": true,
+    "clientChunksScanned": 42,
+    "method": "Private server key and password values compared in memory; none printed"
+  },
+  "changedBaselineSourceFiles": [
+    "src/app/(dashboard)/student/chat/[sessionId]/page.tsx",
+    "src/components/chat/ChatComposer.tsx",
+    "src/components/student/ConversationHistoryList.tsx",
+    "src/hooks/useShellData.ts",
+    "src/lib/student/data.ts"
+  ],
+  "allOtherBaselineSourceAndMigrationBytesUnchanged": true,
+  "pendingApproval": [
+    "Manual rename operation/API authorization design"
+  ],
+  "skipped": [
+    "Live destructive submissions",
+    "Live signup confirmation/email delivery",
+    "Live daily-100 quota exhaustion; isolated regression used"
+  ],
+  "unverified": [
+    "Physical mobile keyboard/safe-area hardware",
+    "Screen-reader hardware",
+    "Firefox/Safari engine checks",
+    "Broad native-speaker quality of Thai/Myanmar",
+    "Production authentication/email delivery"
+  ],
+  "stage6Started": false,
+  "knowledgeIntegrationStarted": false,
+  "smtpOrAuthSettingsChanged": false,
+  "evidence": [
+    "STAGE5_AFTER_SCREENSHOTS.json",
+    "STAGE5_API_RESULTS.json",
+    "STAGE5_BEFORE_SCREENSHOTS.json",
+    "STAGE5_CLIENT_BOUNDARY.json",
+    "STAGE5_DEPENDENCY_AUDIT.json",
+    "STAGE5_FEATURE_BROWSER.json",
+    "STAGE5_KNOWLEDGE_AFTER.json",
+    "STAGE5_KNOWLEDGE_BEFORE.json",
+    "STAGE5_LIVE_BROWSER.json",
+    "STAGE5_LOCAL_CHECKS.json",
+    "STAGE5_PROVIDER_RESULTS.json",
+    "STAGE5_REMEDIATION_BROWSER.json",
+    "STAGE5_ROLLBACK_MANIFEST.json",
+    "STAGE5_ROUTES_BROWSER.json",
+    "STAGE5_START_BASELINE.json"
+  ],
+  "priorStage5Verdict": "PASS_WITH_EXPLICIT_SCOPE_LIMITATIONS",
+  "stage51": {
+    "verdict": "STAGE_5_1_TARGETED_PASS_READY_FOR_REVIEW",
+    "buildId": "Ni9_IqBmjlEi7hnKtdWkb",
+    "browser": {
+      "PASS": 42,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "regressions": {
+      "PASS": 51,
+      "FAIL": 0
+    },
+    "api": {
+      "PASS": 30,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 4
+    },
+    "provider": {
+      "PASS": 8,
+      "FAIL": 0,
+      "BLOCKED": 0
+    },
+    "localChecks": {
+      "eslint": "PASS zero warnings",
+      "typescript": "PASS",
+      "productionBuild": "PASS webpack"
+    },
+    "tableReadability": {
+      "beforeMinWideColumnPx": 33.109375,
+      "afterMinWideColumnPx": 301.890625,
+      "beforeMaxWideCellHeightPx": 717,
+      "afterMaxWideCellHeightPx": 37,
+      "afterMinOrdinaryColumnPx": 160,
+      "afterMaxOrdinaryCellHeightPx": 57,
+      "documentOverflowPx": 0,
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "tableMeasurements": 20,
+      "actualKeyboardScrollVerified": true,
+      "zeroOverflowAloneNotUsedAsAcceptance": true
+    },
+    "titleAccess": "Accessible full-title and subject dialog; keyboard Escape/focus restore verified",
+    "placeholder": "Ask about this subject\u2026",
+    "code": "14px preformatted code, contained keyboard scrolling, safe renderer unchanged",
+    "copyCode": "Frontend-feasible; assessment only, no control added",
+    "knowledge": {
+      "total": 351,
+      "originalHashesUnchanged": true,
+      "before": "STAGE51_KNOWLEDGE_BEFORE.json",
+      "after": "STAGE51_KNOWLEDGE_AFTER.json"
+    },
+    "changedSourceFiles": [
+      "src/app/(dashboard)/student/chat/[sessionId]/page.tsx",
+      "src/components/chat/AiMarkdown.tsx",
+      "src/components/chat/AiMessage.tsx",
+      "src/components/chat/AiTranscript.tsx"
+    ],
+    "allOtherSourceAndMigrationsUnchanged": true,
+    "screenshots": {
+      "before": 24,
+      "after": 26,
+      "deviceScaleFactor": 2,
+      "nativeResolutionNotResized": true
+    },
+    "unverified": [
+      "Physical mobile keyboard/safe-area hardware",
+      "Screen-reader hardware",
+      "Production email delivery",
+      "Broad native-speaker language quality"
+    ],
+    "skipped": [
+      "Live destructive submissions",
+      "Daily-100 live quota exhaustion",
+      "Live signup email flow"
+    ],
+    "full13RouteFiveWidthBrowserSweep": "Prior Stage 5 evidence retained, not rerun in targeted 5.1",
+    "stage6Started": false,
+    "knowledgeIntegrationStarted": false,
+    "evidence": [
+      "STAGE51_BROWSER_BEFORE.json",
+      "STAGE51_BROWSER_AFTER.json",
+      "STAGE51_API_RESULTS.json",
+      "STAGE51_PROVIDER_RESULTS.json",
+      "STAGE51_CHECKPOINT.md"
+    ]
+  },
+  "latestCheckpoint": "STAGE51_CHECKPOINT.md",
+  "stage5HistoricalBuildId": "T5R0AoDtgLO24cz2C8O7K",
+  "latestBuildId": "Ni9_IqBmjlEi7hnKtdWkb"
+}

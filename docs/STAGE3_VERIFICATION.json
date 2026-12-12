@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-04",
+  "verdict": "STAGE3_VERIFIED_AWAITING_REVIEW",
+  "productionBuild": {
+    "command": "npm run build -- --webpack",
+    "exitCode": 0,
+    "buildId": "bkJ2VYOn6D3DWNGvrA1Gw",
+    "browserBuildMatches": true
+  },
+  "eslint": {
+    "command": "npm run lint",
+    "exitCode": 0,
+    "warnings": 0
+  },
+  "typescript": {
+    "command": "npx tsc --noEmit",
+    "exitCode": 0
+  },
+  "regression": {
+    "command": "npm test",
+    "passed": 33,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "api": {
+    "report": "docs/STAGE3_API_RESULTS.json",
+    "counts": {
+      "PASS": 30,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 4
+    },
+    "note": "Includes fresh authentication, ownership, Gemini atomic persistence/replay/rates, Realtime and knowledge preservation. Final source-only change after API run moved the shell screen-reader heading; API implementation hashes are unchanged."
+  },
+  "browser": {
+    "report": "docs/STAGE3_BROWSER_RESULTS.json",
+    "counts": {
+      "PASS": 191,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 1,
+      "UNVERIFIED": 1
+    },
+    "measurementSamples": 185,
+    "responsive": [
+      {
+        "state": "light-expanded",
+        "width": 320,
+        "samples": 13,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "light-expanded",
+        "width": 390,
+        "samples": 13,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "light-expanded",
+        "width": 768,
+        "samples": 13,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "light-expanded",
+        "width": 1024,
+        "samples": 13,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "light-expanded",
+        "width": 1440,
+        "samples": 13,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-expanded",
+        "width": 320,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-expanded",
+        "width": 390,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-expanded",
+        "width": 768,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-expanded",
+        "width": 1024,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-expanded",
+        "width": 1440,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "light-collapsed",
+        "width": 1024,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "light-collapsed",
+        "width": 1440,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-collapsed",
+        "width": 1024,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-collapsed",
+        "width": 1440,
+        "samples": 10,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-long-text",
+        "width": 320,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-long-text",
+        "width": 390,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-long-text",
+        "width": 768,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-long-text",
+        "width": 1024,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-long-text",
+        "width": 1440,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-reduced-height",
+        "width": 320,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-reduced-height",
+        "width": 390,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-reduced-height",
+        "width": 768,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-reduced-height",
+        "width": 1024,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      },
+      {
+        "state": "dark-reduced-height",
+        "width": 1440,
+        "samples": 3,
+        "documentOverflowPx": 0,
+        "containerOverflowPx": 0,
+        "outsideElements": 0,
+        "badFields": 0,
+        "duplicateIds": 0,
+        "unnamedButtons": 0
+      }
+    ],
+    "screenshots": 76,
+    "screenshotHashesMatch": true,
+    "renderedContrastMinimum": 5.622931089240878,
+    "note": "65 light route/width samples include all 13 routes; dark covers the 10 authenticated workspace routes. Both collapsed themes cover all 10 workspace routes at 1024 and 1440. Public/auth appearance stays unchanged."
+  },
+  "knowledge": {
+    "checkedAt": "2026-12-03T17:59:58.342Z",
+    "tables": {
+      "categories": {
+        "count": 8,
+        "originalMd5": "703e6715e1a16797c4e697e318824921",
+        "expectedCount": 8,
+        "expectedMd5": "703e6715e1a16797c4e697e318824921",
+        "pass": true
+      },
+      "knowledge_entries": {
+        "count": 40,
+        "originalMd5": "c9b475c59a09792a2d817252682aa781",
+        "expectedCount": 40,
+        "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+        "pass": true
+      },
+      "keywords": {
+        "count": 303,
+        "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+        "expectedCount": 303,
+        "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+        "pass": true
+      }
+    },
+    "pass": true,
+    "total": 351
+  },
+  "clientBoundary": {
+    "pass": true,
+    "clientChunksScanned": 41,
+    "method": "Exact private-value comparison in memory; no credentials emitted"
+  },
+  "protectedFilesUnchanged": true,
+  "physicalHardware": "UNVERIFIED: mobile OS keyboard, hardware safe areas, screen-reader hardware",
+  "destructiveSubmissions": "SKIPPED: no deletion authorized"
+}

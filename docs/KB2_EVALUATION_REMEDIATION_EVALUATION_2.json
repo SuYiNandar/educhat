@@ -1,0 +1,3010 @@
+{
+  "startedAt": "2026-12-06T07:23:12.784Z",
+  "mode": "remediation-evaluation-2",
+  "queries": [
+    {
+      "id": "fresh2-1-en",
+      "query": "Where should I go to borrow books from the library?",
+      "language": "en",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 28.069041999999854
+    },
+    {
+      "id": "fresh2-2-en",
+      "query": "How do I find the computer lab on campus?",
+      "language": "en",
+      "expectedIds": [
+        2
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        2
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 22.10854100000006
+    },
+    {
+      "id": "fresh2-3-en",
+      "query": "Can you tell me how to find the canteen?",
+      "language": "en",
+      "expectedIds": [
+        3
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        3
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 11.305166999999983
+    },
+    {
+      "id": "fresh2-6-en",
+      "query": "I would like directions to the registrar office.",
+      "language": "en",
+      "expectedIds": [
+        6
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        6
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 8.440499999999929
+    },
+    {
+      "id": "fresh2-7-en",
+      "query": "Which office should I visit for tuition matters at the finance office?",
+      "language": "en",
+      "expectedIds": [
+        7
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        7
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.887207999999873
+    },
+    {
+      "id": "fresh2-8-en",
+      "query": "Please explain the service hours of the university offices.",
+      "language": "en",
+      "expectedIds": [
+        8
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        8
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 11.57383300000015
+    },
+    {
+      "id": "fresh2-10-en",
+      "query": "Who handles requests for official documents?",
+      "language": "en",
+      "expectedIds": [
+        10
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 7.445999999999913
+    },
+    {
+      "id": "fresh2-12-en",
+      "query": "Please explain the dress code for students.",
+      "language": "en",
+      "expectedIds": [
+        12
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        12
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.152124999999842
+    },
+    {
+      "id": "fresh2-18-en",
+      "query": "Is PDF an appropriate file format for submitting work?",
+      "language": "en",
+      "expectedIds": [
+        18
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.763625000000047
+    },
+    {
+      "id": "fresh2-21-en",
+      "query": "Where should I look for the exam schedule?",
+      "language": "en",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        21
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.187584000000015
+    },
+    {
+      "id": "fresh2-22-en",
+      "query": "How can students check their assigned exam room?",
+      "language": "en",
+      "expectedIds": [
+        22
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        22
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.0897919999999885
+    },
+    {
+      "id": "fresh2-26-en",
+      "query": "How do students reset a forgotten password?",
+      "language": "en",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        26
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 10.00283400000012
+    },
+    {
+      "id": "fresh2-28-en",
+      "query": "What should a student do when the LMS is not working?",
+      "language": "en",
+      "expectedIds": [
+        28
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        28
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.085749999999962
+    },
+    {
+      "id": "fresh2-29-en",
+      "query": "Who helps when students cannot upload a file?",
+      "language": "en",
+      "expectedIds": [
+        29
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        20,
+        29
+      ],
+      "top1": false,
+      "top3": true,
+      "reciprocalRank": 0.5,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 10.503375000000005
+    },
+    {
+      "id": "fresh2-36-en",
+      "query": "Where should students look to find announcements?",
+      "language": "en",
+      "expectedIds": [
+        36
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 8.651791000000003
+    },
+    {
+      "id": "fresh2-1-th",
+      "query": "ห้องสมุดของมหาวิทยาลัยอยู่ที่ใด",
+      "language": "th",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        1
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 18.935791999999992
+    },
+    {
+      "id": "fresh2-2-th",
+      "query": "จะไปห้องแล็บคอมได้อย่างไร",
+      "language": "th",
+      "expectedIds": [
+        2
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        2
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.7144590000000335
+    },
+    {
+      "id": "fresh2-3-th",
+      "query": "ขอทราบที่ตั้งของโรงอาหาร",
+      "language": "th",
+      "expectedIds": [
+        3
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        3
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.036624999999958
+    },
+    {
+      "id": "fresh2-6-th",
+      "query": "สำนักงานทะเบียนอยู่ตรงไหน",
+      "language": "th",
+      "expectedIds": [
+        6
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        6
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.795458000000053
+    },
+    {
+      "id": "fresh2-7-th",
+      "query": "อยากสอบถามสำนักงานการเงินเรื่องค่าเทอม",
+      "language": "th",
+      "expectedIds": [
+        7
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        7,
+        33
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 8.444416000000047
+    },
+    {
+      "id": "fresh2-8-th",
+      "query": "เวลาทำการของสำนักงานเป็นอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        8
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        8
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.099333999999999
+    },
+    {
+      "id": "fresh2-10-th",
+      "query": "ต้องทำอย่างไรเพื่อขอเอกสารทางการ",
+      "language": "th",
+      "expectedIds": [
+        10
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.845249999999851
+    },
+    {
+      "id": "fresh2-12-th",
+      "query": "ขอรายละเอียดกฎการแต่งกาย",
+      "language": "th",
+      "expectedIds": [
+        12
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 7.702457999999979
+    },
+    {
+      "id": "fresh2-18-th",
+      "query": "ไฟล์ PDF ใช้ส่งงานได้หรือไม่",
+      "language": "th",
+      "expectedIds": [
+        18
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 9.686791999999969
+    },
+    {
+      "id": "fresh2-21-th",
+      "query": "ต้องตรวจสอบตารางสอบที่ไหน",
+      "language": "th",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        21
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.712999999999965
+    },
+    {
+      "id": "fresh2-22-th",
+      "query": "อยากทราบวิธีเช็คห้องสอบ",
+      "language": "th",
+      "expectedIds": [
+        22
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        22
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.393167000000176
+    },
+    {
+      "id": "fresh2-26-th",
+      "query": "ลืมรหัสผ่านจะทำอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        26
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.5060419999999795
+    },
+    {
+      "id": "fresh2-28-th",
+      "query": "ระบบล่มต้องทำอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        28
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.454749999999876
+    },
+    {
+      "id": "fresh2-29-th",
+      "query": "อัปโหลดไฟล์ไม่ได้ควรทำอย่างไร",
+      "language": "th",
+      "expectedIds": [
+        29
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        29,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 10.797167000000172
+    },
+    {
+      "id": "fresh2-36-th",
+      "query": "ต้องดูข่าวประกาศจากที่ไหน",
+      "language": "th",
+      "expectedIds": [
+        36
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        36
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.777832999999873
+    },
+    {
+      "id": "fresh2-1-mm",
+      "query": "library ကို ဘယ်လိုရှာရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        1
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.623790999999983
+    },
+    {
+      "id": "fresh2-2-mm",
+      "query": "ကွန်ပျူတာခန်း တည်နေရာကို သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        2
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        2
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.73066700000004
+    },
+    {
+      "id": "fresh2-3-mm",
+      "query": "စားသောက်ဆိုင် တည်နေရာကို ပြောပြပါ",
+      "language": "mm",
+      "expectedIds": [
+        3
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.638791999999967
+    },
+    {
+      "id": "fresh2-6-mm",
+      "query": "မှတ်ပုံတင်ဌာန အကြောင်း သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        6
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        6
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.655749999999898
+    },
+    {
+      "id": "fresh2-7-mm",
+      "query": "ငွေကြေးဌာန ကို ဆက်သွယ်ချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        7
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        7
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.587207999999919
+    },
+    {
+      "id": "fresh2-8-mm",
+      "query": "ရုံးချိန် အကြောင်း ရှင်းပြပါ",
+      "language": "mm",
+      "expectedIds": [
+        8
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        8
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.103834000000006
+    },
+    {
+      "id": "fresh2-10-mm",
+      "query": "တရားဝင်စာရွက်စာတမ်း ရယူချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        10
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        10
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.784666000000016
+    },
+    {
+      "id": "fresh2-12-mm",
+      "query": "dress code ကို ရှင်းပြပါ",
+      "language": "mm",
+      "expectedIds": [
+        12
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        12
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.755749999999807
+    },
+    {
+      "id": "fresh2-18-mm",
+      "query": "assignment အတွက် file format ကို သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        18
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        18
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.81899999999996
+    },
+    {
+      "id": "fresh2-21-mm",
+      "query": "exam timetable ကို ဘယ်မှာကြည့်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        21
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 11.763625000000047
+    },
+    {
+      "id": "fresh2-22-mm",
+      "query": "စာမေးပွဲခန်း ကို ဘယ်လိုရှာရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        22
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        22
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.821042000000034
+    },
+    {
+      "id": "fresh2-26-mm",
+      "query": "password reset ဘယ်လိုလုပ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        26
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.914708000000019
+    },
+    {
+      "id": "fresh2-28-mm",
+      "query": "LMS မရဘူး ဘယ်လိုလုပ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        28
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        28
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 8.968417000000045
+    },
+    {
+      "id": "fresh2-29-mm",
+      "query": "file တင်မရ ဘယ်လိုလုပ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        29
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        29,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 10.011707999999999
+    },
+    {
+      "id": "fresh2-36-mm",
+      "query": "နောက်ဆုံးကြေညာချက် အကြောင်း ပြောပြပါ",
+      "language": "mm",
+      "expectedIds": [
+        36
+      ],
+      "expectedStatus": "matched",
+      "group": "fresh-natural",
+      "authorship": "new machine-authored query; no native review; not used for tuning",
+      "actualStatus": "matched",
+      "actualIds": [
+        36
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.606709000000137
+    },
+    {
+      "id": "fresh2-mixed-21",
+      "query": "ช่วยบอกเรื่อง exam schedule အကြောင်း သိချင်ပါတယ်",
+      "language": "en",
+      "expectedIds": [
+        21
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        21
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.8164580000000115
+    },
+    {
+      "id": "fresh2-mixed-22",
+      "query": "ช่วยบอกเรื่อง exam room အကြောင်း သိချင်ပါတယ်",
+      "language": "th",
+      "expectedIds": [
+        22
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        22
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.521082999999862
+    },
+    {
+      "id": "fresh2-mixed-23",
+      "query": "ช่วยบอกเรื่อง what to bring အကြောင်း သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        23
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.876874999999927
+    },
+    {
+      "id": "fresh2-mixed-24",
+      "query": "ช่วยบอกเรื่อง late for exam အကြောင်း သိချင်ပါတယ်",
+      "language": "en",
+      "expectedIds": [
+        24
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        24
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.864915999999994
+    },
+    {
+      "id": "fresh2-mixed-25",
+      "query": "ช่วยบอกเรื่อง miss exam အကြောင်း သိချင်ပါတယ်",
+      "language": "th",
+      "expectedIds": [
+        25
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        25
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.672582999999804
+    },
+    {
+      "id": "fresh2-mixed-26",
+      "query": "ช่วยบอกเรื่อง forgot password အကြောင်း သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        26
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        26
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.774499999999989
+    },
+    {
+      "id": "fresh2-mixed-27",
+      "query": "ช่วยบอกเรื่อง cannot login အကြောင်း သိချင်ပါတယ်",
+      "language": "en",
+      "expectedIds": [
+        27
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        27
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.257250000000113
+    },
+    {
+      "id": "fresh2-mixed-28",
+      "query": "ช่วยบอกเรื่อง LMS not working အကြောင်း သိချင်ပါတယ်",
+      "language": "th",
+      "expectedIds": [
+        28
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        28
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.906458000000157
+    },
+    {
+      "id": "fresh2-mixed-29",
+      "query": "ช่วยบอกเรื่อง upload issue အကြောင်း သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        29
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        29
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.127082999999857
+    },
+    {
+      "id": "fresh2-mixed-30",
+      "query": "ช่วยบอกเรื่อง technical support အကြောင်း သိချင်ပါတယ်",
+      "language": "en",
+      "expectedIds": [
+        20,
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        20,
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.416832999999997
+    },
+    {
+      "id": "fresh2-mixed-31",
+      "query": "ช่วยบอกเรื่อง assignment questions အကြောင်း သိချင်ပါတယ်",
+      "language": "th",
+      "expectedIds": [
+        31
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.904749999999922
+    },
+    {
+      "id": "fresh2-mixed-32",
+      "query": "ช่วยบอกเรื่อง registration issues အကြောင်း သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        32
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        32
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 6.898957999999766
+    },
+    {
+      "id": "fresh2-mixed-33",
+      "query": "ช่วยบอกเรื่อง payment issues အကြောင်း သိချင်ပါတယ်",
+      "language": "en",
+      "expectedIds": [
+        33
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        33
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.923957999999857
+    },
+    {
+      "id": "fresh2-mixed-34",
+      "query": "ช่วยบอกเรื่อง technical support အကြောင်း သိချင်ပါတယ်",
+      "language": "th",
+      "expectedIds": [
+        20,
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        20,
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.342583000000104
+    },
+    {
+      "id": "fresh2-mixed-35",
+      "query": "ช่วยบอกเรื่อง attendance issue အကြောင်း သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedIds": [
+        35
+      ],
+      "expectedStatus": "matched",
+      "group": "mixed",
+      "authorship": "new machine-generated code-switch template; not native-reviewed",
+      "actualStatus": "matched",
+      "actualIds": [
+        35
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.961416000000099
+    },
+    {
+      "id": "fresh2-negative-0",
+      "query": "Can students pay for a gym subscription through the library?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 8.962208999999802
+    },
+    {
+      "id": "fresh2-negative-1",
+      "query": "Which fee applies when reserving a computer lab for a wedding?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 7.181916000000001
+    },
+    {
+      "id": "fresh2-negative-2",
+      "query": "What is the dress code violation fine?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 8.790459000000283
+    },
+    {
+      "id": "fresh2-negative-3",
+      "query": "How much does an official document courier service cost?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.701207999999951
+    },
+    {
+      "id": "fresh2-negative-4",
+      "query": "Is tuition refundable after a visa refusal?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.692207999999937
+    },
+    {
+      "id": "fresh2-negative-5",
+      "query": "What is the deposit to borrow a university laptop?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 7.894000000000233
+    },
+    {
+      "id": "fresh2-negative-6",
+      "query": "Does the canteen offer a wedding catering package?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.809624999999869
+    },
+    {
+      "id": "fresh2-negative-7",
+      "query": "What are the library childcare arrangements?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 9.368499999999585
+    },
+    {
+      "id": "fresh2-negative-8",
+      "query": "Which medicine is available in the classroom?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.683584000000337
+    },
+    {
+      "id": "fresh2-negative-9",
+      "query": "Can the registrar certify a driving license?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.605457999999999
+    },
+    {
+      "id": "fresh2-negative-10",
+      "query": "Is the car park supervised by an insurance company?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.646749999999884
+    },
+    {
+      "id": "fresh2-negative-11",
+      "query": "What is the cinema ticket price for students?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.537916999999652
+    },
+    {
+      "id": "fresh2-negative-12",
+      "query": "Does student affairs handle work permits?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 8.954999999999927
+    },
+    {
+      "id": "fresh2-negative-13",
+      "query": "How do I book a train ticket?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.498708000000079
+    },
+    {
+      "id": "fresh2-negative-14",
+      "query": "Is there a campus aquarium?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.450583999999708
+    },
+    {
+      "id": "fresh2-negative-15",
+      "query": "What is the cafeteria food allergy certification?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.924083000000337
+    },
+    {
+      "id": "fresh2-negative-16",
+      "query": "How do I change an airline booking?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.529084000000239
+    },
+    {
+      "id": "fresh2-negative-17",
+      "query": "What is the best treatment for influenza?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.511666999999761
+    },
+    {
+      "id": "fresh2-negative-18",
+      "query": "What exchange rate does the finance office use?",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 9.431916000000001
+    },
+    {
+      "id": "fresh2-negative-19",
+      "query": "Explain the chemical composition of a comet.",
+      "language": "en",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.472000000000207
+    },
+    {
+      "id": "fresh2-negative-20",
+      "query": "ห้องสมุดมีค่าบริการเลี้ยงเด็กเท่าไร",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.5759579999999005
+    },
+    {
+      "id": "fresh2-negative-21",
+      "query": "เช่าห้องเรียนจัดงานแต่งงานมีราคาเท่าไร",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 9.541457999999693
+    },
+    {
+      "id": "fresh2-negative-22",
+      "query": "มหาวิทยาลัยมีสวนสัตว์อยู่ที่ไหน",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.490708000000268
+    },
+    {
+      "id": "fresh2-negative-23",
+      "query": "ขอราคาบัตรโรงภาพยนตร์",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.456749999999829
+    },
+    {
+      "id": "fresh2-negative-24",
+      "query": "สำนักงานทะเบียนทำใบขับขี่ให้ได้ไหม",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.617750000000342
+    },
+    {
+      "id": "fresh2-negative-25",
+      "query": "อยากทราบการคืนเงินประกันหอพัก",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 7.572959000000083
+    },
+    {
+      "id": "fresh2-negative-26",
+      "query": "โรงอาหารมีใบรับรองสารก่อภูมิแพ้ไหม",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.634667000000263
+    },
+    {
+      "id": "fresh2-negative-27",
+      "query": "ตั๋วรถไฟซื้ออย่างไร",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 8.991875000000164
+    },
+    {
+      "id": "fresh2-negative-28",
+      "query": "ค่าบริการส่งเอกสารต่างประเทศเท่าไร",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.577832999999828
+    },
+    {
+      "id": "fresh2-negative-29",
+      "query": "มีทุนวิจัยปริญญาเอกเท่าไร",
+      "language": "th",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.524666000000252
+    },
+    {
+      "id": "fresh2-negative-30",
+      "query": "စာကြည့်တိုက် ကလေးထိန်းဝန်ဆောင်မှု စျေးနှုန်း ဘယ်လောက်လဲ",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.719500000000153
+    },
+    {
+      "id": "fresh2-negative-31",
+      "query": "အတန်းခန်း မင်္ဂလာပွဲငှားခ ဘယ်လောက်လဲ",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 10.891208000000006
+    },
+    {
+      "id": "fresh2-negative-32",
+      "query": "ရုပ်ရှင်လက်မှတ် စျေးနှုန်း သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.575833999999759
+    },
+    {
+      "id": "fresh2-negative-33",
+      "query": "မှတ်ပုံတင်ဌာန ကားမောင်းလိုင်စင် လုပ်ပေးသလား",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.6475829999999405
+    },
+    {
+      "id": "fresh2-negative-34",
+      "query": "ကျောင်းအိပ်ဆောင် အာမခံငွေ ဘယ်လိုပြန်ရမလဲ",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.695416000000023
+    },
+    {
+      "id": "fresh2-negative-35",
+      "query": "စားသောက်ဆိုင် အစားအစာဓာတ်မတည့်မှု လက်မှတ်ရှိသလား",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 6.815833999999995
+    },
+    {
+      "id": "fresh2-negative-36",
+      "query": "ရထားလက်မှတ် ဘယ်လိုဝယ်ရမလဲ",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.686083000000053
+    },
+    {
+      "id": "fresh2-negative-37",
+      "query": "ငွေကြေးဌာန ငွေလဲနှုန်း ဘယ်လောက်လဲ",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 9.288166999999703
+    },
+    {
+      "id": "fresh2-negative-38",
+      "query": "နိုင်ငံခြားစာပို့ ဝန်ဆောင်မှုစျေးနှုန်း သိချင်ပါတယ်",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.590249999999742
+    },
+    {
+      "id": "fresh2-negative-39",
+      "query": "ဒေါက်တာဘွဲ့ သုတေသနရန်ပုံငွေ ဘယ်လောက်ရနိုင်လဲ",
+      "language": "mm",
+      "expectedStatus": "no_match",
+      "expectedIds": [],
+      "group": "fresh-unsupported",
+      "authorship": "machine-authored unsupported property/general query; not a new university fact",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 5.508499999999913
+    },
+    {
+      "id": "heldout-30-en",
+      "query": "Who can I contact for IT support?",
+      "language": "en",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "compatibility-ambiguity",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 10.882791999999881
+    },
+    {
+      "id": "heldout-30-th",
+      "query": "ต้องการติดต่อ IT support",
+      "language": "th",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "compatibility-ambiguity",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.453667000000223
+    },
+    {
+      "id": "heldout-30-mm",
+      "query": "IT support အဖွဲ့ကိုဘယ်လိုဆက်သွယ်ရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "compatibility-ambiguity",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.811125000000175
+    },
+    {
+      "id": "heldout-33-mm",
+      "query": "ငွေတောင်းခံလွှာ receipt ဘယ်မှာရမလဲ",
+      "language": "mm",
+      "expectedIds": [
+        7,
+        33
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "compatibility-ambiguity",
+      "actualStatus": "no_match",
+      "actualIds": [],
+      "top1": false,
+      "top3": false,
+      "reciprocalRank": 0,
+      "statusCorrect": false,
+      "deterministic": true,
+      "answerLanguages": [],
+      "freshnessGuard": true,
+      "latencyMs": 7.693291000000045
+    },
+    {
+      "id": "heldout-34-th",
+      "query": "ฝ่ายสนับสนุนด้านเทคนิคติดต่อได้อย่างไร",
+      "language": "th",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "compatibility-ambiguity",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.037667000000056
+    },
+    {
+      "id": "heldout-mixed-30",
+      "query": "ကျေးဇူးပြုပြီး technical support ข้อมูลหน่อย",
+      "language": "mm",
+      "expectedIds": [
+        20,
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "compatibility-ambiguity",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 9.336125000000266
+    },
+    {
+      "id": "collision-1",
+      "query": "enrollment",
+      "language": "en",
+      "expectedIds": [
+        6,
+        32
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        6,
+        32
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 10.354166000000077
+    },
+    {
+      "id": "collision-2",
+      "query": "academic documents",
+      "language": "en",
+      "expectedIds": [
+        6,
+        10
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        6,
+        10
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.44033300000001
+    },
+    {
+      "id": "collision-3",
+      "query": "receipt",
+      "language": "en",
+      "expectedIds": [
+        7,
+        33
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        7,
+        33
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.073249999999916
+    },
+    {
+      "id": "collision-4",
+      "query": "assignment clarification",
+      "language": "en",
+      "expectedIds": [
+        19,
+        31
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        19,
+        31
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 10.216499999999996
+    },
+    {
+      "id": "collision-5",
+      "query": "technical support",
+      "language": "en",
+      "expectedIds": [
+        20,
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        20,
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 8.36041699999987
+    },
+    {
+      "id": "collision-6",
+      "query": "ลงทะเบียนเรียน",
+      "language": "th",
+      "expectedIds": [
+        6,
+        32
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        32,
+        6
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.682208000000173
+    },
+    {
+      "id": "collision-7",
+      "query": "ค่าเทอม",
+      "language": "th",
+      "expectedIds": [
+        7,
+        33
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        7,
+        33
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.210415999999896
+    },
+    {
+      "id": "collision-8",
+      "query": "IT support",
+      "language": "en",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "en",
+        "en"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.174332999999933
+    },
+    {
+      "id": "collision-9",
+      "query": "ฝ่ายสนับสนุนด้านเทคนิค",
+      "language": "th",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.6092499999999745
+    },
+    {
+      "id": "collision-10",
+      "query": "IT support",
+      "language": "th",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "th",
+        "th"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.188709000000017
+    },
+    {
+      "id": "collision-11",
+      "query": "technical support",
+      "language": "mm",
+      "expectedIds": [
+        20,
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34,
+        20
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 8.292042000000038
+    },
+    {
+      "id": "collision-12",
+      "query": "IT support",
+      "language": "mm",
+      "expectedIds": [
+        30,
+        34
+      ],
+      "expectedStatus": "ambiguous",
+      "group": "collision",
+      "actualStatus": "ambiguous",
+      "actualIds": [
+        30,
+        34
+      ],
+      "top1": true,
+      "top3": true,
+      "reciprocalRank": 1,
+      "statusCorrect": true,
+      "deterministic": true,
+      "answerLanguages": [
+        "mm",
+        "mm"
+      ],
+      "freshnessGuard": true,
+      "latencyMs": 7.46066699999983
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/auth/v1/user"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/v1/profiles"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/v1/categories"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/v1/knowledge_entries"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/v1/keywords"
+    }
+  ],
+  "sourceFiles": {
+    "engine": "6cc73ca9b6d75ba850949f796393957d9b375f43a9a0e247e7c8f91ec3947f6e",
+    "normalize": "2968fa063173d465c6c5b4ced2d6591fd2df95676c3b6e0e21a8c3c093ac8cf8",
+    "repository": "93f9c40ce14b4827a4c50b97c3f02a902067c7b1c2231386f94c0d71e946dc81",
+    "types": "41c8d43c5787259f83fc5ed975c12a82347235e875dc714b4a88a2219a1af061"
+  },
+  "repositoryMs": 635.9055,
+  "snapshot": {
+    "entries": 40,
+    "keywords": 303
+  },
+  "fixtureSha256": "0b6126afe0cd26e968a5be1d3a56e8c87ee03338b0151a3c1e7d74132400a2a6",
+  "metrics": {
+    "top1": {
+      "numerator": 47,
+      "denominator": 58,
+      "value": 0.8103448275862069
+    },
+    "top3": {
+      "numerator": 48,
+      "denominator": 58,
+      "value": 0.8275862068965517
+    },
+    "mrr": {
+      "denominator": 58,
+      "value": 0.8189655172413793
+    },
+    "falsePositive": {
+      "numerator": 0,
+      "denominator": 40,
+      "value": 0
+    },
+    "unsupportedRejection": {
+      "numerator": 40,
+      "denominator": 40,
+      "value": 1
+    },
+    "ambiguity": {
+      "numerator": 19,
+      "denominator": 20,
+      "value": 0.95
+    },
+    "collision": {
+      "numerator": 12,
+      "denominator": 12,
+      "value": 1
+    },
+    "determinism": {
+      "numerator": 118,
+      "denominator": 118,
+      "value": 1
+    },
+    "languages": {
+      "en": {
+        "numerator": 11,
+        "denominator": 15,
+        "value": 0.7333333333333333
+      },
+      "th": {
+        "numerator": 11,
+        "denominator": 15,
+        "value": 0.7333333333333333
+      },
+      "mm": {
+        "numerator": 13,
+        "denominator": 15,
+        "value": 0.8666666666666667
+      },
+      "mixed": {
+        "numerator": 12,
+        "denominator": 13,
+        "value": 0.9230769230769231
+      }
+    }
+  },
+  "latency": {
+    "unit": "ms",
+    "sampleSize": 118,
+    "p50": 7.210415999999896,
+    "p95": 11.305166999999983,
+    "max": 28.069041999999854
+  },
+  "failures": [
+    {
+      "id": "fresh2-10-en",
+      "query": "Who handles requests for official documents?",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        10
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-18-en",
+      "query": "Is PDF an appropriate file format for submitting work?",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        18
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-29-en",
+      "query": "Who helps when students cannot upload a file?",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        29
+      ],
+      "actualStatus": "matched",
+      "actualIds": [
+        20,
+        29
+      ]
+    },
+    {
+      "id": "fresh2-36-en",
+      "query": "Where should students look to find announcements?",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        36
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-10-th",
+      "query": "ต้องทำอย่างไรเพื่อขอเอกสารทางการ",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        10
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-12-th",
+      "query": "ขอรายละเอียดกฎการแต่งกาย",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        12
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-18-th",
+      "query": "ไฟล์ PDF ใช้ส่งงานได้หรือไม่",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        18
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-28-th",
+      "query": "ระบบล่มต้องทำอย่างไร",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        28
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-1-mm",
+      "query": "library ကို ဘယ်လိုရှာရမလဲ",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        1
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-3-mm",
+      "query": "စားသောက်ဆိုင် တည်နေရာကို ပြောပြပါ",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        3
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "fresh2-mixed-23",
+      "query": "ช่วยบอกเรื่อง what to bring အကြောင်း သိချင်ပါတယ်",
+      "expectedStatus": "matched",
+      "expectedIds": [
+        23
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    },
+    {
+      "id": "heldout-33-mm",
+      "query": "ငွေတောင်းခံလွှာ receipt ဘယ်မှာရမလဲ",
+      "expectedStatus": "ambiguous",
+      "expectedIds": [
+        7,
+        33
+      ],
+      "actualStatus": "no_match",
+      "actualIds": []
+    }
+  ],
+  "status": "EVALUATED",
+  "policy": {
+    "frozenAt": "2026-12-06T07:23:10.645582+00:00",
+    "thresholds": {
+      "top1": 0.8,
+      "top3": 0.9,
+      "perLanguage": 0.75,
+      "unsupported": 0.9,
+      "ambiguity": 0.9,
+      "collision": 0.9,
+      "determinism": 1
+    },
+    "sourceSha256": {
+      "engine": "6cc73ca9b6d75ba850949f796393957d9b375f43a9a0e247e7c8f91ec3947f6e",
+      "normalize": "2968fa063173d465c6c5b4ced2d6591fd2df95676c3b6e0e21a8c3c093ac8cf8",
+      "repository": "93f9c40ce14b4827a4c50b97c3f02a902067c7b1c2231386f94c0d71e946dc81",
+      "types": "41c8d43c5787259f83fc5ed975c12a82347235e875dc714b4a88a2219a1af061"
+    },
+    "fixtureSha256": {
+      "remediation-evaluation-2": "0b6126afe0cd26e968a5be1d3a56e8c87ee03338b0151a3c1e7d74132400a2a6",
+      "remediation-compatibility": "975cfeb20f0869556233d2defddb540c2f886ec4889c62a526e952521a205af0"
+    },
+    "developmentEvidence": "docs/KB2_EVALUATION_REMEDIATION_DEVELOPMENT.json",
+    "independenceLimit": "New questions not evaluated during tuning. Mechanically separate and frozen; same AI authorship, not independent human/native-speaker evaluation. Original 18 ambiguities explicitly reused as regression checks, not new accuracy evidence.",
+    "rules": {
+      "queryCoverageMinimum": 0.6,
+      "unknownTokenWeight": 3,
+      "topicWeight": "1+ln((entryCount+1)/(keywordTitleDocumentFrequency+1))",
+      "anchorMaximumDocumentFrequency": "max(2,entryCount/4)",
+      "additionalGuards": "known competing full-keyword concepts; cost/insurance request requires supporting attribute vocabulary in candidate source"
+    },
+    "noChangesAfterFreshEvaluation": true,
+    "rejectedCandidate": "docs/KB2_REMEDIATION_REJECTED_CANDIDATE.json",
+    "evaluationDataset": "remediation-evaluation-2.json; authored before freeze and not previously evaluated"
+  },
+  "acceptance": {
+    "overall": false,
+    "perLanguage": {
+      "en": false,
+      "th": false,
+      "mm": true,
+      "mixed": true
+    }
+  },
+  "finishedAt": "2026-12-06T07:23:15.632Z"
+}

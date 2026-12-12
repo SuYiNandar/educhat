@@ -1,0 +1,30 @@
+export type Language = 'en' | 'th' | 'mm'
+export interface KnowledgeEntry {
+  entryId: number; title: string; categoryId: number; categoryName: string
+  answers: Record<Language, string | null>; relatedOffice: string | null
+}
+export interface Keyword { keywordId: number; entryId: number; text: string; language: Language }
+export interface KnowledgeDataset { entries: KnowledgeEntry[]; keywords: Keyword[] }
+export type RepositoryResult = { status: 'ready'; dataset: KnowledgeDataset } | {
+  status: 'unavailable'; reason: 'unauthorized' | 'database_failure' | 'malformed_data' | 'dataset_limit'
+}
+export interface Evidence {
+  keywordId: number | null; phrase: string; language: Language | null
+  kind: 'exact' | 'phrase' | 'partial' | 'title'; sharedEntryIds: number[]
+}
+export interface Candidate {
+  entryId: number; title: string; categoryId: number; categoryName: string
+  answerLanguage: Language; answer: string; relatedOffice: string | null
+  requestedLanguage: Language | null; translationFallback: boolean
+  score: number; explanation: string[]; evidence: Evidence[]
+  freshness: { verifiedCurrent: false; limitations: string[]; contentKind: 'announcement_guidance' | 'undated_knowledge' }
+}
+export interface RetrievalOptions { requestedLanguage?: string; contextLanguage?: string; limit?: number }
+export type RetrievalResult =
+  | { status: 'matched'; candidate: Candidate; alternatives: Candidate[] }
+  | { status: 'ambiguous'; candidates: Candidate[]; clarification: { entryId: number; title: string; categoryName: string }[] }
+  | { status: 'no_match'; reason: 'empty_input' | 'input_limit' | 'unsupported_input' | 'insufficient_evidence' | 'empty_collection' }
+  | { status: 'unavailable'; reason: 'unauthorized' | 'database_failure' | 'malformed_data' | 'dataset_limit' }
+
+/** Future-generation evidence projection: ranking/debug data stays server-internal. */
+export type GenerationEvidence = Pick<Candidate, 'entryId' | 'title' | 'categoryId' | 'categoryName' | 'answerLanguage' | 'answer' | 'relatedOffice' | 'translationFallback' | 'freshness'>

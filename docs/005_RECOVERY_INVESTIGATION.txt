@@ -1,0 +1,135 @@
+005 POST-EXECUTION INCIDENT — 3 December 2026
+STATUS: LIVE STATE UNVERIFIED. HOLD ALL WRITES / DO NOT RERUN 005.
+No corrective migration has been prepared or applied; current live evidence is insufficient.
+
+KNOWN LIVE EVIDENCE
+The reported claim_ai_request body hash b8ce139a621fe0b9deaa9daa3021da1c matches the
+corrected local body; the three reported diagnostics are YES. This establishes
+that one observed function matches target, not that finish_ai_request, permissions,
+constraints or preservation checks completed. It also does not establish the failed
+run's transaction boundary or prove observation came from an independent backend.
+The old docs/live-patch-preflight-result.txt predates the attempt and is not current
+post-incident evidence. No new live recovery/postflight output has been received.
+
+ONLY NEXT SQL TO RUN
+Run docs/phase1-005-recovery-inspection.sql as postgres in a NEW INDEPENDENT
+read-only execution/connection, with application writers and AI workers paused.
+Save ALL rows, ideally in docs/live-005-recovery-result.txt. Check function source
+privately for credentials before sharing. Also preserve the original SQL Editor
+error details/context and exactly which selected text was executed/retried.
+The recovery file is a SINGLE SELECT statement. It contains no BEGIN, COMMIT,
+ROLLBACK, SET, DDL, scratch-table creation, sequence advancement or data writes.
+It cannot accidentally commit unknown prior work. If the connection is already
+in an aborted transaction, use a fresh connection; do not commit an unknown run.
+Do not run the old 005 or its final verification block again. Do not recreate a
+current-state snapshot and present it as the missing pre-migration receipt.
+
+WHAT THE RECOVERY QUERY CHECKS
+- Exact full definitions/hashes for BOTH AI functions and the four other helpers,
+  including role/owner/search_path and execution ACLs.
+- Effective table/column ACLs, REFERENCES/TRIGGER/TRUNCATE/MAINTAIN permissions,
+  global maintenance-role inheritance and read-only knowledge access.
+- Exact column types/order/defaults/nullability/identity, RLS policies, enabled
+  RLS/ownership, all FK/check/PK/unique constraints,
+  trigger definitions/configuration and indexes/readiness/validity.
+- All 351 knowledge rows against original canonical hashes and all twelve table
+  record/hash baselines from the supplied pre-005 export.
+- All three knowledge identity sequences: name/owner/type, last_value, is_called,
+  increment/cycle, maximum existing ID and safe next-value relationship. Reading
+  uses last_value/is_called only, never nextval/setval.
+- Backend PID, transaction timestamps, existing assigned transaction ID, search_path,
+  this backend's temporary schema and visibility of the preservation relation.
+- Current history and Realtime publication inventory; nothing is marked applied.
+
+EXPECTED CORRECTED AI HASHES
+claim_ai_request body: b8ce139a621fe0b9deaa9daa3021da1c
+claim_ai_request full definition: 2c82cd345f0bfe01d72b2dab09cba874
+finish_ai_request body: 2b0dfc69b24503ec966e4d5ed4a72d12
+finish_ai_request full definition: 7bcd528da21fd1471e8800ac18b73cec
+Hash match alone is not sufficient; every effective security/catalog condition is checked.
+
+PRESERVATION BASELINE
+categories          8  703e6715e1a16797c4e697e318824921
+knowledge_entries  40  c9b475c59a09792a2d817252682aa781
+keywords          303  6afe565a9ea425b195280bde28b4a308
+The supplied old export has zero rows in the nine other tables. Differences now
+require review but may reflect legitimate later writes; do not attribute or undo
+them without evidence. Matching current full-row knowledge hashes verifies the
+present content/IDs/relationships against that baseline. It does NOT prove that
+005's original preservation block ran or recreate its execution receipt.
+Original sequence-state snapshots were NOT in that export. Import 003's expected
+states are 8/true, 40/true, 303/true; report actual states and review differences.
+An advanced sequence can predate 005 or reflect rolled-back inserts. Never reset
+it merely to match these import expectations. Unsafe next-value relationships
+are failures; safely advanced values are REVIEW, not an automatic migration request.
+
+DECISION ROW (99_RECOVERY_DECISION)
+OBSERVATION_TRANSACTION_NEEDS_REVIEW:
+ The inspecting session already has an assigned transaction ID or the migration's
+ temp relation. Do not infer globally committed state; obtain an independent
+ observation. Do not COMMIT unknown work.
+NEEDS_REVIEW:
+ One or more target/security/integrity/sequence checks failed or knowledge does
+ not match baseline. Preserve exact failure rows. Only then design the smallest
+ guarded forward repair for verified missing changes; no broad 005 replay.
+TARGET_MATCHES_WITH_DATA_REVIEW:
+ Security target and knowledge baseline pass, but record counts/fingerprints or
+ sequence state need review. Do not automatically reset/delete/repair data.
+TARGET_SATISFIED_RECEIPT_UNVERIFIED:
+ Current target conditions and recorded content baselines pass. No further
+ security migration is indicated. Record a reviewed post-incident verification,
+ retain the failed-run evidence, and do not pretend the original preservation
+ block succeeded. The query always reports migration_005_success_recorded=false
+ and original_preservation_receipt_verified=false; it does not write any history.
+
+TEMPORARY TABLE FAILURE: VERIFIED MECHANISM, NOT YET LIVE ROOT CAUSE
+005 creates pg_temp.phase1_005_preservation ON COMMIT DROP. It is local to one
+backend and one transaction lifetime. It normally disappears on COMMIT/session
+end and cannot be read by another backend. A normal search_path change alone
+cannot explain this file's failure: its references are pg_temp-qualified.
+The file contains one outer BEGIN/COMMIT; its DDL does not implicitly commit.
+A preservation error before COMMIT within that one transaction rolls back its
+changes. If an INDEPENDENT backend sees the corrected body afterward, it is not
+explained by a complete rollback of a solely previously-uncorrected deployment.
+Possible explanations include an earlier commit, segmented/retried execution,
+observing pending writes in the same session, or an already corrected function
+from a separate run. SQL Editor/server execution history is needed to choose.
+The error text and current claim hash alone cannot identify the actual path.
+
+LOCAL POSTGRESQL 17 REPRODUCTIONS (all disposable local databases)
+A. Inject scratch-table loss immediately before the final check in a SINGLE
+   transaction. 42P01 occurs; an independent backend sees the OLD claim hash.
+B. TEST-ONLY early commit before final preservation verification. Corrected
+   functions and target security commit; ON COMMIT DROP removes scratch state;
+   final check gets 42P01. Recovery says target satisfied, receipt unverified.
+C. Apply the original file successfully, then retry only its final check after
+   COMMIT. Same 42P01 and corrected hash; security remains satisfied.
+D. Another backend cannot read the first backend's temp table, even before commit;
+   CREATE TEMP ... ON COMMIT DROP in autocommit drops it immediately.
+These are controlled reproductions, NOT instructions for live execution and not
+proof of what Supabase SQL Editor actually did. No real database was modified.
+
+VALIDATION
+npm test: 17 tests pass, including read-only recovery classifications for old,
+claim-only-corrected, fully corrected, active-observer-transaction and safely
+advanced-sequence states. The query is tested inside BEGIN READ ONLY.
+Real PostgreSQL 17: all four incident reproductions pass using independent
+backends and a non-superuser postgres/BYPASSRLS owner.
+ESLint and TypeScript checks pass. No application source/dependency changes.
+
+REPRODUCE LOCALLY (never a live endpoint)
+npm test
+PHASE1_PG_TEST_ROOT=/private/tmp/phase1-pg-review node tests/incident-postgres.mjs
+The harness creates new local databases on a temporary PostgreSQL instance at
+loopback port 55441; accepts no live DATABASE_URL; stops its own server afterward.
+
+ARTIFACT / SAFETY RECORD
+Original migration 005 is retained byte-for-byte for forensic comparison:
+SHA-256 ed5ad635a6deb857a8ca82b4b71c6f934409df27eb8055c13aabf5445394c6f7
+Migrations 001–004, user export and backup are unchanged. No live changes, resets,
+existing-record deletion, history repair, commits, pushes or Phase 2 work occurred.
+The earlier READY TO APPLY verdict is suspended following this live execution
+error. Current-state confirmation must precede any decision about another migration.
+
+PostgreSQL reference: https://www.postgresql.org/docs/17/sql-createtable.html
+Transaction reference: https://www.postgresql.org/docs/17/tutorial-transactions.html

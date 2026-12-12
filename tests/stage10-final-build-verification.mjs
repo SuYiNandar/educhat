@@ -1,0 +1,10 @@
+// Final renderer-only semantic correction: repeat affected browser/render/typing checks.
+// Existing Stage10 live API/provider/messaging evidence remains tied to byte-identical protected implementations.
+import{spawn}from'node:child_process';import{readFileSync,writeFileSync,openSync,closeSync}from'node:fs';const report={buildId:readFileSync('.next/BUILD_ID','utf8').trim(),startedAt:new Date().toISOString(),runs:[]};async function run(name,args,env={}){const log='/private/tmp/educhat-stage10-final-'+name+'.log',fd=openSync(log,'w'),start=Date.now();console.log('START '+name);const code=await new Promise(resolve=>{const child=spawn(process.execPath,args,{env:{...process.env,...env},stdio:['ignore',fd,fd]});child.on('error',()=>resolve(99));child.on('exit',code=>resolve(code??99))});closeSync(fd);report.runs.push({name,args,options:env,log,durationMs:Date.now()-start,exitCode:code});writeFileSync('docs/STAGE10_FINAL_EXECUTIONS.json',JSON.stringify(report,null,2)+'\n');console.log('END '+name+' exit='+code);return code}await Promise.all([
+run('markdown',['tests/stage10-markdown-browser.mjs'],{STAGE51_REPORT:'docs/STAGE10_MARKDOWN_BROWSER.json',STAGE51_SHOTS:'docs/screenshots/stage10/final-markdown',STAGE9_MARKDOWN_AXE:'1'}),
+run('audit',['tests/stage10-audit.mjs'],{STAGE10_PHASE:'after',STAGE10_SHOTS:'docs/screenshots/stage10/final-audit'}),
+run('system',['tests/stage10-system-browser.mjs'],{STAGE10_SYSTEM_SHOTS:'docs/screenshots/stage10/final-system'}),
+run('semantics',['tests/stage10-semantics.mjs']),
+run('interactions',['tests/stage10-run-suite.mjs','interactions']),
+run('copy',['tests/stage10-live-copy.mjs'],{STAGE10_COPY_SHOT:'docs/screenshots/stage10/final-real-response-copy-390.png'})
+]);await run('routes',['tests/stage4-browser.mjs'],{BROWSER_REPORT:'docs/STAGE10_ROUTES_BROWSER.json',BROWSER_SHOTS:'docs/screenshots/stage10/final-routes'});report.finishedAt=new Date().toISOString();writeFileSync('docs/STAGE10_FINAL_EXECUTIONS.json',JSON.stringify(report,null,2)+'\n');if(report.runs.some(x=>x.exitCode))process.exitCode=1

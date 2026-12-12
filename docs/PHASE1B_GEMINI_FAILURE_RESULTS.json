@@ -1,0 +1,162 @@
+{
+  "target": {
+    "app": "http://localhost:3000",
+    "project": "botfwrnpemrhopjjqcjn"
+  },
+  "startedAt": "2026-12-03T09:29:46.862Z",
+  "results": [
+    {
+      "name": "READ_ONLY_KEY_AND_PROJECT_IDENTITY",
+      "status": "PASS"
+    },
+    {
+      "name": "KNOWLEDGE_BASELINE_COUNTS",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_AUTH_ROLE_AND_SESSION",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_PROFILE_ROLE_AND_EMAIL_BOUNDARY",
+      "status": "PASS"
+    },
+    {
+      "name": "USER_METADATA_CANNOT_PROMOTE_STUDENT",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_CANNOT_CREATE_SUBJECT",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_STUDENT_API_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_SUBJECT_CREATE_AND_MANAGE",
+      "status": "PASS"
+    },
+    {
+      "name": "SUBJECT_OWNERSHIP_AND_STUDENT_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_CREATE_CHAT_SESSIONS",
+      "status": "PASS"
+    },
+    {
+      "name": "AI_SESSION_ISOLATION_AND_CLIENT_WRITE_DENIAL",
+      "status": "PASS"
+    },
+    {
+      "name": "LIVE_GEMINI_AND_ATOMIC_MESSAGE_PERSISTENCE",
+      "status": "FAIL",
+      "detail": "GEMINI_HTTP_500"
+    },
+    {
+      "name": "GLOBAL_REQUEST_ID_CROSS_ACCOUNT_CONCURRENCY",
+      "status": "PASS"
+    },
+    {
+      "name": "LIVE_MINUTE_QUOTA_AND_API_429",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_TEACHER_CONVERSATION_AND_DIRECTORY",
+      "status": "PASS"
+    },
+    {
+      "name": "BIDIRECTIONAL_REALTIME_PERSISTENCE_AND_DEDUPLICATION",
+      "status": "PASS"
+    },
+    {
+      "name": "DIRECT_MESSAGE_CROSS_ACCOUNT_AND_IDENTITY_BOUNDARIES",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_A_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "STUDENT_B_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_A_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "TEACHER_B_LOGOUT_AND_APP_SESSION_CLEARED",
+      "status": "PASS"
+    },
+    {
+      "name": "KNOWLEDGE_RECORDS_UNCHANGED_DURING_ACCEPTANCE",
+      "status": "PASS"
+    }
+  ],
+  "fixtures": {
+    "subject": "b0976bae-9aa6-4cd3-bb9b-86b762ab632e",
+    "subjectInfo": "63a27136-c25e-4a73-9a33-32adef6676bc",
+    "sessionA": "efb16112-e16a-4518-b1f4-f835dba0e837",
+    "sessionB": "4d849469-eb54-4871-9e19-5701b70ae1ce",
+    "geminiRequest": "c86f6b8d-926e-4157-90ce-468fee478000",
+    "collisionRequest": "fb1ff227-5f39-4888-87fd-134ef7c47ab5",
+    "conversation": "e866ff2f-11fb-47e4-80c2-9542820af7be",
+    "studentMessage": "bd2bb552-6f20-41b5-a807-c28d1cda9d04",
+    "teacherMessage": "26ea8f5c-e5af-47ff-8520-ebcc1bea6c45",
+    "reconnectMessage": "192006d4-8751-47a4-935e-32b743e0aa41"
+  },
+  "limitations": [
+    "API/SSR/PostgREST/Realtime acceptance; visual browser forms and email confirmation delivery are not exercised.",
+    "Daily 100-request quota is covered by isolated regression; live minute quota is exercised without 100 synthetic writes."
+  ],
+  "knowledgeBefore": {
+    "categories": {
+      "count": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053"
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a"
+    },
+    "keywords": {
+      "count": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b"
+    }
+  },
+  "knowledgeAfter": {
+    "categories": {
+      "count": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053"
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a"
+    },
+    "keywords": {
+      "count": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b"
+    }
+  },
+  "finishedAt": "2026-12-03T09:30:00.664Z",
+  "verdict": "BLOCKED"
+}

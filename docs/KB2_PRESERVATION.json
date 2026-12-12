@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "baseline": "KB2_START_BASELINE.json",
+  "baselineFiles": 4037,
+  "modified": [],
+  "missing": [],
+  "frozenSourceMatches": {
+    "engine": true,
+    "normalize": true,
+    "repository": true,
+    "types": true
+  },
+  "heldoutFixtureMatches": true,
+  "existingApplicationImports": [],
+  "knowledgeBeforePass": true,
+  "knowledgeAfterPass": true,
+  "pass": true
+}

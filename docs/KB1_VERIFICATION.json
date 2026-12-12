@@ -1,0 +1,336 @@
+{
+  "phase": "2B",
+  "stage": "KB-1",
+  "date": "2026-12-06",
+  "timezone": "Asia/Bangkok",
+  "completedAt": "2026-12-05T15:45:00.880085+00:00",
+  "verdict": "OWNER_CATALOG_RECONCILED_STANDALONE_KB2_SAFE",
+  "fullFreshCatalogAuditClaimed": false,
+  "developmentBaseline": {
+    "stage10DevelopmentStatus": "PASS",
+    "stage10BuildId": "1ZCdKxFs8aLHFPo54vxfN",
+    "stage91DevelopmentStatus": "PASS_WITH_EXPLICIT_LIMITATIONS",
+    "activeBuildId": "2OnZBEz8g7af07FsggK8x",
+    "preservesLaterStage91Fixes": true,
+    "productionReadiness": "BLOCKED",
+    "baselineEvidenceDiscrepancy": {
+      "latestWebkitPageErrors": 16,
+      "classifiedCancellationErrors": 16,
+      "unexpectedPageErrors": 0,
+      "staleProseCount": 14,
+      "action": "Preserved original reports unchanged; current raw event count is authoritative. No acceptance upgraded or browser diagnostic reclassified as a pass."
+    }
+  },
+  "checks": [
+    {
+      "name": "Original knowledge counts/hashes BEFORE and AFTER",
+      "status": "PASS",
+      "evidence": [
+        "KB1_LIVE_INSPECTION.json",
+        "KB1_KNOWLEDGE_AFTER.json"
+      ]
+    },
+    {
+      "name": "Structural language/keyword coverage and zero orphans",
+      "status": "PASS",
+      "evidence": "KB1_DATA_FINDINGS.json"
+    },
+    {
+      "name": "Four trusted roles:12 positive table reads",
+      "status": "PASS"
+    },
+    {
+      "name": "Four keyword-entry-category relationship reads",
+      "status": "PASS"
+    },
+    {
+      "name": "Anonymous knowledge reads denied",
+      "status": "PASS"
+    },
+    {
+      "name": "Fresh API schema metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "All preexisting files preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Owner SQL local syntax/type binding with synthetic empty CTEs",
+      "status": "PASS",
+      "evidence": "KB1_CATALOG_SQL_CHECK.json",
+      "scope": "No live execution or target catalog validation; original failed diagnostics retained."
+    },
+    {
+      "name": "Institutional source truth and announcement freshness",
+      "status": "UNVERIFIED",
+      "reason": "No inspected verified-source or freshness fields; general guidance/capability entries are not current dated notices."
+    },
+    {
+      "name": "Native-speaker translation fidelity",
+      "status": "UNVERIFIED",
+      "reason": "120 nonempty answers and expected scripts do not establish semantic translation quality."
+    },
+    {
+      "name": "Live negative write probes",
+      "status": "SKIPPED",
+      "reason": "Read-only boundary; OPTIONS POST advertisement does not prove INSERT permission."
+    },
+    {
+      "name": "New regression/build/API/provider/browser suites",
+      "status": "SKIPPED",
+      "reason": "Documentation-only audit; source/dependencies unchanged. Earlier application acceptance is baseline evidence, not rerun or KB accuracy proof."
+    },
+    {
+      "name": "Campus persistence/API/RLS rollout",
+      "status": "BLOCKED",
+      "reason": "Current subject_id required; proposed scope/citation/contracts need owner catalog and explicit separate approval."
+    },
+    {
+      "name": "Supplied scoped owner catalog reconciliation",
+      "status": "PASS",
+      "evidence": "KB1_CATALOG_COMPARISON.json"
+    }
+  ],
+  "knowledgeBefore": {
+    "categories": {
+      "count": 8,
+      "expectedCount": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "observedMd5": "703e6715e1a16797c4e697e318824921",
+      "pass": true,
+      "observedColumns": [
+        "category_id",
+        "category_name",
+        "description"
+      ]
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "expectedCount": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "observedMd5": "c9b475c59a09792a2d817252682aa781",
+      "pass": true,
+      "observedColumns": [
+        "entry_id",
+        "category_id",
+        "title",
+        "answer_en",
+        "answer_th",
+        "answer_mm",
+        "related_office",
+        "status"
+      ]
+    },
+    "keywords": {
+      "count": 303,
+      "expectedCount": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "observedMd5": "6afe565a9ea425b195280bde28b4a308",
+      "pass": true,
+      "observedColumns": [
+        "keyword_id",
+        "entry_id",
+        "keyword_text",
+        "language_code"
+      ]
+    }
+  },
+  "knowledgeAfter": {
+    "categories": {
+      "count": 8,
+      "observedMd5": "703e6715e1a16797c4e697e318824921",
+      "expectedCount": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "pass": true
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "observedMd5": "c9b475c59a09792a2d817252682aa781",
+      "expectedCount": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "pass": true
+    },
+    "keywords": {
+      "count": 303,
+      "observedMd5": "6afe565a9ea425b195280bde28b4a308",
+      "expectedCount": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "pass": true
+    }
+  },
+  "knowledgeTotal": 351,
+  "structuralCoverage": {
+    "entries": 40,
+    "nonemptyAnswerFields": 120,
+    "answerScriptCoverage": {
+      "en": 40,
+      "th": 40,
+      "mm": 40
+    },
+    "keywordLanguages": {
+      "en": 145,
+      "th": 79,
+      "mm": 79
+    },
+    "crossEntrySameLanguageCollisionGroups": 12,
+    "crossLanguageRepeatedPhrases": 27,
+    "sameEntryDuplicateGroups": 0,
+    "keywordsWithoutTaggedScript": 34,
+    "nfcDifferenceKeywordIds": [
+      105
+    ]
+  },
+  "liveCatalogAccess": {
+    "openapi": {
+      "httpStatus": 200,
+      "definitions": [
+        "categories",
+        "knowledge_entries",
+        "keywords",
+        "ai_chat_sessions",
+        "ai_messages",
+        "ai_chat_requests",
+        "ai_usage_events"
+      ]
+    },
+    "pg_catalog": {
+      "status": 406,
+      "code": "PGRST106",
+      "available": false
+    },
+    "information_schema": {
+      "status": 406,
+      "code": "PGRST106",
+      "available": false
+    }
+  },
+  "runtimeKnowledgeTableCalls": 0,
+  "currentAiSubjectIdRequired": true,
+  "approvedSchemaOrApiChanges": false,
+  "implementationPerformed": [],
+  "operations": {
+    "applicationDataWrites": 0,
+    "schemaPolicyGrantChanges": 0,
+    "authSettingsChanges": 0,
+    "normalSyntheticAuthSignIns": 4,
+    "localSignOuts": 4,
+    "providerCalls": 0,
+    "newAccountsOrConversations": 0,
+    "migrationsExecuted": 0,
+    "deploymentCommitPush": false
+  },
+  "preservation": {
+    "baseline": "KB1_START_BASELINE.json",
+    "originalFilesChecked": 3987,
+    "modified": [],
+    "missing": [],
+    "pass": true
+  },
+  "ownerQuery": {
+    "status": "SUPPLIED_BY_OWNER_AND_REVIEWED",
+    "preferredSingleResultFile": "docs/KB1_READ_ONLY_CATALOG_CONSOLIDATED.sql",
+    "equivalentMultiResultFile": "docs/KB1_READ_ONLY_CATALOG.sql",
+    "executedAutomatically": false,
+    "userAcknowledgedWillRun": true,
+    "sections": 16,
+    "requiresCredentialDisclosure": false
+  },
+  "nextApproval": "KB2 standalone retrieval/tests authorized by latest conditional request; all schema/API/RLS/persistence/Gemini/UI changes remain unapproved.",
+  "verdicts": {
+    "knowledgeDataIntegrity": {
+      "status": "PASS",
+      "reason": "Owner count/hash8/40/303 and zero orphans match originals; sequence values8/40/303."
+    },
+    "databaseCatalogVerification": {
+      "status": "PASS_SCOPED",
+      "reason": "Complete860-row supplied projection:7 tables,38 columns,20 constraints,14 indexes,7 policies,4 functions;728 comparisons match corrected reference."
+    },
+    "securityConfigurationVerification": {
+      "status": "PASS_CURRENT_OBJECTS_WITH_DEFAULT_ACL_RISK",
+      "reason": "168 table/456 column effective checks and4 routine ACL/config/hash checks match. Future defaults broad; sequence ACL/schema USAGE/role flags not newly verified."
+    },
+    "migrationHistoryVerification": {
+      "status": "ABSENCE_VERIFIED_PROVENANCE_UNVERIFIED",
+      "reason": "No supabase_migrations.schema_migrations relation; no execution versions or original005 receipt can be inferred."
+    },
+    "architectureReadiness": {
+      "status": "READY_FOR_REVIEW_NOT_APPLY",
+      "reason": "Concrete structural SQL/API/atomic-writer contract supplied; not executed, no numbered migration, staging/complete writer implementation and separate approval still required."
+    },
+    "kb2Readiness": {
+      "status": "SAFE_FOR_STANDALONE_READ_ONLY_IMPLEMENTATION",
+      "reason": "Existing schema/SELECT/RLS state sufficient; absent history does not alter read correctness. Latest conditional KB2 request now permits only retrieval/tests, not integration."
+    }
+  },
+  "ownerCatalogScope": {
+    "source": "KB1_OWNER_CATALOG_RESULT.txt",
+    "capturedAt": "2026-12-05T15:57:07.283074+00:00",
+    "rows": 860,
+    "comparisons": {
+      "PASS": 728,
+      "FAIL": 0
+    },
+    "transportNormalizations": [
+      {
+        "line": 779,
+        "field": "config",
+        "rawFragment": "[\"search_path=\\\\\"\\\\\"\"]",
+        "normalizedFragment": "[\"search_path=\\\"\\\"\"]",
+        "method": "Collapse doubled backslash before quote only in function config JSON; unmodified source retained. Exact definition hash corroborates empty search_path."
+      },
+      {
+        "line": 780,
+        "field": "config",
+        "rawFragment": "[\"search_path=\\\\\"\\\\\"\"]",
+        "normalizedFragment": "[\"search_path=\\\"\\\"\"]",
+        "method": "Collapse doubled backslash before quote only in function config JSON; unmodified source retained. Exact definition hash corroborates empty search_path."
+      },
+      {
+        "line": 781,
+        "field": "config",
+        "rawFragment": "[\"search_path=\\\\\"\\\\\"\"]",
+        "normalizedFragment": "[\"search_path=\\\"\\\"\"]",
+        "method": "Collapse doubled backslash before quote only in function config JSON; unmodified source retained. Exact definition hash corroborates empty search_path."
+      },
+      {
+        "line": 782,
+        "field": "config",
+        "rawFragment": "[\"search_path=\\\\\"\\\\\"\"]",
+        "normalizedFragment": "[\"search_path=\\\"\\\"\"]",
+        "method": "Collapse doubled backslash before quote only in function config JSON; unmodified source retained. Exact definition hash corroborates empty search_path."
+      }
+    ],
+    "limitations": [
+      "Seven public tables and four named routines only; auth.users and direct-message triggers were not selected.",
+      "Current sequence last values are verified; sequence ACLs and schema USAGE/role flags were not selected.",
+      "Default ACLs contain dangerous grants to future objects; no automatic change authorized.",
+      "Four function config fragments had Markdown transport over-escaping. Original raw evidence preserved; minimal config-only normalization logged; exact full-definition hashes match the repository reference."
+    ]
+  },
+  "knowledgeOwnerHashes": {
+    "categories": {
+      "records": 8,
+      "content_hash": "703e6715e1a16797c4e697e318824921"
+    },
+    "keywords": {
+      "records": 303,
+      "content_hash": "6afe565a9ea425b195280bde28b4a308"
+    },
+    "knowledge_entries": {
+      "records": 40,
+      "content_hash": "c9b475c59a09792a2d817252682aa781"
+    }
+  },
+  "migrationHistory": {
+    "historyRelation": null,
+    "absenceConfirmed": true,
+    "appliedMigrationVersions": "UNVERIFIED",
+    "original005Receipt": "UNVERIFIED"
+  },
+  "reviewOnlyProposal": {
+    "file": "KB1_SCOPE_AND_PROVENANCE_PROPOSAL.sql",
+    "executed": false,
+    "readiness": "Structural expansion/legacy guard only; no campus write RPC enabled; not deployable until atomic-writer and compatibility approval."
+  }
+}

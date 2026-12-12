@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-03T17:29:32.576Z",
+  "method": "Read-only PostgREST SELECT; PostgreSQL hash serialization in disposable local PGlite; no live SQL or writes",
+  "tables": {
+    "categories": {
+      "count": 8,
+      "expectedCount": 8,
+      "originalMd5": "703e6715e1a16797c4e697e318824921",
+      "expectedMd5": "703e6715e1a16797c4e697e318824921",
+      "sha256": "c371191a746fa73dcc3566bf193daf4826fa603ac3e531a49481ddc3143ed053",
+      "pass": true
+    },
+    "knowledge_entries": {
+      "count": 40,
+      "expectedCount": 40,
+      "originalMd5": "c9b475c59a09792a2d817252682aa781",
+      "expectedMd5": "c9b475c59a09792a2d817252682aa781",
+      "sha256": "b1be644485e2ded120fa8a139d501013cb73d22e1446b23bd1e479ac678fb44a",
+      "pass": true
+    },
+    "keywords": {
+      "count": 303,
+      "expectedCount": 303,
+      "originalMd5": "6afe565a9ea425b195280bde28b4a308",
+      "expectedMd5": "6afe565a9ea425b195280bde28b4a308",
+      "sha256": "f2becb2b781af8b310cdfaee0c797219ea069c9d6944cf1c7f233c292655f66b",
+      "pass": true
+    }
+  },
+  "pass": true,
+  "total": 351
+}

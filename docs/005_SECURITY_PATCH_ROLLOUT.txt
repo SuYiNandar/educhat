@@ -1,0 +1,78 @@
+POST-EXECUTION INCIDENT HOLD: do not rerun 005. The live 42P01 preservation error supersedes the prior deployment verdict. Follow docs/005_RECOVERY_INVESTIGATION.txt and run only the single-statement read-only recovery inspection until current state is verified. The record below is historical.
+
+CURRENT VERIFIED VERDICT: READY TO APPLY. Follow docs/005_DEPLOYMENT_COMPATIBILITY.txt; it supersedes the earlier preparation blockers below.
+
+005 PHASE 1 SECURITY PATCH — 2 December 2026
+STATUS: READY TO APPLY after complete live-export compatibility review; see docs/005_DEPLOYMENT_COMPATIBILITY.txt for the current verified verdict and execution instructions. The preparation history below retains earlier pending-review statements; those blockers have now been resolved by the supplied export.
+Do not rerun corrected migration 004 on the populated project.
+
+WHAT IS VERIFIED / WHAT IS NOT
+The user's live summary confirms 12 tables and earlier-004 objects, with fail_closed_check/request_lock_check/safe_conflict_check all NO. It does NOT establish exact source/column/constraint/ACL/index/trigger parity.
+The earlier supplied 004 has been reconstructed as a TEST-ONLY fixture from the preceding implementation, not exported from the live database. It is not authoritative evidence of deployed DDL. The corrected local 004 is unchanged this turn and is the fresh-install reference. 005 accepts exact known function/catalog fingerprints and aborts for unreviewed definitions or drift.
+Actual live approval is blocked until docs/phase1-patch-preflight.sql results are reviewed. If a deployed function differs only in formatting, do not bypass its hash guard: review the complete deployed definition and deliberately update the supported fixture/allowlist, then rerun tests. Never assume the three NO flags uniquely identify a deployed version.
+
+FILES / EXACT EXECUTION ORDER
+EXISTING INSTALLATION (the user's project):
+1. Enter a maintenance window and stop application writers and privileged AI workers. Save a normal backup using the established Supabase backup process.
+2. Run docs/phase1-patch-preflight.sql READ ONLY as the owner in Supabase SQL Editor. Save every row of its single consolidated inspection result privately. It includes known application function definitions, other routine metadata, signatures/owners, table/column/function ACLs, policy expressions, FK actions, columns/defaults, indexes/validity, trigger definitions, optional migration history, all 12 table counts/hashes, AI request state, role flags/memberships and knowledge orphans. No raw user or chat contents are selected. Check function source for any credentials and redact them before sharing.
+   The script expects the reported 12 tables and known baseline columns. If it errors on an unexpected shape, ROLLBACK the read-only transaction, run the relevant catalog sections separately, and share that drift; do not apply the patch. All results and source must be inspected, including REVIEW rows; zero BLOCK rows alone is not deployment approval.
+3. Review those results against 005's explicit supported manifest. Confirm PostgreSQL version (real PostgreSQL 17 and embedded PostgreSQL 19 are tested), owner expectations, constraints, policy bodies, indexes, trigger configuration, function signatures/sources, no additional unreviewed public SECURITY DEFINER routines, and current history. Preserve existing 004 history. No live inspection results beyond the summary have been supplied yet, so this step remains pending.
+4. ONLY AFTER parity review, execute supabase/migrations/005_phase1_security_patch.sql in full ONCE as the database owner. It is transactional, takes table write-exclusion locks, uses a 10-second lock timeout and a 120-second statement timeout. A timeout or drift failure must be investigated; ROLLBACK the failed transaction. Never run selected fragments or remove guards to force it through.
+5. Before reopening writers, run docs/phase1-patch-postflight.sql READ ONLY. Save the one consolidated result set. All three diagnostic columns must be YES on every row. Exact function/constraint/policy/trigger/index and effective security checks must PASS. No FAIL or BLOCK rows are acceptable. Compare EVERY table's count/hash with saved preflight; usage duplicates and pending/completed requests must remain identical. Knowledge must match the baseline below.
+6. Run authenticated staging/browser/PostgREST/Realtime/provider acceptance with the existing Phase 1 application. Confirm the server-only SUPABASE_SERVICE_ROLE_KEY is configured securely. It is not configured locally; no credential is requested in chat. Old untrusted client AI message writes must remain forbidden.
+7. Record the deployed 005 file digest, execution time, pre/post results and operator approval in the established deployment log. This SQL does not insert/update/delete Supabase migration-history rows. If CLI history is used, reconcile its verified mapping deliberately before the next CLI deployment; do not run a broad db push or mark any unverified version as applied.
+
+FRESH INSTALLATION:
+Use the normal ordered migration chain 001 -> 002 -> 003 -> corrected local 004 -> 005 on a NEW empty database, through the established migration runner. Both corrected-004 -> 005 and reconstructed-earlier-004 -> 005 are tested. Never substitute the unsafe test fixture for fresh production 004. Fresh migration runner history should be recorded normally by that runner; existing earlier-004 history must not be rewritten to pretend it used the corrected file.
+
+HISTORY RECONCILIATION
+The local 004 was corrected before learning that a prior variant was already deployed. Retain the user's existing history row/receipt and obtain its actual deployed definition export; neither the current local 004 nor the reconstructed test fixture is proof of historical byte equality. 005 is the new forward correction. The patch rejects an already recorded 005 and never changes the 004 record. If 001–004 were applied manually and CLI history is absent/incomplete, leave history untouched until the owner maps verified schema and deployment receipts. Do not run automatic migration repair, blind baseline marking or replay 001–004.
+
+SECURITY COVERAGE
+- Fail-closed IS DISTINCT FROM student authorization; SQL input validation independent of API validation.
+- Global transaction request-ID lock before per-student budget lock; no modifying upsert. Conflicts cannot modify another owner's request/session/message/attempt/status/timestamps/response or consume their quota.
+- Explicit NULL/empty/ASCII and Unicode whitespace/oversized response checks; NULL/mismatched attempts and expired leases rejected.
+- Request-row, trusted owner-profile and session ownership locks/revalidation before atomic completion. Revoked roles and reassigned/deleted sessions cannot complete pending requests.
+- All reviewed role/profile/subject/conversation/message policies and table/column ACL corrections, including PUBLIC revocations and residual column grants.
+- Exact execution permissions for all six definer functions, empty search_path, trusted ownership, and no public/client assistant-write path.
+- Known ledger FK names/definitions are inspected before changing profile deletion behavior to CASCADE. Session request cascade stays intact. Usage survives session deletion to prevent quota evasion; account deletion cascades usage. No record is deleted by changing these constraints.
+- Existing ledger message check is upgraded only after validating existing data. Invalid legacy requests cause a safe abort; no data is repaired by overwriting or deletion.
+- Existing indexes are checked before reuse. Missing ledger usage indexes are created; unreviewed/incompatible indexes abort. No application table is dropped or recreated. Missing known DM trigger can be recreated after checking for conflicting definitions; unknown or disabled triggers abort.
+- Before COMMIT, effective ACL/RLS/policy/definer checks must pass, including inherited privileges; all 12 tables must still have identical row-multiset counts/hashes. Temporary hash snapshots are session-local and disappear at commit; no application rows are used as scratch storage.
+
+PRESERVATION BASELINE (verified in the local imported data and required by 005)
+categories: 8, md5 703e6715e1a16797c4e697e318824921
+knowledge_entries: 40, md5 c9b475c59a09792a2d817252682aa781
+keywords: 303, md5 6afe565a9ea425b195280bde28b4a308
+Knowledge hashes retain the previous canonical formula: md5(string_agg(to_jsonb(row)::text,'|' ORDER BY original primary key)). Other table hashes use an ordered multiset of full-row MD5s, retaining duplicate usage events. Inspection and patch sessions pin UTC and ISO date formatting so timestamp fingerprints compare consistently. They are comparison fingerprints, not encryption.
+All 351 knowledge rows/IDs/relationships/multilingual fields are preserved. Populated-upgrade tests also deep-compare every preexisting row in all 12 tables, including both complete/pending AI requests, messages, users/profiles, subjects, conversations and duplicate usage events. Existing migration-history rows are tested unchanged. Auth account rows are never updated by 005.
+
+TEST RESULTS
+npm test: 14 tests PASS, including populated earlier-004 -> 005, fresh corrected-004 -> 005, security regression scenarios on both paths, exact postflight and preservation comparisons, and rollback on unknown function drift. Existing role escalation, client assistant forgery, column ACL, recipient-read, teacher CRUD/joins/replies, NULL/whitespace, revoked role/session reassignment, atomic insertion failure, replay/duplicate, quota and FK deletion cases are exercised.
+Real PostgreSQL 17: upgrade from reconstructed earlier 004 plus exact postflight and two-backend request-ID collision test PASS. The second user actually waits on the global advisory lock; after commit it receives conflict, with every winner row field and usage count preserved.
+ESLint PASS; TypeScript --noEmit --incremental false PASS; production build PASS (font download network enabled); npm audit reports 0 vulnerabilities. No project dependency changes were required.
+These are isolated tests, not proof that the uninspected live schema matches or that live Auth/PostgREST/Realtime/Gemini workflows pass.
+
+REPRODUCE
+npm test
+npm run lint
+npx tsc --noEmit --incremental false
+npm run build
+npm audit
+For real two-backend PostgreSQL 17 (optional binaries outside repo):
+ npm install --prefix /private/tmp/phase1-pg-review --ignore-scripts embedded-postgres@17.12.0-beta.19 pg
+ PHASE1_PG_TEST_ROOT=/private/tmp/phase1-pg-review node tests/concurrency-postgres.mjs
+That script creates only a fresh temporary loopback cluster on port 55439, accepts no live database URL, stops its own server, and retains the disposable cluster for inspection. Fixture record deletion tests occur only in isolated databases.
+
+REMAINING BLOCKERS / RISKS
+- Full live patch-preflight output is still needed. The patch remains a guarded candidate, not a claim of verified live parity or permission to bypass conflicts.
+- Expected schema/source fingerprints are intentionally strict. Unknown function formatting, extra columns/constraints/policies/indexes/triggers/definer routines, unexpected ownership, unsupported version or incomplete schema/history must be investigated, not silently overwritten.
+- Maintenance locks and full comparison scans may hit timeouts on larger datasets. Review measured live row volumes and scheduling before adjusting limits.
+- Historical requests/answers may have been affected by old weaknesses. This patch preserves them and cannot reconstruct historical authorship or fix legacy cached payload shape without a separately reviewed data repair.
+- Retention approval remains needed: requests retain replay protection for the session lifetime; usage records contain only owner/time and need an approved retention job if required. No purge is installed or executed. Original subject/session deletion cascades remain; do not delete subjects when history must be retained.
+- No live migration, reset, existing-record deletion, credential disclosure, commit, push, applied-history rewrite or Phase 2 work was performed.
+
+FILES
+New: supabase/migrations/005_phase1_security_patch.sql; docs/phase1-patch-preflight.sql; docs/phase1-patch-postflight.sql; docs/005_SECURITY_PATCH_ROLLOUT.txt; tests/patch-upgrade.test.mjs; tests/fixtures/004_phase1_security_original.sql; tests/fixtures/bootstrap.sql; tests/fixtures/phase1-schema-reference.json.
+Updated: tests/security.test.mjs; tests/concurrency-postgres.mjs; README.md and prior-report warning pointers.
+Migrations 001–004 and original MySQL backup are unchanged this turn. Existing user changes remain unstaged and preserved.
